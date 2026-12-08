@@ -1,0 +1,952 @@
+[
+    {
+        "title":  "A1 Lesson 1 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Abend",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Adresse",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Antwort",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Arzt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Ärztin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Beispiel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Beruf",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bild",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Computer (m)",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Deutsch",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Deutschland",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Entschuldigung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Europa",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Fahrer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Familie",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Familienname",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Flug",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Flughafen",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Foto",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Frage",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Frau",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Freund",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Friseur",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gitarre",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Herr",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Information",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ingenieur",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Jahr",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Kaffee",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kellnerin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kind",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Kiosk",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kurs",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Land",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Lehrerin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Leute (pl)",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Mann",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Minute",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Moment",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Morgen",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Nachname",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Name",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Neujahr",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Nummer",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Österreich",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Pass",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Person",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Platz",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Radio",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Risiko",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Schokolade",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schweiz",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Sofa",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Sprache",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Stadt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Tag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Taxifahrer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Tee",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Telefon",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Telefonnummer",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Text",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Tourist",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Vorname",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wort",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Zahl",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Zeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Zettel",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Zigarette",
+                          "def":  "die"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 1 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "der Abend",
+                          "def":  "Evening"
+                      },
+                      {
+                          "term":  "die Adresse",
+                          "def":  "Address"
+                      },
+                      {
+                          "term":  "die Antwort",
+                          "def":  "Answer"
+                      },
+                      {
+                          "term":  "der Arzt",
+                          "def":  "Doctor"
+                      },
+                      {
+                          "term":  "die Ärztin",
+                          "def":  "Female doctor"
+                      },
+                      {
+                          "term":  "das Beispiel",
+                          "def":  "Example"
+                      },
+                      {
+                          "term":  "der Beruf",
+                          "def":  "Job"
+                      },
+                      {
+                          "term":  "das Bild",
+                          "def":  "Picture"
+                      },
+                      {
+                          "term":  "der Computer",
+                          "def":  "Computer"
+                      },
+                      {
+                          "term":  "das Deutsch",
+                          "def":  "German"
+                      },
+                      {
+                          "term":  "das Deutschland",
+                          "def":  "Germany"
+                      },
+                      {
+                          "term":  "die Entschuldigung",
+                          "def":  "Apology"
+                      },
+                      {
+                          "term":  "das Europa",
+                          "def":  "Europe"
+                      },
+                      {
+                          "term":  "der Fahrer",
+                          "def":  "Driver"
+                      },
+                      {
+                          "term":  "die Familie",
+                          "def":  "Family"
+                      },
+                      {
+                          "term":  "der Familienname",
+                          "def":  "Family Name/Surname"
+                      },
+                      {
+                          "term":  "der Flug",
+                          "def":  "Flight"
+                      },
+                      {
+                          "term":  "der Flughafen",
+                          "def":  "Airport"
+                      },
+                      {
+                          "term":  "das Foto",
+                          "def":  "Photograph"
+                      },
+                      {
+                          "term":  "die Frage",
+                          "def":  "Question"
+                      },
+                      {
+                          "term":  "die Frau",
+                          "def":  "Woman"
+                      },
+                      {
+                          "term":  "der Freund",
+                          "def":  "Friend"
+                      },
+                      {
+                          "term":  "der Friseur",
+                          "def":  "Hairdresser"
+                      },
+                      {
+                          "term":  "die Gitarre",
+                          "def":  "Guitar"
+                      },
+                      {
+                          "term":  "der Herr",
+                          "def":  "Mister"
+                      },
+                      {
+                          "term":  "die Information",
+                          "def":  "Information"
+                      },
+                      {
+                          "term":  "der Ingenieur",
+                          "def":  "Engineer"
+                      },
+                      {
+                          "term":  "das Jahr",
+                          "def":  "Year"
+                      },
+                      {
+                          "term":  "der Kaffee",
+                          "def":  "Coffee"
+                      },
+                      {
+                          "term":  "die Kellnerin",
+                          "def":  "Waitress"
+                      },
+                      {
+                          "term":  "das Kind",
+                          "def":  "Child"
+                      },
+                      {
+                          "term":  "der Kiosk",
+                          "def":  "Kiosk"
+                      },
+                      {
+                          "term":  "der Kurs",
+                          "def":  "Course"
+                      },
+                      {
+                          "term":  "das Land",
+                          "def":  "Country"
+                      },
+                      {
+                          "term":  "die Lehrerin",
+                          "def":  "Teacher"
+                      },
+                      {
+                          "term":  "die Leute",
+                          "def":  "People"
+                      },
+                      {
+                          "term":  "der Mann",
+                          "def":  "Man"
+                      },
+                      {
+                          "term":  "die Minute",
+                          "def":  "Minute"
+                      },
+                      {
+                          "term":  "der Moment",
+                          "def":  "Moment"
+                      },
+                      {
+                          "term":  "der Morgen",
+                          "def":  "Morning"
+                      },
+                      {
+                          "term":  "der Nachname",
+                          "def":  "Surname"
+                      },
+                      {
+                          "term":  "der Name",
+                          "def":  "Name"
+                      },
+                      {
+                          "term":  "das Neujahr",
+                          "def":  "New Year"
+                      },
+                      {
+                          "term":  "die Nummer",
+                          "def":  "Number"
+                      },
+                      {
+                          "term":  "das Österreich",
+                          "def":  "Austria"
+                      },
+                      {
+                          "term":  "der Pass",
+                          "def":  "Pass"
+                      },
+                      {
+                          "term":  "die Person",
+                          "def":  "Person"
+                      },
+                      {
+                          "term":  "der Platz",
+                          "def":  "Place"
+                      },
+                      {
+                          "term":  "das Radio",
+                          "def":  "Radio"
+                      },
+                      {
+                          "term":  "das Risiko",
+                          "def":  "Risk"
+                      },
+                      {
+                          "term":  "die Schokolade",
+                          "def":  "Chocolate"
+                      },
+                      {
+                          "term":  "die Schweiz",
+                          "def":  "Switzerland"
+                      },
+                      {
+                          "term":  "das Sofa",
+                          "def":  "Sofa"
+                      },
+                      {
+                          "term":  "die Sprache",
+                          "def":  "Language"
+                      },
+                      {
+                          "term":  "die Stadt",
+                          "def":  "City"
+                      },
+                      {
+                          "term":  "der Tag",
+                          "def":  "Day"
+                      },
+                      {
+                          "term":  "der Taxifahrer",
+                          "def":  "Taxi Driver"
+                      },
+                      {
+                          "term":  "der Tee",
+                          "def":  "Tea"
+                      },
+                      {
+                          "term":  "das Telefon",
+                          "def":  "Telephone"
+                      },
+                      {
+                          "term":  "die Telefonnummer",
+                          "def":  "Telephone Number"
+                      },
+                      {
+                          "term":  "der Text",
+                          "def":  "Text"
+                      },
+                      {
+                          "term":  "der Tourist",
+                          "def":  "Tourist"
+                      },
+                      {
+                          "term":  "der Vorname",
+                          "def":  "First Name"
+                      },
+                      {
+                          "term":  "das Wort",
+                          "def":  "Word"
+                      },
+                      {
+                          "term":  "die Zahl",
+                          "def":  "Number"
+                      },
+                      {
+                          "term":  "die Zeit",
+                          "def":  "Time"
+                      },
+                      {
+                          "term":  "der Zettel",
+                          "def":  "Piece of Paper"
+                      },
+                      {
+                          "term":  "die Zigarette",
+                          "def":  "Cigarette"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 1 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "antworten",
+                          "def":  "to answer"
+                      },
+                      {
+                          "term":  "arbeiten",
+                          "def":  "to work"
+                      },
+                      {
+                          "term":  "dauern",
+                          "def":  "to last"
+                      },
+                      {
+                          "term":  "entschuldigen",
+                          "def":  "to apologise"
+                      },
+                      {
+                          "term":  "fliegen",
+                          "def":  "to fly"
+                      },
+                      {
+                          "term":  "fragen",
+                          "def":  "to ask"
+                      },
+                      {
+                          "term":  "heißen",
+                          "def":  "to be called"
+                      },
+                      {
+                          "term":  "hören",
+                          "def":  "to hear"
+                      },
+                      {
+                          "term":  "ist (sein)",
+                          "def":  "is (to be)"
+                      },
+                      {
+                          "term":  "kennen",
+                          "def":  "to know"
+                      },
+                      {
+                          "term":  "kommen",
+                          "def":  "to come"
+                      },
+                      {
+                          "term":  "leben",
+                          "def":  "to live"
+                      },
+                      {
+                          "term":  "lernen",
+                          "def":  "to learn"
+                      },
+                      {
+                          "term":  "lesen",
+                          "def":  "to read"
+                      },
+                      {
+                          "term":  "lieben",
+                          "def":  "to love"
+                      },
+                      {
+                          "term":  "möchten",
+                          "def":  "to like"
+                      },
+                      {
+                          "term":  "sagen",
+                          "def":  "to say"
+                      },
+                      {
+                          "term":  "schreiben",
+                          "def":  "to write"
+                      },
+                      {
+                          "term":  "sind (sein)",
+                          "def":  "are (to be)"
+                      },
+                      {
+                          "term":  "spielen",
+                          "def":  "to play"
+                      },
+                      {
+                          "term":  "sprechen",
+                          "def":  "to speak"
+                      },
+                      {
+                          "term":  "suchen",
+                          "def":  "to look for"
+                      },
+                      {
+                          "term":  "wohnen",
+                          "def":  "to live"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 1 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "groß",
+                          "def":  "big, tall"
+                      },
+                      {
+                          "term":  "gut",
+                          "def":  "good"
+                      },
+                      {
+                          "term":  "höflich",
+                          "def":  "polite"
+                      },
+                      {
+                          "term":  "richtig",
+                          "def":  "correct"
+                      },
+                      {
+                          "term":  "willkommen",
+                          "def":  "welcome"
+                      },
+                      {
+                          "term":  "alt",
+                          "def":  "old"
+                      },
+                      {
+                          "term":  "jung",
+                          "def":  "young"
+                      },
+                      {
+                          "term":  "neu",
+                          "def":  "new"
+                      },
+                      {
+                          "term":  "altmodisch",
+                          "def":  "old fashioned"
+                      },
+                      {
+                          "term":  "modern",
+                          "def":  "modern"
+                      },
+                      {
+                          "term":  "angenehm",
+                          "def":  "comfortable, pleasant"
+                      },
+                      {
+                          "term":  "unangenehm",
+                          "def":  "uncomfortable"
+                      },
+                      {
+                          "term":  "anwesend",
+                          "def":  "present"
+                      },
+                      {
+                          "term":  "abwesend",
+                          "def":  "absent"
+                      },
+                      {
+                          "term":  "bekannt",
+                          "def":  "known"
+                      },
+                      {
+                          "term":  "unbekannt",
+                          "def":  "unknown"
+                      },
+                      {
+                          "term":  "bequem",
+                          "def":  "comfortable, comfortably"
+                      },
+                      {
+                          "term":  "unbequem",
+                          "def":  "uncomfortable, inconvenient"
+                      },
+                      {
+                          "term":  "breit",
+                          "def":  "wide"
+                      },
+                      {
+                          "term":  "eng",
+                          "def":  "tight"
+                      },
+                      {
+                          "term":  "dick",
+                          "def":  "fat, thick"
+                      },
+                      {
+                          "term":  "dünn",
+                          "def":  "thin, skinny"
+                      },
+                      {
+                          "term":  "eckig",
+                          "def":  "square"
+                      },
+                      {
+                          "term":  "rund",
+                          "def":  "round"
+                      },
+                      {
+                          "term":  "ehrlich",
+                          "def":  "honest"
+                      },
+                      {
+                          "term":  "unehrlich",
+                          "def":  "dishonest"
+                      },
+                      {
+                          "term":  "empfindlich",
+                          "def":  "sensitive"
+                      },
+                      {
+                          "term":  "unempfindlich",
+                          "def":  "not sensitive"
+                      },
+                      {
+                          "term":  "erster",
+                          "def":  "first"
+                      },
+                      {
+                          "term":  "letzter",
+                          "def":  "last"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 1 - Other words",
+        "desc":  "Greetings, question words, prepositions and more",
+        "cards":  [
+                      {
+                          "term":  "alle",
+                          "def":  "all"
+                      },
+                      {
+                          "term":  "als",
+                          "def":  "as"
+                      },
+                      {
+                          "term":  "auch",
+                          "def":  "also"
+                      },
+                      {
+                          "term":  "auf Englisch",
+                          "def":  "in English"
+                      },
+                      {
+                          "term":  "Auf Wiedersehen",
+                          "def":  "Goodbye"
+                      },
+                      {
+                          "term":  "aus",
+                          "def":  "from/out of"
+                      },
+                      {
+                          "term":  "bei",
+                          "def":  "at"
+                      },
+                      {
+                          "term":  "bitte",
+                          "def":  "please"
+                      },
+                      {
+                          "term":  "da",
+                          "def":  "there"
+                      },
+                      {
+                          "term":  "danke",
+                          "def":  "thank you"
+                      },
+                      {
+                          "term":  "für",
+                          "def":  "for"
+                      },
+                      {
+                          "term":  "Hallo",
+                          "def":  "Hello"
+                      },
+                      {
+                          "term":  "heute",
+                          "def":  "today"
+                      },
+                      {
+                          "term":  "hier",
+                          "def":  "here"
+                      },
+                      {
+                          "term":  "immer",
+                          "def":  "always"
+                      },
+                      {
+                          "term":  "in",
+                          "def":  "in"
+                      },
+                      {
+                          "term":  "in der Nähe",
+                          "def":  "nearby"
+                      },
+                      {
+                          "term":  "ja",
+                          "def":  "yes"
+                      },
+                      {
+                          "term":  "jetzt",
+                          "def":  "now"
+                      },
+                      {
+                          "term":  "später",
+                          "def":  "later"
+                      },
+                      {
+                          "term":  "mit",
+                          "def":  "with"
+                      },
+                      {
+                          "term":  "nach",
+                          "def":  "to"
+                      },
+                      {
+                          "term":  "nein",
+                          "def":  "no"
+                      },
+                      {
+                          "term":  "nicht",
+                          "def":  "don\u0027t/not"
+                      },
+                      {
+                          "term":  "noch einmal",
+                          "def":  "once again"
+                      },
+                      {
+                          "term":  "oder",
+                          "def":  "or"
+                      },
+                      {
+                          "term":  "schon",
+                          "def":  "already"
+                      },
+                      {
+                          "term":  "sehr",
+                          "def":  "very"
+                      },
+                      {
+                          "term":  "seit",
+                          "def":  "since"
+                      },
+                      {
+                          "term":  "Tschüss",
+                          "def":  "Bye"
+                      },
+                      {
+                          "term":  "und",
+                          "def":  "and"
+                      },
+                      {
+                          "term":  "unterwegs",
+                          "def":  "on the way"
+                      },
+                      {
+                          "term":  "viel",
+                          "def":  "much/a lot"
+                      },
+                      {
+                          "term":  "von",
+                          "def":  "from"
+                      },
+                      {
+                          "term":  "was?",
+                          "def":  "What?"
+                      },
+                      {
+                          "term":  "wenig",
+                          "def":  "a little"
+                      },
+                      {
+                          "term":  "wie?",
+                          "def":  "how?"
+                      },
+                      {
+                          "term":  "wo?",
+                          "def":  "Where?"
+                      },
+                      {
+                          "term":  "woher?",
+                          "def":  "where from?"
+                      },
+                      {
+                          "term":  "wohin?",
+                          "def":  "where to?"
+                      },
+                      {
+                          "term":  "zum (zu)",
+                          "def":  "to the/for the"
+                      }
+                  ]
+    }
+]

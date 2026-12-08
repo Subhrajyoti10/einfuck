@@ -1,0 +1,800 @@
+[
+    {
+        "title":  "A2 Lesson 6 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Abschnitt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Angst",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Aufenthalt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Ausstellung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Autor",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Ball",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bau",
+                          "def":  "der (here singular only)"
+                      },
+                      {
+                          "term":  "Baum",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bericht",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Beruf",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Blatt",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Blume",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Briefmarke",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Buntpapier",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Bürgermeister",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Diskussion",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Eindruck",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Einfluss",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Erfahrung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Erinnerung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Erziehung",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Fest",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Fehler",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Feuer",
+                          "def":  "das (here singular only)"
+                      },
+                      {
+                          "term":  "Freiheit",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Geburt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Gegenteil",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Gegenwart",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Geschwister",
+                          "def":  "die (plural)"
+                      },
+                      {
+                          "term":  "Grenze",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Hochzeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Junge",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kindergarten",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kontakt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kraft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kritik",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Lehrer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Mädchen",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Märchen",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Mauer",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Menschheit",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Meinung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Nachrichten",
+                          "def":  "die (plural)"
+                      },
+                      {
+                          "term":  "Öffentlichkeit",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Rest",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Regen",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Reihenfolge",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Sänger",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schiff",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Schlag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schritt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Spaziergang",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Spur",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Stimmung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Tod",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Vergangenheit",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Vorurteil",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Werk",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Wind",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wirklichkeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Zufall",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Zustand",
+                          "def":  "der"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 6 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "der Abschnitt",
+                          "def":  "section, passage"
+                      },
+                      {
+                          "term":  "die Angst",
+                          "def":  "fear, anxiety"
+                      },
+                      {
+                          "term":  "der Aufenthalt",
+                          "def":  "stay"
+                      },
+                      {
+                          "term":  "die Ausstellung",
+                          "def":  "exhibition"
+                      },
+                      {
+                          "term":  "der Autor",
+                          "def":  "author, writer"
+                      },
+                      {
+                          "term":  "der Ball",
+                          "def":  "ball"
+                      },
+                      {
+                          "term":  "der Bau",
+                          "def":  "construction, building"
+                      },
+                      {
+                          "term":  "der Baum",
+                          "def":  "tree"
+                      },
+                      {
+                          "term":  "der Bericht",
+                          "def":  "report"
+                      },
+                      {
+                          "term":  "der Beruf",
+                          "def":  "profession, job"
+                      },
+                      {
+                          "term":  "das Blatt",
+                          "def":  "sheet (of paper); leaf"
+                      },
+                      {
+                          "term":  "die Blume",
+                          "def":  "flower"
+                      },
+                      {
+                          "term":  "die Briefmarke",
+                          "def":  "postage stamp"
+                      },
+                      {
+                          "term":  "das Buntpapier",
+                          "def":  "coloured paper"
+                      },
+                      {
+                          "term":  "der Bürgermeister",
+                          "def":  "mayor"
+                      },
+                      {
+                          "term":  "die Diskussion",
+                          "def":  "discussion"
+                      },
+                      {
+                          "term":  "der Eindruck",
+                          "def":  "impression"
+                      },
+                      {
+                          "term":  "der Einfluss",
+                          "def":  "influence"
+                      },
+                      {
+                          "term":  "die Erfahrung",
+                          "def":  "experience"
+                      },
+                      {
+                          "term":  "die Erinnerung",
+                          "def":  "memory; reminder"
+                      },
+                      {
+                          "term":  "die Erziehung",
+                          "def":  "upbringing, education"
+                      },
+                      {
+                          "term":  "das Fest",
+                          "def":  "festival, celebration"
+                      },
+                      {
+                          "term":  "der Fehler",
+                          "def":  "mistake, error"
+                      },
+                      {
+                          "term":  "das Feuer",
+                          "def":  "fire"
+                      },
+                      {
+                          "term":  "die Freiheit",
+                          "def":  "freedom"
+                      },
+                      {
+                          "term":  "die Geburt",
+                          "def":  "birth"
+                      },
+                      {
+                          "term":  "das Gegenteil",
+                          "def":  "opposite"
+                      },
+                      {
+                          "term":  "die Gegenwart",
+                          "def":  "present (time)"
+                      },
+                      {
+                          "term":  "die Geschwister",
+                          "def":  "siblings (plural)"
+                      },
+                      {
+                          "term":  "die Grenze",
+                          "def":  "border, boundary"
+                      },
+                      {
+                          "term":  "die Hochzeit",
+                          "def":  "wedding"
+                      },
+                      {
+                          "term":  "der Junge",
+                          "def":  "boy"
+                      },
+                      {
+                          "term":  "der Kindergarten",
+                          "def":  "nursery school, kindergarten"
+                      },
+                      {
+                          "term":  "der Kontakt",
+                          "def":  "contact"
+                      },
+                      {
+                          "term":  "die Kraft",
+                          "def":  "strength, power"
+                      },
+                      {
+                          "term":  "die Kritik",
+                          "def":  "criticism; review"
+                      },
+                      {
+                          "term":  "der Lehrer",
+                          "def":  "teacher (male)"
+                      },
+                      {
+                          "term":  "das Mädchen",
+                          "def":  "girl"
+                      },
+                      {
+                          "term":  "das Märchen",
+                          "def":  "fairy tale"
+                      },
+                      {
+                          "term":  "die Mauer",
+                          "def":  "wall (outside)"
+                      },
+                      {
+                          "term":  "die Menschheit",
+                          "def":  "humanity, mankind"
+                      },
+                      {
+                          "term":  "die Meinung",
+                          "def":  "opinion"
+                      },
+                      {
+                          "term":  "die Nachrichten",
+                          "def":  "news (plural)"
+                      },
+                      {
+                          "term":  "die Öffentlichkeit",
+                          "def":  "the public"
+                      },
+                      {
+                          "term":  "der Rest",
+                          "def":  "rest, remainder"
+                      },
+                      {
+                          "term":  "der Regen",
+                          "def":  "rain"
+                      },
+                      {
+                          "term":  "die Reihenfolge",
+                          "def":  "order, sequence"
+                      },
+                      {
+                          "term":  "der Sänger",
+                          "def":  "singer (male)"
+                      },
+                      {
+                          "term":  "das Schiff",
+                          "def":  "ship"
+                      },
+                      {
+                          "term":  "der Schlag",
+                          "def":  "blow, hit; beat"
+                      },
+                      {
+                          "term":  "der Schritt",
+                          "def":  "step"
+                      },
+                      {
+                          "term":  "der Spaziergang",
+                          "def":  "walk, stroll"
+                      },
+                      {
+                          "term":  "die Spur",
+                          "def":  "trace, track"
+                      },
+                      {
+                          "term":  "die Stimmung",
+                          "def":  "mood, atmosphere"
+                      },
+                      {
+                          "term":  "der Tod",
+                          "def":  "death"
+                      },
+                      {
+                          "term":  "die Vergangenheit",
+                          "def":  "past"
+                      },
+                      {
+                          "term":  "das Vorurteil",
+                          "def":  "prejudice"
+                      },
+                      {
+                          "term":  "das Werk",
+                          "def":  "work (of art); factory, plant"
+                      },
+                      {
+                          "term":  "der Wind",
+                          "def":  "wind"
+                      },
+                      {
+                          "term":  "die Wirklichkeit",
+                          "def":  "reality"
+                      },
+                      {
+                          "term":  "der Zufall",
+                          "def":  "coincidence, chance"
+                      },
+                      {
+                          "term":  "der Zustand",
+                          "def":  "condition, state"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 6 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "abhängig sein von + Dat.",
+                          "def":  "to depend on, to be dependent on"
+                      },
+                      {
+                          "term":  "anlächeln + Akk.",
+                          "def":  "to smile at"
+                      },
+                      {
+                          "term":  "beeinflussen + Akk.",
+                          "def":  "to influence"
+                      },
+                      {
+                          "term":  "begann (Präteritum von beginnen)",
+                          "def":  "began"
+                      },
+                      {
+                          "term":  "blieb (Präteritum von bleiben); es blieb wenig Zeit",
+                          "def":  "stayed, remained; there was little time left"
+                      },
+                      {
+                          "term":  "brennen",
+                          "def":  "to burn"
+                      },
+                      {
+                          "term":  "da sein für + Akk.",
+                          "def":  "to be there for (someone)"
+                      },
+                      {
+                          "term":  "entscheiden + Akk.",
+                          "def":  "to decide"
+                      },
+                      {
+                          "term":  "erfinden + Akk.",
+                          "def":  "to invent"
+                      },
+                      {
+                          "term":  "erinnern + Akk. + an + Akk.",
+                          "def":  "to remind (someone of something)"
+                      },
+                      {
+                          "term":  "fuhr (Präteritum von fahren)",
+                          "def":  "drove, went (by vehicle)"
+                      },
+                      {
+                          "term":  "gab (Präteritum von geben); ein Konzert geben",
+                          "def":  "gave; to give a concert"
+                      },
+                      {
+                          "term":  "ging (Präteritum von gehen); auf Reisen gehen",
+                          "def":  "went; to go travelling"
+                      },
+                      {
+                          "term":  "gründen + Akk.",
+                          "def":  "to found, to establish"
+                      },
+                      {
+                          "term":  "in die Nase steigen + Dat.",
+                          "def":  "(a smell) to reach someone\u0027s nose"
+                      },
+                      {
+                          "term":  "konzentrierte; sich konzentrieren auf + Akk.",
+                          "def":  "concentrated; to concentrate on"
+                      },
+                      {
+                          "term":  "lösen + Akk.",
+                          "def":  "to solve"
+                      },
+                      {
+                          "term":  "malen + Akk.",
+                          "def":  "to paint"
+                      },
+                      {
+                          "term":  "produzieren + Akk.",
+                          "def":  "to produce"
+                      },
+                      {
+                          "term":  "riechen + Akk. / nach + Dat.",
+                          "def":  "to smell / to smell of"
+                      },
+                      {
+                          "term":  "schaffen + Akk.",
+                          "def":  "to create; to manage"
+                      },
+                      {
+                          "term":  "schien (Präteritum von scheinen)",
+                          "def":  "seemed; shone"
+                      },
+                      {
+                          "term":  "schmecken",
+                          "def":  "to taste"
+                      },
+                      {
+                          "term":  "schließen",
+                          "def":  "to close, to shut"
+                      },
+                      {
+                          "term":  "sich verstecken",
+                          "def":  "to hide"
+                      },
+                      {
+                          "term":  "sorgen für + Akk.",
+                          "def":  "to take care of, to provide for"
+                      },
+                      {
+                          "term":  "sprach (Präteritum von sprechen)",
+                          "def":  "spoke"
+                      },
+                      {
+                          "term":  "starb (Präteritum von sterben)",
+                          "def":  "died"
+                      },
+                      {
+                          "term":  "teilen + Akk.",
+                          "def":  "to share, to divide"
+                      },
+                      {
+                          "term":  "trennen + Akk.",
+                          "def":  "to separate"
+                      },
+                      {
+                          "term":  "treiben",
+                          "def":  "to drift, to float; to drive (cattle)"
+                      },
+                      {
+                          "term":  "verändern + Akk.",
+                          "def":  "to change"
+                      },
+                      {
+                          "term":  "verbrachte (Präteritum von verbringen)",
+                          "def":  "spent (time)"
+                      },
+                      {
+                          "term":  "verbringen + Akk.",
+                          "def":  "to spend (time)"
+                      },
+                      {
+                          "term":  "verbunden (Partizip II von verbinden)",
+                          "def":  "connected, linked"
+                      },
+                      {
+                          "term":  "verwenden + Akk.",
+                          "def":  "to use"
+                      },
+                      {
+                          "term":  "war (Präteritum von sein)",
+                          "def":  "was"
+                      },
+                      {
+                          "term":  "zuordnen + Dat. + Akk.",
+                          "def":  "to match, to assign (something to something)"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 6 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "geboren",
+                          "def":  "born"
+                      },
+                      {
+                          "term":  "gefährlich",
+                          "def":  "dangerous"
+                      },
+                      {
+                          "term":  "heiß",
+                          "def":  "hot"
+                      },
+                      {
+                          "term":  "leicht",
+                          "def":  "easy; light (in weight)"
+                      },
+                      {
+                          "term":  "manch-",
+                          "def":  "some, many a"
+                      },
+                      {
+                          "term":  "menschlich",
+                          "def":  "human; humane"
+                      },
+                      {
+                          "term":  "mündlich",
+                          "def":  "oral, spoken"
+                      },
+                      {
+                          "term":  "nötig",
+                          "def":  "necessary"
+                      },
+                      {
+                          "term":  "politisch",
+                          "def":  "political"
+                      },
+                      {
+                          "term":  "positiv",
+                          "def":  "positive"
+                      },
+                      {
+                          "term":  "schriftlich",
+                          "def":  "written, in writing"
+                      },
+                      {
+                          "term":  "tief",
+                          "def":  "deep; low"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 6 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "alleine",
+                          "def":  "alone"
+                      },
+                      {
+                          "term":  "auf Wunsch",
+                          "def":  "on request"
+                      },
+                      {
+                          "term":  "bestimmt",
+                          "def":  "definitely, certainly"
+                      },
+                      {
+                          "term":  "bloß nicht",
+                          "def":  "whatever you do, don\u0027t; definitely not"
+                      },
+                      {
+                          "term":  "damit",
+                          "def":  "so that, in order that"
+                      },
+                      {
+                          "term":  "draußen",
+                          "def":  "outside, outdoors"
+                      },
+                      {
+                          "term":  "endlich",
+                          "def":  "finally, at last"
+                      },
+                      {
+                          "term":  "erst mal",
+                          "def":  "first of all, for now"
+                      },
+                      {
+                          "term":  "ganz",
+                          "def":  "whole; quite, completely"
+                      },
+                      {
+                          "term":  "gegenüber",
+                          "def":  "opposite, across from"
+                      },
+                      {
+                          "term":  "mit neun Jahren",
+                          "def":  "at the age of nine"
+                      },
+                      {
+                          "term":  "na ja",
+                          "def":  "oh well"
+                      },
+                      {
+                          "term":  "nachdem",
+                          "def":  "after (conjunction)"
+                      },
+                      {
+                          "term":  "nachher",
+                          "def":  "afterwards, later on"
+                      },
+                      {
+                          "term":  "nun",
+                          "def":  "now"
+                      },
+                      {
+                          "term":  "plötzlich",
+                          "def":  "suddenly"
+                      },
+                      {
+                          "term":  "selber",
+                          "def":  "myself, yourself, etc. (Ich mache es selber.)"
+                      },
+                      {
+                          "term":  "seine Ruhe haben",
+                          "def":  "to be left in peace"
+                      }
+                  ]
+    }
+]

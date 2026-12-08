@@ -1,0 +1,640 @@
+[
+    {
+        "title":  "A1 Lesson 7 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Art",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bahnhof",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Besucher",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Blick",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Brille",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bus",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Dom",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Eingang",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Ferien",
+                          "def":  "die (plural only)"
+                      },
+                      {
+                          "term":  "Fest",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Flugzeug",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Garten",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gebäude",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Gras",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Internet",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Jugendherberge",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kirche",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kostüm",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Kultur",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Mauer",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Motorrad",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Parlament",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Polizei",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Post",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "(Post)Karte",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Regierung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Reise",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Rest",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Richtung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "S-Bahn",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "See",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Sehenswürdigkeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Silvester",
+                          "def":  "der/das (singular only)"
+                      },
+                      {
+                          "term":  "Stadtplan",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Station",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Stein",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Straßenbahn",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Symbol",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Tanz",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Tier",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "U-Bahn",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Überschrift",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Vorstellungsgespräch",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Weg",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Weihnachten",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Wetter",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Wiese",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ziel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Zuhause",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Zuschauer",
+                          "def":  "der"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 7 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die Art",
+                          "def":  "kind, type; manner"
+                      },
+                      {
+                          "term":  "der Bahnhof",
+                          "def":  "train station"
+                      },
+                      {
+                          "term":  "der Besucher",
+                          "def":  "visitor"
+                      },
+                      {
+                          "term":  "der Blick",
+                          "def":  "look, glance; view"
+                      },
+                      {
+                          "term":  "die Brille",
+                          "def":  "glasses"
+                      },
+                      {
+                          "term":  "der Bus",
+                          "def":  "bus"
+                      },
+                      {
+                          "term":  "der Dom",
+                          "def":  "cathedral"
+                      },
+                      {
+                          "term":  "der Eingang",
+                          "def":  "entrance"
+                      },
+                      {
+                          "term":  "die Ferien",
+                          "def":  "holidays, vacation (plural only)"
+                      },
+                      {
+                          "term":  "das Fest",
+                          "def":  "festival, celebration, party"
+                      },
+                      {
+                          "term":  "das Flugzeug",
+                          "def":  "airplane"
+                      },
+                      {
+                          "term":  "der Garten",
+                          "def":  "garden"
+                      },
+                      {
+                          "term":  "das Gebäude",
+                          "def":  "building"
+                      },
+                      {
+                          "term":  "das Gras",
+                          "def":  "grass"
+                      },
+                      {
+                          "term":  "das Internet",
+                          "def":  "internet"
+                      },
+                      {
+                          "term":  "die Jugendherberge",
+                          "def":  "youth hostel"
+                      },
+                      {
+                          "term":  "die Kirche",
+                          "def":  "church"
+                      },
+                      {
+                          "term":  "das Kostüm",
+                          "def":  "costume"
+                      },
+                      {
+                          "term":  "die Kultur",
+                          "def":  "culture"
+                      },
+                      {
+                          "term":  "die Mauer",
+                          "def":  "wall"
+                      },
+                      {
+                          "term":  "das Motorrad",
+                          "def":  "motorbike"
+                      },
+                      {
+                          "term":  "das Parlament",
+                          "def":  "parliament"
+                      },
+                      {
+                          "term":  "die Polizei",
+                          "def":  "police"
+                      },
+                      {
+                          "term":  "die Post",
+                          "def":  "mail, post; post office"
+                      },
+                      {
+                          "term":  "die (Post)Karte",
+                          "def":  "postcard"
+                      },
+                      {
+                          "term":  "die Regierung",
+                          "def":  "government"
+                      },
+                      {
+                          "term":  "die Reise",
+                          "def":  "journey, trip"
+                      },
+                      {
+                          "term":  "der Rest",
+                          "def":  "rest, remainder"
+                      },
+                      {
+                          "term":  "die Richtung",
+                          "def":  "direction"
+                      },
+                      {
+                          "term":  "die S-Bahn",
+                          "def":  "suburban railway"
+                      },
+                      {
+                          "term":  "der See",
+                          "def":  "lake"
+                      },
+                      {
+                          "term":  "die Sehenswürdigkeit",
+                          "def":  "tourist attraction, sight"
+                      },
+                      {
+                          "term":  "der/das Silvester",
+                          "def":  "New Year\u0027s Eve"
+                      },
+                      {
+                          "term":  "der Stadtplan",
+                          "def":  "city map"
+                      },
+                      {
+                          "term":  "die Station",
+                          "def":  "station, stop"
+                      },
+                      {
+                          "term":  "der Stein",
+                          "def":  "stone"
+                      },
+                      {
+                          "term":  "die Straßenbahn",
+                          "def":  "tram"
+                      },
+                      {
+                          "term":  "das Symbol",
+                          "def":  "symbol"
+                      },
+                      {
+                          "term":  "der Tanz",
+                          "def":  "dance"
+                      },
+                      {
+                          "term":  "das Tier",
+                          "def":  "animal"
+                      },
+                      {
+                          "term":  "die U-Bahn",
+                          "def":  "underground, subway"
+                      },
+                      {
+                          "term":  "die Überschrift",
+                          "def":  "headline, heading"
+                      },
+                      {
+                          "term":  "das Vorstellungsgespräch",
+                          "def":  "job interview"
+                      },
+                      {
+                          "term":  "der Weg",
+                          "def":  "path, way"
+                      },
+                      {
+                          "term":  "das Weihnachten",
+                          "def":  "Christmas"
+                      },
+                      {
+                          "term":  "das Wetter",
+                          "def":  "weather"
+                      },
+                      {
+                          "term":  "die Wiese",
+                          "def":  "meadow"
+                      },
+                      {
+                          "term":  "das Ziel",
+                          "def":  "aim, goal; destination"
+                      },
+                      {
+                          "term":  "das Zuhause",
+                          "def":  "home"
+                      },
+                      {
+                          "term":  "der Zuschauer",
+                          "def":  "spectator, viewer"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 7 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "abfahren",
+                          "def":  "to depart, to drive off"
+                      },
+                      {
+                          "term":  "arbeiten",
+                          "def":  "to work"
+                      },
+                      {
+                          "term":  "ansehen",
+                          "def":  "to look at"
+                      },
+                      {
+                          "term":  "benutzen",
+                          "def":  "to use"
+                      },
+                      {
+                          "term":  "bleiben",
+                          "def":  "to stay"
+                      },
+                      {
+                          "term":  "buchen",
+                          "def":  "to book"
+                      },
+                      {
+                          "term":  "essen",
+                          "def":  "to eat"
+                      },
+                      {
+                          "term":  "fahren",
+                          "def":  "to drive; to go (by vehicle)"
+                      },
+                      {
+                          "term":  "fragen",
+                          "def":  "to ask"
+                      },
+                      {
+                          "term":  "frühstücken",
+                          "def":  "to have breakfast"
+                      },
+                      {
+                          "term":  "gehen",
+                          "def":  "to go"
+                      },
+                      {
+                          "term":  "gratulieren",
+                          "def":  "to congratulate"
+                      },
+                      {
+                          "term":  "kaufen",
+                          "def":  "to buy"
+                      },
+                      {
+                          "term":  "kennenlernen",
+                          "def":  "to get to know"
+                      },
+                      {
+                          "term":  "klappen",
+                          "def":  "to work out"
+                      },
+                      {
+                          "term":  "laufen",
+                          "def":  "to run; to walk"
+                      },
+                      {
+                          "term":  "leihen",
+                          "def":  "to lend, to borrow"
+                      },
+                      {
+                          "term":  "lesen",
+                          "def":  "to read"
+                      },
+                      {
+                          "term":  "melden",
+                          "def":  "to report, to notify"
+                      },
+                      {
+                          "term":  "machen",
+                          "def":  "to do, to make"
+                      },
+                      {
+                          "term":  "mitbringen",
+                          "def":  "to bring along"
+                      },
+                      {
+                          "term":  "nehmen",
+                          "def":  "to take"
+                      },
+                      {
+                          "term":  "passieren",
+                          "def":  "to happen"
+                      },
+                      {
+                          "term":  "schaffen",
+                          "def":  "to manage, to accomplish"
+                      },
+                      {
+                          "term":  "schicken",
+                          "def":  "to send"
+                      },
+                      {
+                          "term":  "schlafen",
+                          "def":  "to sleep"
+                      },
+                      {
+                          "term":  "sehen",
+                          "def":  "to see"
+                      },
+                      {
+                          "term":  "suchen",
+                          "def":  "to look for, to search"
+                      },
+                      {
+                          "term":  "trinken",
+                          "def":  "to drink"
+                      },
+                      {
+                          "term":  "verbinden mit",
+                          "def":  "to connect with"
+                      },
+                      {
+                          "term":  "vereinbaren",
+                          "def":  "to agree, to arrange"
+                      },
+                      {
+                          "term":  "vermissen",
+                          "def":  "to miss"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 7 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "bunt",
+                          "def":  "colorful"
+                      },
+                      {
+                          "term":  "direkt",
+                          "def":  "direct"
+                      },
+                      {
+                          "term":  "fremd",
+                          "def":  "foreign, strange"
+                      },
+                      {
+                          "term":  "herrlich",
+                          "def":  "glorious, magnificent"
+                      },
+                      {
+                          "term":  "(multi)kulturell",
+                          "def":  "(multi)cultural"
+                      },
+                      {
+                          "term":  "neugierig",
+                          "def":  "curious, nosy"
+                      },
+                      {
+                          "term":  "schrecklich",
+                          "def":  "awful, terrible"
+                      },
+                      {
+                          "term":  "täglich",
+                          "def":  "daily"
+                      },
+                      {
+                          "term":  "typisch",
+                          "def":  "typical"
+                      },
+                      {
+                          "term":  "völlig",
+                          "def":  "completely, totally"
+                      },
+                      {
+                          "term":  "weit",
+                          "def":  "far; wide"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 7 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "durch (durch die Stadt)",
+                          "def":  "through (through the city)"
+                      },
+                      {
+                          "term":  "eigentlich",
+                          "def":  "actually"
+                      },
+                      {
+                          "term":  "entweder … oder",
+                          "def":  "either … or"
+                      },
+                      {
+                          "term":  "geradeaus",
+                          "def":  "straight ahead"
+                      },
+                      {
+                          "term":  "hoffentlich",
+                          "def":  "hopefully"
+                      },
+                      {
+                          "term":  "Lieblings-",
+                          "def":  "favorite (as a prefix: Lieblingsessen)"
+                      },
+                      {
+                          "term":  "öfter",
+                          "def":  "more often"
+                      },
+                      {
+                          "term":  "verabredet sein",
+                          "def":  "to have a date / plans to meet"
+                      },
+                      {
+                          "term":  "zu Fuß",
+                          "def":  "on foot"
+                      }
+                  ]
+    }
+]

@@ -1,0 +1,420 @@
+[
+    {
+        "title":  "A2 Lesson 1 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "23-Jährige",
+                          "def":  "die/der"
+                      },
+                      {
+                          "term":  "Angst (vor + Dat.)",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bekannte",
+                          "def":  "die/der"
+                      },
+                      {
+                          "term":  "Form",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Freundschaft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Geburt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Grund",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Inhalt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Jugend",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Jugendliche",
+                          "def":  "die/der"
+                      },
+                      {
+                          "term":  "junge Leute",
+                          "def":  "die (plural)"
+                      },
+                      {
+                          "term":  "Klingel",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Konferenz",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kreis",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Lehre",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Lehrling",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Meister",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Miete",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Studentenwohnheim",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Studentin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Trend",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wagen",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Weg",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Werkstatt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Werkzeug",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Zweizimmerwohnung",
+                          "def":  "die"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 1 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die/der 23-Jährige",
+                          "def":  "23-year-old"
+                      },
+                      {
+                          "term":  "die Angst (vor + Dat.)",
+                          "def":  "fear (of)"
+                      },
+                      {
+                          "term":  "die/der Bekannte",
+                          "def":  "acquaintance"
+                      },
+                      {
+                          "term":  "die Form",
+                          "def":  "form, shape"
+                      },
+                      {
+                          "term":  "die Freundschaft",
+                          "def":  "friendship"
+                      },
+                      {
+                          "term":  "die Geburt",
+                          "def":  "birth"
+                      },
+                      {
+                          "term":  "der Grund",
+                          "def":  "reason, cause"
+                      },
+                      {
+                          "term":  "der Inhalt",
+                          "def":  "content, contents"
+                      },
+                      {
+                          "term":  "die Jugend",
+                          "def":  "youth, adolescence"
+                      },
+                      {
+                          "term":  "die/der Jugendliche",
+                          "def":  "young person, teenager"
+                      },
+                      {
+                          "term":  "die junge Leute",
+                          "def":  "young people (plural)"
+                      },
+                      {
+                          "term":  "die Klingel",
+                          "def":  "(door)bell"
+                      },
+                      {
+                          "term":  "die Konferenz",
+                          "def":  "conference, meeting"
+                      },
+                      {
+                          "term":  "der Kreis",
+                          "def":  "circle"
+                      },
+                      {
+                          "term":  "die Lehre",
+                          "def":  "apprenticeship; teaching"
+                      },
+                      {
+                          "term":  "der Lehrling",
+                          "def":  "apprentice, trainee"
+                      },
+                      {
+                          "term":  "der Meister",
+                          "def":  "master (craftsman)"
+                      },
+                      {
+                          "term":  "die Miete",
+                          "def":  "rent"
+                      },
+                      {
+                          "term":  "das Studentenwohnheim",
+                          "def":  "student dorm, hall of residence"
+                      },
+                      {
+                          "term":  "die Studentin",
+                          "def":  "(female) student"
+                      },
+                      {
+                          "term":  "der Trend",
+                          "def":  "trend"
+                      },
+                      {
+                          "term":  "der Wagen",
+                          "def":  "car; carriage"
+                      },
+                      {
+                          "term":  "der Weg",
+                          "def":  "path, way"
+                      },
+                      {
+                          "term":  "die Werkstatt",
+                          "def":  "workshop, garage"
+                      },
+                      {
+                          "term":  "das Werkzeug",
+                          "def":  "tool"
+                      },
+                      {
+                          "term":  "die Zweizimmerwohnung",
+                          "def":  "two-room apartment"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 1 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "ausgezogen (Partizip II von ausziehen)",
+                          "def":  "moved out"
+                      },
+                      {
+                          "term":  "beendet (Partizip II von beenden)",
+                          "def":  "finished, completed"
+                      },
+                      {
+                          "term":  "bezahlen + Akk.",
+                          "def":  "to pay (for)"
+                      },
+                      {
+                          "term":  "durfte (Präteritum von dürfen)",
+                          "def":  "was allowed to"
+                      },
+                      {
+                          "term":  "folgen",
+                          "def":  "to follow, to obey"
+                      },
+                      {
+                          "term":  "gab (Präteritum von geben)",
+                          "def":  "gave"
+                      },
+                      {
+                          "term":  "hattet (Präteritum von haben, ihr)",
+                          "def":  "(you all) had"
+                      },
+                      {
+                          "term":  "heiraten",
+                          "def":  "to marry"
+                      },
+                      {
+                          "term":  "hoffen auf + Akk.",
+                          "def":  "to hope for"
+                      },
+                      {
+                          "term":  "konnte (Präteritum von können)",
+                          "def":  "could, was able to"
+                      },
+                      {
+                          "term":  "liefern + Akk.",
+                          "def":  "to deliver"
+                      },
+                      {
+                          "term":  "mieten + Akk.",
+                          "def":  "to rent"
+                      },
+                      {
+                          "term":  "mussten (Präteritum von müssen)",
+                          "def":  "had to"
+                      },
+                      {
+                          "term":  "rauchen",
+                          "def":  "to smoke"
+                      },
+                      {
+                          "term":  "reparieren",
+                          "def":  "to repair"
+                      },
+                      {
+                          "term":  "sich gut verstehen",
+                          "def":  "to get along well"
+                      },
+                      {
+                          "term":  "sich gewöhnen an + Akk.",
+                          "def":  "to get used to"
+                      },
+                      {
+                          "term":  "stören",
+                          "def":  "to disturb"
+                      },
+                      {
+                          "term":  "treffen",
+                          "def":  "to meet"
+                      },
+                      {
+                          "term":  "verreisen",
+                          "def":  "to go on a trip, to go away"
+                      },
+                      {
+                          "term":  "wollte (Präteritum von wollen)",
+                          "def":  "wanted to"
+                      },
+                      {
+                          "term":  "wurde (Präteritum von werden)",
+                          "def":  "became"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 1 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "automatisch",
+                          "def":  "automatic"
+                      },
+                      {
+                          "term":  "beliebt",
+                          "def":  "popular, well-liked"
+                      },
+                      {
+                          "term":  "schwanger",
+                          "def":  "pregnant"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 1 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "bloß",
+                          "def":  "only, merely"
+                      },
+                      {
+                          "term":  "da",
+                          "def":  "there; here"
+                      },
+                      {
+                          "term":  "damals",
+                          "def":  "back then, at that time"
+                      },
+                      {
+                          "term":  "dauernd",
+                          "def":  "constantly, all the time"
+                      },
+                      {
+                          "term":  "direkt",
+                          "def":  "directly, straight"
+                      },
+                      {
+                          "term":  "eben",
+                          "def":  "just; flat, even"
+                      },
+                      {
+                          "term":  "erst heute",
+                          "def":  "only today, not until today"
+                      },
+                      {
+                          "term":  "etwa",
+                          "def":  "about, approximately"
+                      },
+                      {
+                          "term":  "fast nichts",
+                          "def":  "next to nothing"
+                      },
+                      {
+                          "term":  "genug",
+                          "def":  "enough"
+                      },
+                      {
+                          "term":  "immer mal",
+                          "def":  "from time to time"
+                      },
+                      {
+                          "term":  "kaum",
+                          "def":  "hardly, scarcely"
+                      },
+                      {
+                          "term":  "los",
+                          "def":  "off, going on (Was ist los? = What\u0027s going on?)"
+                      },
+                      {
+                          "term":  "nachher",
+                          "def":  "afterwards"
+                      },
+                      {
+                          "term":  "obwohl",
+                          "def":  "although"
+                      },
+                      {
+                          "term":  "vorher",
+                          "def":  "before(hand)"
+                      },
+                      {
+                          "term":  "weg",
+                          "def":  "away, gone"
+                      },
+                      {
+                          "term":  "wegen",
+                          "def":  "because of"
+                      },
+                      {
+                          "term":  "ziemlich",
+                          "def":  "quite, rather"
+                      },
+                      {
+                          "term":  "zwar … aber",
+                          "def":  "admittedly … but; indeed"
+                      }
+                  ]
+    }
+]

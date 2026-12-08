@@ -1,0 +1,568 @@
+[
+    {
+        "title":  "A2 Lesson 7 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Abfahrt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ausfahrt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Auskunft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Autobahn",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bahn",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bar",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Beschreibung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Dank",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Doppelzimmer",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Dusche",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Einzelzimmer",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Feiertag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Grad",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Haltestelle",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Innenstadt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Jahreszeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Klima",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Klimaanlage",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Konferenz",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kreuzung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Lage",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Medizin",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Meter",
+                          "def":  "der/das"
+                      },
+                      {
+                          "term":  "Museum",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Nummer",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Parkhaus",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Partei",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Pflege",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Polizist",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Prüfung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Rathaus",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Schatten",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schirm",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schnee",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Schwimmbad",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Service",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Staat",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Suche",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Taxi",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Temperatur",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Unterkunft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Unterhaltung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Verbindung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Verkehrsmittel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Vorschlag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wirt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wolke",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Wolle",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Zuhause",
+                          "def":  "das"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 7 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die Abfahrt",
+                          "def":  "departure"
+                      },
+                      {
+                          "term":  "die Ausfahrt",
+                          "def":  "exit (for vehicles)"
+                      },
+                      {
+                          "term":  "die Auskunft",
+                          "def":  "information; information desk"
+                      },
+                      {
+                          "term":  "die Autobahn",
+                          "def":  "motorway, highway"
+                      },
+                      {
+                          "term":  "die Bahn",
+                          "def":  "railway, train"
+                      },
+                      {
+                          "term":  "die Bar",
+                          "def":  "bar"
+                      },
+                      {
+                          "term":  "die Beschreibung",
+                          "def":  "description"
+                      },
+                      {
+                          "term":  "der Dank",
+                          "def":  "thanks"
+                      },
+                      {
+                          "term":  "das Doppelzimmer",
+                          "def":  "double room"
+                      },
+                      {
+                          "term":  "die Dusche",
+                          "def":  "shower"
+                      },
+                      {
+                          "term":  "das Einzelzimmer",
+                          "def":  "single room"
+                      },
+                      {
+                          "term":  "der Feiertag",
+                          "def":  "public holiday"
+                      },
+                      {
+                          "term":  "der Grad",
+                          "def":  "degree"
+                      },
+                      {
+                          "term":  "die Haltestelle",
+                          "def":  "(bus/tram) stop"
+                      },
+                      {
+                          "term":  "die Innenstadt",
+                          "def":  "city centre, downtown"
+                      },
+                      {
+                          "term":  "die Jahreszeit",
+                          "def":  "season"
+                      },
+                      {
+                          "term":  "das Klima",
+                          "def":  "climate"
+                      },
+                      {
+                          "term":  "die Klimaanlage",
+                          "def":  "air conditioning"
+                      },
+                      {
+                          "term":  "die Konferenz",
+                          "def":  "conference"
+                      },
+                      {
+                          "term":  "die Kreuzung",
+                          "def":  "crossroads, intersection"
+                      },
+                      {
+                          "term":  "die Lage",
+                          "def":  "location, position; situation"
+                      },
+                      {
+                          "term":  "die Medizin",
+                          "def":  "medicine"
+                      },
+                      {
+                          "term":  "der/das Meter",
+                          "def":  "metre"
+                      },
+                      {
+                          "term":  "das Museum",
+                          "def":  "museum"
+                      },
+                      {
+                          "term":  "die Nummer",
+                          "def":  "number"
+                      },
+                      {
+                          "term":  "das Parkhaus",
+                          "def":  "multi-storey car park, parking garage"
+                      },
+                      {
+                          "term":  "die Partei",
+                          "def":  "(political) party"
+                      },
+                      {
+                          "term":  "die Pflege",
+                          "def":  "care; nursing"
+                      },
+                      {
+                          "term":  "der Polizist",
+                          "def":  "police officer"
+                      },
+                      {
+                          "term":  "die Prüfung",
+                          "def":  "exam, test"
+                      },
+                      {
+                          "term":  "das Rathaus",
+                          "def":  "town hall, city hall"
+                      },
+                      {
+                          "term":  "der Schatten",
+                          "def":  "shade, shadow"
+                      },
+                      {
+                          "term":  "der Schirm",
+                          "def":  "umbrella"
+                      },
+                      {
+                          "term":  "der Schnee",
+                          "def":  "snow"
+                      },
+                      {
+                          "term":  "das Schwimmbad",
+                          "def":  "swimming pool"
+                      },
+                      {
+                          "term":  "der Service",
+                          "def":  "service"
+                      },
+                      {
+                          "term":  "der Staat",
+                          "def":  "state, nation"
+                      },
+                      {
+                          "term":  "die Suche",
+                          "def":  "search"
+                      },
+                      {
+                          "term":  "das Taxi",
+                          "def":  "taxi"
+                      },
+                      {
+                          "term":  "die Temperatur",
+                          "def":  "temperature"
+                      },
+                      {
+                          "term":  "die Unterkunft",
+                          "def":  "accommodation"
+                      },
+                      {
+                          "term":  "die Unterhaltung",
+                          "def":  "conversation; entertainment"
+                      },
+                      {
+                          "term":  "die Verbindung",
+                          "def":  "connection"
+                      },
+                      {
+                          "term":  "das Verkehrsmittel",
+                          "def":  "means of transport"
+                      },
+                      {
+                          "term":  "der Vorschlag",
+                          "def":  "suggestion, proposal"
+                      },
+                      {
+                          "term":  "der Wirt",
+                          "def":  "landlord (of a pub), innkeeper"
+                      },
+                      {
+                          "term":  "die Wolke",
+                          "def":  "cloud"
+                      },
+                      {
+                          "term":  "die Wolle",
+                          "def":  "wool"
+                      },
+                      {
+                          "term":  "das Zuhause",
+                          "def":  "home"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 7 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "ausziehen + Akk.",
+                          "def":  "to take off (clothes)"
+                      },
+                      {
+                          "term":  "bestehen aus + Dat.",
+                          "def":  "to consist of"
+                      },
+                      {
+                          "term":  "erreichen + Akk.",
+                          "def":  "to reach (a place or a person)"
+                      },
+                      {
+                          "term":  "erwarten + Akk. / dass-Satz",
+                          "def":  "to expect"
+                      },
+                      {
+                          "term":  "fordern + Akk.",
+                          "def":  "to demand"
+                      },
+                      {
+                          "term":  "fragen nach + Dat.",
+                          "def":  "to ask about"
+                      },
+                      {
+                          "term":  "gab (Präteritum von geben)",
+                          "def":  "gave"
+                      },
+                      {
+                          "term":  "geschehen (es geschieht)",
+                          "def":  "to happen (it happens)"
+                      },
+                      {
+                          "term":  "gewinnen + Akk.",
+                          "def":  "to win"
+                      },
+                      {
+                          "term":  "loben + Akk.",
+                          "def":  "to praise"
+                      },
+                      {
+                          "term":  "sich lohnen (einen Besuch lohnen)",
+                          "def":  "to be worth it (to be worth a visit)"
+                      },
+                      {
+                          "term":  "angehen + Akk. (Das geht dich nichts an.)",
+                          "def":  "to concern (That\u0027s none of your business.)"
+                      },
+                      {
+                          "term":  "parken + Akk.",
+                          "def":  "to park"
+                      },
+                      {
+                          "term":  "reagieren auf + Akk.",
+                          "def":  "to react to"
+                      },
+                      {
+                          "term":  "regnen (es regnet)",
+                          "def":  "to rain (it\u0027s raining)"
+                      },
+                      {
+                          "term":  "saß (Präteritum von sitzen)",
+                          "def":  "sat"
+                      },
+                      {
+                          "term":  "schneien (es schneit)",
+                          "def":  "to snow (it\u0027s snowing)"
+                      },
+                      {
+                          "term":  "schuld sein an + Dat.",
+                          "def":  "to be to blame for"
+                      },
+                      {
+                          "term":  "sich ändern",
+                          "def":  "to change"
+                      },
+                      {
+                          "term":  "sich ausruhen",
+                          "def":  "to rest"
+                      },
+                      {
+                          "term":  "summen + Akk.",
+                          "def":  "to hum; to buzz"
+                      },
+                      {
+                          "term":  "übernachten",
+                          "def":  "to stay overnight"
+                      },
+                      {
+                          "term":  "sich wundern (über + Akk.)",
+                          "def":  "to be surprised (at)"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 7 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "direkt",
+                          "def":  "direct"
+                      },
+                      {
+                          "term":  "fein",
+                          "def":  "fine, delicate"
+                      },
+                      {
+                          "term":  "gültig",
+                          "def":  "valid"
+                      },
+                      {
+                          "term":  "herzlich",
+                          "def":  "warm, cordial, sincere"
+                      },
+                      {
+                          "term":  "klassisch",
+                          "def":  "classic, classical"
+                      },
+                      {
+                          "term":  "nass",
+                          "def":  "wet"
+                      },
+                      {
+                          "term":  "öffentlich",
+                          "def":  "public"
+                      },
+                      {
+                          "term":  "preiswert",
+                          "def":  "good value, inexpensive"
+                      },
+                      {
+                          "term":  "recht",
+                          "def":  "right (on the right); quite, rather"
+                      },
+                      {
+                          "term":  "sparsam",
+                          "def":  "thrifty, economical"
+                      },
+                      {
+                          "term":  "überzeugt",
+                          "def":  "convinced"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 7 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "normalerweise",
+                          "def":  "usually, normally"
+                      },
+                      {
+                          "term":  "trotz allem",
+                          "def":  "in spite of everything"
+                      }
+                  ]
+    }
+]

@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Einfuck — Deutsch lernen</title>
+<!-- Installable web app (iPhone: Share › Add to Home Screen) -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Einfuck">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#111111">
+<style>
+  /* Black & yellow football theme: --accent fills (yellow), --accent-text for text/lines that must read on the background */
+  :root{
+    --yellow:#FDE100; --black:#111111;
+    --bg:#f3f3ef; --card:#ffffff; --ink:#151515; --muted:#62625c; --line:#e2e1da;
+    --accent:var(--yellow); --accent-ink:var(--black); --accent-text:var(--black); --accent-soft:#fff5a8;
+    --good:#15803d; --good-soft:#dcfce7; --bad:#c81e1e; --bad-soft:#fee2e2; --gold:#e0b100;
+    --shadow:0 1px 2px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.06);
+    --pitch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='900' fill='none' stroke='%23000' stroke-opacity='.06' stroke-width='3'%3E%3Crect x='20' y='20' width='560' height='860'/%3E%3Cpath d='M20 450h560'/%3E%3Ccircle cx='300' cy='450' r='90'/%3E%3Crect x='150' y='20' width='300' height='150'/%3E%3Crect x='230' y='20' width='140' height='55'/%3E%3Crect x='150' y='730' width='300' height='150'/%3E%3Crect x='230' y='825' width='140' height='55'/%3E%3C/svg%3E");
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#0b0b0b; --card:#1a1a1a; --ink:#f1f1ec; --muted:#a3a39b; --line:#2f2f2c;
+      --accent-text:var(--yellow); --accent-soft:#3a3300;
+      --good:#4ade80; --good-soft:#123222; --bad:#f87171; --bad-soft:#3a1717; --gold:var(--yellow);
+      --shadow:0 1px 2px rgba(0,0,0,.5);
+      --pitch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='900' fill='none' stroke='%23FDE100' stroke-opacity='.06' stroke-width='3'%3E%3Crect x='20' y='20' width='560' height='860'/%3E%3Cpath d='M20 450h560'/%3E%3Ccircle cx='300' cy='450' r='90'/%3E%3Crect x='150' y='20' width='300' height='150'/%3E%3Crect x='230' y='20' width='140' height='55'/%3E%3Crect x='150' y='730' width='300' height='150'/%3E%3Crect x='230' y='825' width='140' height='55'/%3E%3C/svg%3E");
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg) var(--pitch) center top/min(100%,700px) auto fixed;color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header.app{display:flex;align-items:center;gap:10px;padding:14px 24px;background:var(--black);color:var(--yellow);border-bottom:5px solid var(--yellow);
+             box-shadow:0 5px 0 var(--black)}
+  header.app a{color:inherit;text-decoration:none;font-weight:900;font-size:1.35rem;letter-spacing:.01em;display:inline-flex;align-items:center}
+  header.app .tag{margin-left:auto;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#bdbdb4}
+  .logo{width:30px;height:30px;margin-right:10px;display:inline-block}
+  .logo svg{width:100%;height:100%;display:block;animation:spin 8s linear infinite} @keyframes spin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.logo svg{animation:none}}
+  main{max-width:880px;margin:0 auto;padding:24px 20px 80px}
+  h1{font-size:1.8rem;margin:.2em 0;letter-spacing:-.02em;font-weight:900}
+  h1::after{content:"";display:block;width:48px;height:5px;margin-top:6px;background:linear-gradient(90deg,var(--yellow) 0 50%,var(--black) 50%);border-radius:3px}
+  @media (prefers-color-scheme:dark){h1::after{background:var(--yellow)}}
+  h2{font-size:1.2rem;margin:.4em 0}
+  a{color:var(--accent-text)}
+  .muted{color:var(--muted)} .small{font-size:.85rem} .center{text-align:center;justify-content:center}
+  .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0 16px}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center} .row.end{justify-content:flex-end;margin-top:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+  .pad{padding:24px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:2px solid var(--black);background:var(--accent);color:var(--accent-ink);
+       padding:8px 16px;border-radius:10px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none}
+  @media (prefers-color-scheme:dark){.btn{border-color:var(--yellow)}}
+  .btn:hover{filter:brightness(1.07)}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)} .btn.ghost:hover{background:var(--accent-soft)}
+  .btn.ghost.active{background:var(--accent-soft);border-color:var(--accent)}
+  .btn.small{padding:5px 10px;font-size:.85rem} .btn.wide{width:100%;margin-top:8px}
+  .btn.danger{color:var(--bad)} .btn.good{color:var(--good);border-color:var(--good)} .btn.bad{color:var(--bad);border-color:var(--bad)}
+  .crumb{display:inline-block;color:var(--muted);text-decoration:none;margin-bottom:6px} .crumb:hover{color:var(--ink)}
+  .pill{background:var(--accent-soft);color:var(--accent-text);padding:3px 10px;border-radius:99px;font-weight:600;font-size:.85rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .deck{padding:18px;color:inherit;text-decoration:none;transition:transform .1s} .deck:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .deck h3{margin:0 0 2px}
+  .bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:8px} .bar.big{height:10px}
+  .bar span{display:block;height:100%;background:repeating-linear-gradient(-45deg,var(--yellow) 0 10px,#e6cc00 10px 14px);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15);transition:width .3s}
+  .modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0 24px}
+  h2.section{margin:22px 0 0}
+  .rain{position:relative;height:420px;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0}
+  .drop{position:absolute;transform:translateX(-50%);padding:6px 12px;background:var(--accent-soft);border:1.5px solid var(--accent-text);border-radius:10px;font-weight:600;max-width:46%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .15s,opacity .2s}
+  .drop.hit{background:var(--good-soft);border-color:var(--good);opacity:0}
+  .ground{position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--bad);opacity:.6}
+  .shake{animation:shake .3s} @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+  .mem .tile{position:relative}
+  .mem .tile.down{background:var(--accent);border-color:var(--accent);cursor:pointer}
+  .mem .tile.down span{visibility:hidden}
+  .mem .tile.down::after{content:"⚽";position:absolute;inset:0;display:grid;place-items:center;color:var(--accent-ink);font-size:1.8rem;font-weight:800}
+  .mode{padding:16px;display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit} .mode:hover{border-color:var(--accent)}
+  .mode b{font-size:1.05rem;color:var(--accent-text)}
+  .list{display:flex;flex-direction:column;gap:8px}
+  .item{display:grid;grid-template-columns:1fr 2fr auto;gap:16px;padding:14px 16px;align-items:center}
+  .item .term{font-weight:600;border-right:1px solid var(--line);padding-right:16px;white-space:pre-wrap} .item .def{white-space:pre-wrap}
+  .star{background:none;border:none;font-size:1.3rem;color:var(--line);cursor:pointer;padding:4px} .star.on{color:var(--gold)}
+  .input{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;resize:vertical}
+  .input:focus{outline:2px solid var(--accent-text);outline-offset:-1px} .input.big{font-size:1.15rem}
+  details.card{padding:12px 16px;margin:10px 0} summary{cursor:pointer;font-weight:600}
+  details.lesson{margin:0;padding:14px 16px;border-left:6px solid var(--yellow)} details.lesson summary{list-style:none;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center}
+  details.lesson summary::-webkit-details-marker{display:none} details.lesson summary .bar{grid-column:1/-1;margin-top:6px}
+  details.lesson summary .lt::before{content:"⚽";display:inline-block;width:1.4em;transition:transform .35s} details.lesson[open] summary .lt::before{transform:rotate(360deg)}
+  header.app{padding-top:max(14px,env(safe-area-inset-top));padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}
+  body{padding-bottom:env(safe-area-inset-bottom)}
+  .toolbar>span{white-space:nowrap}
+  /* iPhone: 16px+ inputs stop Safari zooming in when you tap one */
+  @supports (-webkit-touch-callout:none){ .input, select.input{font-size:max(16px,1em)} }
+  details.lesson .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px} details.lesson .deck{padding:12px 14px} details.lesson .deck h3{font-size:1rem}
+  .erow{display:grid;grid-template-columns:28px 1fr 1fr 32px;gap:10px;align-items:center;padding:8px 12px;margin:8px 0}
+  .num{color:var(--muted);font-size:.9rem;text-align:center}
+  .x{background:none;border:none;color:var(--muted);cursor:pointer;font-size:1rem} .x:hover{color:var(--bad)}
+  .toolbar{display:flex;justify-content:space-between;align-items:center}
+  .flip{position:relative;height:340px;perspective:1400px;cursor:pointer;margin:14px 0 18px;user-select:none}
+  .face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:40px;text-align:center;font-size:1.6rem;
+        background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);backface-visibility:hidden;-webkit-backface-visibility:hidden;
+        transition:transform .45s cubic-bezier(.4,.2,.2,1);white-space:pre-wrap;overflow:auto}
+  .face.def-side{transform:rotateY(180deg);font-size:1.3rem}
+  .flipped .face.term-side{transform:rotateY(-180deg)} .flipped .face.def-side{transform:rotateY(0)}
+  .flip .star{position:absolute;top:10px;right:12px;z-index:2}
+  .say{background:none;border:none;cursor:pointer;font-size:1.25rem;padding:4px 6px;border-radius:8px;color:var(--muted);line-height:1}
+  .say:hover{background:var(--accent-soft);color:var(--accent-text)} .say.playing{color:var(--accent-text)}
+  .face .say{position:absolute;top:10px;left:12px;z-index:2}
+  .item .say{font-size:1.05rem;margin-right:4px;vertical-align:-1px}
+  select.input.small{width:auto;padding:5px 8px;margin:0;font-size:.85rem}
+  .prompt{font-size:1.5rem;margin:.2em 0 1em;white-space:pre-wrap}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .opt{text-align:left;font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start}
+  .opt:hover:not(:disabled){border-color:var(--accent-text)}
+  .opt .k{flex:none;width:22px;height:22px;border-radius:6px;background:var(--line);display:grid;place-items:center;font-size:.75rem;font-weight:700}
+  .opt.right,.tile.ok{border-color:var(--good);background:var(--good-soft)} .opt.wrong,.tile.no{border-color:var(--bad);background:var(--bad-soft)}
+  .opt:disabled{cursor:default}
+  .fb{margin-top:16px} .fb .good{color:var(--good);font-weight:600} .fb .bad{color:var(--bad);font-weight:600}
+  .q{padding:20px;margin:12px 0} .q .qn{color:var(--muted);font-size:.85rem}
+  .q label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:8px;cursor:pointer} .q label:hover{background:var(--accent-soft)}
+  .q.right{border-color:var(--good)} .q.wrong{border-color:var(--bad)}
+  .verdict{margin-top:10px;font-weight:600} .verdict.good{color:var(--good)} .verdict.bad{color:var(--bad)}
+  .score{display:inline-block;font-size:3rem;font-weight:900;color:var(--yellow);background:var(--black);padding:4px 22px;border-radius:12px;margin:0;font-variant-numeric:tabular-nums;border-bottom:5px solid var(--yellow)}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+  .tile{min-height:110px;font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px;cursor:pointer;
+        display:flex;align-items:center;justify-content:center;text-align:center;font-size:.95rem;transition:opacity .25s,transform .25s;white-space:pre-wrap;overflow:hidden}
+  .tile.sel{border-color:var(--accent-text);background:var(--accent-soft)}
+  .tile.gone{opacity:0;transform:scale(.9);pointer-events:none}
+  .timer{font-variant-numeric:tabular-nums;font-size:1.4rem;font-weight:700}
+  #toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:10px;opacity:0;transition:.2s;pointer-events:none}
+  #toast.show{opacity:1;transform:translateX(-50%)}
+  @media (max-width:640px){
+    .opts{grid-template-columns:1fr} .tiles{grid-template-columns:repeat(3,1fr)}
+    .item{grid-template-columns:1fr auto} .item .term{border:none;padding:0} .item .def{grid-column:1/2}
+    .erow{grid-template-columns:1fr 28px} .erow .num{display:none} .erow textarea[data-f=def]{grid-column:1/2}
+    .flip{height:280px}
+  }
+</style>
+</head>
+<body>
+<header class="app"><a href="#/"><span class="logo"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff" stroke="#FDE100" stroke-width="6"/><path d="M50 30 69 44 62 66H38L31 44Z" fill="#111"/><path d="M50 30V8M69 44 91 37M62 66 76 85M38 66 24 85M31 44 9 37" stroke="#111" stroke-width="5"/><path d="M38 6 50 8 62 6 58 2H42ZM90 26 91 37 97 47 99 37ZM84 82 76 85 72 96 82 92ZM16 82 24 85 28 96 18 92ZM10 26 9 37 3 47 1 37Z" fill="#111"/></svg></span>Einfuck</a><span class="tag">Deutsch lernen</span></header>
+<main id="app"></main>
+<div id="toast"></div>
+<script src="library.js"></script>
+<script src="translations.js"></script>
+<script>
+"use strict";
+// ---------- helpers ----------
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const uid = () => Math.random().toString(36).slice(2, 10);
+const shuffle = arr => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+function lev(a, b) {
+  const m = a.length, n = b.length, dp = Array.from({length: n + 1}, (_, j) => j);
+  for (let i = 1; i <= m; i++) { let prev = dp[0]; dp[0] = i;
+    for (let j = 1; j <= n; j++) { const t = dp[j]; dp[j] = Math.min(dp[j] + 1, dp[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = t; } }
+  return dp[n];
+}
+function answerMatches(given, expected) {
+  const g = norm(given), e = norm(expected);
+  if (!g) return false;
+  if (g === e) return true;
+  return e.length > 4 && lev(g, e) <= 1; // forgive one typo on longer answers
+}
+// Looser check for games: any one meaning counts ("big, tall" → "tall"), brackets and leading "to"/articles are optional
+function answerMatchesAny(given, expected) {
+  const base = expected.replace(/\(.*?\)/g, "");
+  const alts = [expected, base, ...base.split(/[,;\/]/)].map(s => s.trim()).filter(Boolean);
+  const more = alts.flatMap(a => [a.replace(/^to\s+/i, ""), a.replace(/^(der|die|das)\s+/i, "")]);
+  return [...alts, ...more].some(a => answerMatches(given, a));
+}
+let toastTimer;
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 2000); }
+
+// ---------- storage ----------
+const KEY = "recall.v1";
+// Built-in course (library.js): [{ lesson, decks: [{title, desc, cards:[{term, def}]}] }]
+const LIBRARY = Array.isArray(window.RECALL_LIBRARY) ? window.RECALL_LIBRARY : [];
+const fromLibrary = x => ({ id: uid(), title: x.title, desc: x.desc || "", cards: x.cards.map(c => ({ id: uid(), term: c.term, def: c.def, starred: false, m: 0 })) });
+function missingLibraryDecks() {
+  const have = new Set(db.decks.map(d => d.title));
+  return LIBRARY.flatMap(l => l.decks).filter(x => !have.has(x.title));
+}
+function seed() {
+  const mk = (title, desc, pairs) => ({ id: uid(), title, desc, cards: pairs.map(([term, def]) => ({ id: uid(), term, def, starred: false, m: 0 })) });
+  if (LIBRARY.length) return { streak: null, decks: LIBRARY.flatMap(l => l.decks).map(fromLibrary) };
+  return { streak: null, decks: [
+    mk("Spanish basics", "Everyday words and greetings", [
+      ["hola","hello"],["gracias","thank you"],["por favor","please"],["adiós","goodbye"],["agua","water"],
+      ["libro","book"],["casa","house"],["perro","dog"],["gato","cat"],["amigo","friend"]]),
+    mk("Cell biology", "Organelles and what they do", [
+      ["Mitochondrion","Produces ATP through cellular respiration"],["Ribosome","Builds proteins from amino acids"],
+      ["Nucleus","Holds the cell's DNA and controls gene expression"],["Golgi apparatus","Modifies, sorts and packages proteins"],
+      ["Lysosome","Breaks down waste using digestive enzymes"],["Chloroplast","Runs photosynthesis in plant cells"],
+      ["Cell membrane","Controls what enters and leaves the cell"]])
+  ]};
+}
+function load() { try { const d = JSON.parse(localStorage.getItem(KEY)); if (d && Array.isArray(d.decks)) return d; } catch {} return seed(); }
+let db = load();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch { toast("Couldn't save — storage is full or blocked"); } }
+try { if (!localStorage.getItem(KEY)) localStorage.setItem(KEY, JSON.stringify(db)); } catch {} // keep first-run deck ids stable
+function touchStreak() {
+  const today = new Date().toDateString(), s = db.streak || {};
+  if (s.last === today) return;
+  const yesterday = new Date(Date.now() - 864e5).toDateString();
+  db.streak = { last: today, count: s.last === yesterday ? (s.count || 0) + 1 : 1 };
+}
+// ---------- speech (browser text-to-speech) ----------
+const LANGS = [["de-DE","German"],["en-US","English"],["es-ES","Spanish"],["fr-FR","French"],["it-IT","Italian"],["pt-BR","Portuguese"],["nl-NL","Dutch"],["tr-TR","Turkish"],["ar-SA","Arabic"],["hi-IN","Hindi"],["ja-JP","Japanese"],["zh-CN","Chinese"],["bn-IN","Bengali"]];
+// Inside the Android app (user agent "RecallApp"), Android provides text-to-speech and file saving.
+// Calls go through prompt("__recall__", json), which the app answers instantly instead of showing a dialog.
+const NATIVE = /\bRecallApp\//.test(navigator.userAgent) ? (() => {
+  const call = (cmd, ...args) => window.prompt("__recall__", JSON.stringify({ cmd, args })) || "";
+  return { speak: (t, l, r) => call("speak", t, l, r), stop: () => call("stop"), hasVoice: l => call("hasVoice", l) === "1", saveFile: (n, t) => call("saveFile", n, t) };
+})() : null;
+const canSpeak = NATIVE ? true : "speechSynthesis" in window;
+let voices = [], ttsDone = null;
+window.__ttsDone = () => { const f = ttsDone; ttsDone = null; if (f) f(); };
+if (canSpeak && !NATIVE) { const lv = () => voices = speechSynthesis.getVoices(); lv(); speechSynthesis.onvoiceschanged = lv; }
+function guessLang(d) {
+  if (/german|deutsch|^\s*[abc][12]\b/i.test(d.title + " " + (d.desc || ""))) return "de-DE";
+  const sample = d.cards.slice(0, 30).map(c => c.term).join(" ");
+  if (/[äöüß]/i.test(sample) || /\b(der|die|das)\s+\p{Lu}/u.test(sample)) return "de-DE";
+  if (/[ñ¿¡]/.test(sample) || /spanish|español/i.test(d.title)) return "es-ES";
+  return "en-US";
+}
+const termLang = d => d.termLang || guessLang(d);
+const defLang = d => d.defLang || "en-US";
+// ---------- meanings in other languages (translations.js) ----------
+// window.RECALL_TR = { langs: ["es", ...], data: { "Evening": ["Tarde", ...] } }: translations of each English definition
+const TR = window.RECALL_TR || { langs: [], data: {} };
+const MEANINGS = [["en","English","en-US"],["es","Spanish","es-ES"],["fr","French","fr-FR"],["it","Italian","it-IT"],["pt","Portuguese","pt-BR"],["nl","Dutch","nl-NL"],
+  ["tr","Turkish","tr-TR"],["ar","Arabic","ar-SA"],["hi","Hindi","hi-IN"],["bn","Bengali","bn-IN"],["ja","Japanese","ja-JP"],["zh","Chinese","zh-CN"]]
+  .filter(([k]) => k === "en" || TR.langs.includes(k));
+const meaning = () => MEANINGS.some(m => m[0] === db.meaning) ? db.meaning : "en";
+let TRL = null;   // lower-case index, so "job" finds "Job"
+const trRow = def => { if (!def) return null; const d = def.trim(); if (TR.data[d]) return TR.data[d];
+  if (!TRL) { TRL = {}; for (const key in TR.data) TRL[key.toLowerCase()] = TR.data[key]; } return TRL[d.toLowerCase()] || null; };
+const trOf = c => { const k = meaning(); if (k === "en") return null; const row = trRow(c.def); return (row && row[TR.langs.indexOf(k)]) || null; };
+const M = c => trOf(c) || c.def;   // a card's definition as shown, in the chosen language
+// Article decks: each answer is a German article, maybe with a plural ending ("der, ¨e" for "Anfang").
+// They have nothing to translate, and they are read out in German as the whole noun: "der Anfang, die Anfänge".
+const ART = /^(der|die|das)(\/(der|die|das))?(?![\wäöüß])/;
+const isArticleDeck = d => !!d && d.cards.length > 0 && d.cards.every(c => ART.test(c.def.trim()));
+const umlaut = w => {   // Anfang → Anfäng, Haus → Häus, Buch → Büch (the last a, o, u or au)
+  const m = w.match(/^(.*)(a|o|u)([^aouäöü]*)$/i); if (!m) return w;
+  const U = { a: "ä", o: "ö", u: "ü", A: "Ä", O: "Ö", U: "Ü" };
+  if (/u/i.test(m[2]) && /a$/i.test(m[1])) return m[1].slice(0, -1) + U[m[1].slice(-1)] + m[2] + m[3];   // au → äu
+  return m[1] + U[m[2]] + m[3];
+};
+function articleSpeech(c) {
+  const def = c.def.trim();
+  let noun = speakable(c.term);
+  if (/\bplural\b/.test(def)) noun = noun.replace(/^(\p{Ll}+e)(?= )/u, "$1n");   // die junge Leute → die jungen Leute
+  const m = def.match(/^((?:der|die|das)(?:\/(?:der|die|das))?)\s*(?:,\s*([^()]*?))?\s*(\(.*\))?$/);
+  if (!m) return `${speakable(def)} ${noun}`;
+  const sing = m[1].split("/").map(a => `${a} ${noun}`).join(", ");
+  let pl = (m[2] || "").trim();
+  if (!pl) return sing;
+  if (pl === "-") pl = noun;
+  else if (pl.startsWith("¨")) pl = umlaut(noun) + pl.slice(1).replace(/^-/, "");
+  else if (pl.startsWith("-")) pl = noun + pl.slice(1);
+  return `${sing}, die ${pl}`;
+}
+const sayDef = (d, c, btn) => isArticleDeck(d) ? speak(articleSpeech(c), "de-DE", btn)
+  : speak(M(c), trOf(c) ? MEANINGS.find(m => m[0] === meaning())[2] : defLang(d), btn);
+const sayTerm = (d, c, btn) => speak(isArticleDeck(d) ? speakable(c.term) : c.term, isArticleDeck(d) ? "de-DE" : termLang(d), btn);
+const meaningSelect = () => `<select class="input small" id="meaning" title="Show and read definitions in this language">${MEANINGS.map(([k, n]) => `<option value="${k}" ${k === meaning() ? "selected" : ""}>${n}</option>`).join("")}</select>`;
+const hasMeanings = d => MEANINGS.length > 1 && !isArticleDeck(d);
+const meaningBar = d => hasMeanings(d) ? `<p class="muted small row" style="margin:4px 0 10px">🌍 Meanings in ${meaningSelect()}</p>` : "";
+document.addEventListener("change", e => { if (e.target.id === "meaning" && !e.handled) { db.meaning = e.target.value; save(); route(); } });
+const audio = () => db.audio || (db.audio = { auto: false, slow: false });
+function pickVoice(lang) {
+  const base = lang.slice(0, 2), m = voices.filter(v => v.lang.replace("_", "-").toLowerCase().startsWith(base));
+  const exact = m.filter(v => v.lang.replace("_", "-").toLowerCase() === lang.toLowerCase());
+  const pool = exact.length ? exact : m;
+  return pool.find(v => /natural|neural|online|google/i.test(v.name)) || pool[0] || null;
+}
+// Strip study notes the voice shouldn't read: (brackets), "+ Akk.", "/" alternatives
+const speakable = s => String(s).replace(/\([^)]*\)/g, " ").replace(/\+\s*(Akk|Dat|Gen|Akkusativ|Dativ|Sit|Dir)\b\.?/gi, " ")
+  .replace(/\b(singular|plural) only\b|\bhere\b(?= singular)/gi, " ").replace(/…|\.\.\./g, " ").replace(/\s+/g, " ").trim();
+const warned = new Set();
+function speak(text, lang, btn) {
+  if (!canSpeak) return toast("Your browser can't read text aloud");
+  const say = speakable(text) || String(text), rate = audio().slow ? 0.6 : 0.95;
+  if (NATIVE) {
+    stopSpeech();
+    if (btn) { btn.classList.add("playing"); ttsDone = () => btn.classList.remove("playing"); }
+    if (!NATIVE.hasVoice(lang) && !warned.has(lang)) { warned.add(lang); toast(`No ${LANGS.find(l => l[0] === lang)?.[1] || lang} voice on this phone — install it in Settings › Text-to-speech`); }
+    NATIVE.speak(say, lang, rate);
+    return;
+  }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(say);
+  u.lang = lang; u.rate = rate;
+  const v = pickVoice(lang); if (v) u.voice = v;
+  else if (voices.length && !warned.has(lang)) { warned.add(lang); toast(`No ${LANGS.find(l => l[0] === lang)?.[1] || lang} voice installed — using the default`); }
+  if (btn) { $$(".say.playing").forEach(b => b.classList.remove("playing")); btn.classList.add("playing"); u.onend = u.onerror = () => btn.classList.remove("playing"); }
+  speechSynthesis.speak(u);
+}
+function stopSpeech() {
+  if (!canSpeak) return;
+  $$(".say.playing").forEach(b => b.classList.remove("playing")); ttsDone = null;
+  if (NATIVE) NATIVE.stop(); else speechSynthesis.cancel();
+}
+function saveTextFile(name, text) {
+  if (NATIVE) return toast(NATIVE.saveFile(name, text));
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type: "application/json"})); a.download = name; a.click(); URL.revokeObjectURL(a.href);
+}
+const sayBtn = (id, attrs = "") => canSpeak ? `<button class="say" ${id ? `id="${id}"` : ""} ${attrs} title="Listen">🔊</button>` : "";
+const langSelect = (id, val) => `<select class="input small" id="${id}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === val ? "selected" : ""}>${n}</option>`).join("")}</select>`;
+
+const mastered = d =>d.cards.filter(c => (c.m || 0) >= 2).length;
+const pct = d => d.cards.length ? Math.round(mastered(d) / d.cards.length * 100) : 0;
+
+// ---------- router ----------
+let cleanup = null;
+function route() {
+  if (cleanup) { cleanup(); cleanup = null; }
+  stopSpeech();
+  const app = $("#app"); app.onclick = app.oninput = app.onsubmit = app.onchange = null;
+  const [, view, id] = location.hash.replace(/^#/, "").split("/");
+  if (view === "new") return void (cleanup = editView(app, null));
+  const deck = id && db.decks.find(d => d.id === id);
+  if (view && !deck) { location.hash = "#/"; return; }
+  const views = { deck: deckView, edit: editView, flash: flashView, learn: learnView, test: testView, match: matchView, rain: rainView, memory: memoryView };
+  cleanup = (views[view] || homeView)(app, deck) || null;
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+function onKey(fn) { const h = e => { if (e.target.closest("input,textarea")) return; fn(e); }; document.addEventListener("keydown", h); return () => document.removeEventListener("keydown", h); }
+// pick = true adds the compact "Meanings in" picker beside the mode name (decks that have translations only)
+const header = (d, mode, pick) => `<div class="top"><a href="#/deck/${d.id}" class="crumb">← ${esc(d.title)}</a><span class="row" style="gap:8px">${pick && hasMeanings(d) ? `<span class="muted small" title="Meanings in">🌍 ${meaningSelect()}</span>` : ""}<span class="pill">${mode}</span></span></div>`;
+function notEnough(app, d, need) {
+  app.innerHTML = header(d, "") + `<div class="card pad center"><h2>Add a few more cards</h2><p class="muted">This mode needs at least ${need} cards.</p><a class="btn" href="#/edit/${d.id}">Edit deck</a></div>`;
+}
+
+// ---------- home ----------
+const openLessons = new Set();
+const deckTile = (d, label = d.title) => `
+  <a class="card deck" href="#/deck/${d.id}"><h3>${esc(label)}</h3>
+    <p class="muted small" style="margin:0">${d.cards.length} cards</p>
+    <div class="bar"><span style="width:${pct(d)}%"></span></div>
+    <p class="muted small" style="margin:4px 0 0">${pct(d)}% mastered</p></a>`;
+function homeView(app) {
+  // Decks titled "A1 Lesson 3 - Verbs" are grouped by level, then lesson
+  const loose = [], byLevel = new Map();
+  for (const d of db.decks) {
+    const m = d.title.match(/^(([ABC][12]) Lesson (\d+))\s*-/);
+    if (!m) { loose.push(d); continue; }
+    if (!byLevel.has(m[2])) byLevel.set(m[2], new Map());
+    const lv = byLevel.get(m[2]); if (!lv.has(m[1])) lv.set(m[1], []); lv.get(m[1]).push(d);
+  }
+  const lessonNo = n => +n.match(/(\d+)$/)[1];
+  const levels = [...byLevel].sort((a, b) => a[0].localeCompare(b[0])).map(([lv, ls]) => [lv, [...ls].sort((a, b) => lessonNo(a[0]) - lessonNo(b[0]))]);
+  const missing = missingLibraryDecks();
+  const s = db.streak;
+  const streakOn = s && (s.last === new Date().toDateString() || s.last === new Date(Date.now() - 864e5).toDateString());
+  app.innerHTML = `
+    <div class="top"><h1>Your decks</h1>
+      <div class="row"><button class="btn ghost" id="imp">Import</button><a class="btn" href="#/new">+ New deck</a></div></div>
+    ${streakOn ? `<p class="muted">🔥 ${s.count}-day study streak</p>` : ""}${meaningBar()}
+    ${missing.length ? `<div class="card pad row" style="justify-content:space-between;margin-bottom:16px"><span>📚 ${missing.length} course deck${missing.length > 1 ? "s" : ""} not in your list yet</span><button class="btn small" id="addlib">Add course</button></div>` : ""}
+    ${loose.length ? `<div class="grid">${loose.map(deckTile).join("")}</div>` : ""}
+    ${levels.map(([lv, lessons]) => `<h2 class="section">${esc(lv)}</h2>
+      <div class="list" style="margin-top:8px">${lessons.map(([name, ds]) => {
+        const total = ds.reduce((n, d) => n + d.cards.length, 0), done = ds.reduce((n, d) => n + mastered(d), 0), p = total ? Math.round(done / total * 100) : 0;
+        return `<details class="card lesson" data-l="${esc(name)}" ${openLessons.has(name) ? "open" : ""}>
+          <summary><span class="lt">${esc(name)}</span><span class="muted small">${total} cards · ${p}% mastered</span><div class="bar"><span style="width:${p}%"></span></div></summary>
+          <div class="grid" style="margin-top:12px">${ds.map(d => deckTile(d, d.title.slice(name.length).replace(/^\s*-\s*/, ""))).join("")}</div></details>`; }).join("")}</div>`).join("")}
+    ${db.decks.length ? "" : `<p class="muted">No decks yet — create one to get started.</p>`}
+    <input type="file" id="file" accept=".json,application/json" hidden>`;
+  $$("details.lesson").forEach(el => el.ontoggle = () => el.open ? openLessons.add(el.dataset.l) : openLessons.delete(el.dataset.l));
+  if ($("#addlib")) $("#addlib").onclick = () => { const add = missingLibraryDecks().map(fromLibrary); db.decks.push(...add); save(); route(); toast(`Added ${add.length} decks`); };
+  $("#imp").onclick = () => $("#file").click();
+  $("#file").onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try {
+      const data = JSON.parse(await f.text()), list = Array.isArray(data) ? data : [data];
+      const decks = list.map(x => { if (!x || !x.title || !Array.isArray(x.cards)) throw 0;
+        return { id: uid(), title: String(x.title), desc: String(x.desc || ""), ...(x.termLang && { termLang: String(x.termLang) }), ...(x.defLang && { defLang: String(x.defLang) }),
+          cards: x.cards.filter(c => c && c.term && c.def).map(c => ({ id: uid(), term: String(c.term), def: String(c.def), starred: !!c.starred, m: 0 })) }; });
+      db.decks.unshift(...decks); save(); route(); toast(`Imported ${decks.length} deck${decks.length > 1 ? "s" : ""}`);
+    } catch { toast("That file isn't a valid Einfuck deck export"); }
+  };
+}
+
+// ---------- deck ----------
+function deckView(app, d) {
+  const study = [["flash","📇 Flashcards","Flip through cards"],["learn","🎯 Learn","Adaptive practice until you know it"],["test","📝 Test","A scored quiz with mixed questions"]];
+  const games = [["match","⚡ Match","Race to pair terms and definitions"],["rain","🌧️ Word Rain","Type the answers before the words land"],["memory","🧠 Memory","Flip hidden cards to find the pairs"]];
+  const modeCards = list => `<div class="modes">${list.map(([k, n, t]) => `<a class="card mode" href="#/${k}/${d.id}"><b>${n}</b><span class="muted small">${t}</span></a>`).join("")}</div>`;
+  app.innerHTML = `
+    <a href="#/" class="crumb">← All decks</a>
+    <div class="top"><div><h1>${esc(d.title)}</h1>${d.desc ? `<p class="muted" style="margin:0">${esc(d.desc)}</p>` : ""}</div>
+      <div class="row"><a class="btn ghost" href="#/edit/${d.id}">Edit</a><button class="btn ghost" id="exp">Export</button><button class="btn ghost danger" id="del">Delete</button></div></div>
+    <h2 class="section">Study</h2>${modeCards(study)}
+    <h2 class="section">Games</h2><p class="muted small" style="margin:-4px 0 0">Learn your words while you play.</p>${modeCards(games)}
+    ${meaningBar(d)}<div class="top"><h2>${d.cards.length} cards · ${pct(d)}% mastered</h2><button class="btn ghost small" id="reset">Reset progress</button></div>
+    <div class="list">${d.cards.map(c => `
+      <div class="card item"><div class="term">${sayBtn("", `data-say="t" data-id="${c.id}"`)}${esc(c.term)}</div><div class="def">${sayBtn("", `data-say="d" data-id="${c.id}"`)}${esc(M(c))}</div>
+        <button class="star ${c.starred ? "on" : ""}" data-id="${c.id}" title="Star this card">★</button></div>`).join("")}</div>`;
+  app.onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.say) { const c = d.cards.find(x => x.id === b.dataset.id); b.dataset.say === "t" ? sayTerm(d, c, b) : sayDef(d, c, b); }
+    else if (b.classList.contains("star")) { const c = d.cards.find(x => x.id === b.dataset.id); c.starred = !c.starred; b.classList.toggle("on", c.starred); save(); }
+    else if (b.id === "exp") {
+      saveTextFile(d.title.replace(/[^\w-]+/g, "_") + ".json",
+        JSON.stringify({ title: d.title, desc: d.desc, termLang: termLang(d), defLang: defLang(d), cards: d.cards.map(({term, def, starred}) => ({term, def, starred})) }, null, 2));
+    } else if (b.id === "del") { if (confirm(`Delete "${d.title}"? This can't be undone.`)) { db.decks = db.decks.filter(x => x !== d); save(); location.hash = "#/"; } }
+    else if (b.id === "reset") { if (confirm("Reset learning progress for this deck?")) { d.cards.forEach(c => c.m = 0); save(); route(); } }
+  };
+}
+
+// ---------- edit ----------
+function parseBulk(text) {
+  return text.split(/\r?\n/).map(line => {
+    for (const sep of ["\t", " - ", " – ", " — ", ";"]) { const k = line.indexOf(sep); if (k > 0) return [line.slice(0, k).trim(), line.slice(k + sep.length).trim()]; }
+    return null;
+  }).filter(p => p && p[0] && p[1]);
+}
+function editView(app, d) {
+  const isNew = !d;
+  let rows = d ? d.cards.map(c => ({...c})) : [0, 1, 2].map(() => ({ id: uid(), term: "", def: "" }));
+  app.innerHTML = `
+    <a href="${d ? "#/deck/" + d.id : "#/"}" class="crumb">← Back</a>
+    <h1>${isNew ? "New deck" : "Edit deck"}</h1>
+    <input id="title" class="input big" placeholder="Title, e.g. Biology chapter 3" value="${esc(d ? d.title : "")}">
+    <input id="desc" class="input" placeholder="Description (optional)" value="${esc(d ? d.desc : "")}">
+    <details class="card"><summary>Bulk add from text</summary>
+      <p class="muted small">One card per line. Separate the term and definition with a tab, " - ", or ";". Pasting from a spreadsheet works too.</p>
+      <textarea id="bulk" class="input" rows="6" placeholder="photosynthesis - how plants turn light into energy"></textarea>
+      <button class="btn ghost" id="addbulk">Add these cards</button></details>
+    <div id="rows"></div>
+    <button class="btn ghost wide" id="add">+ Add card</button>
+    <div class="row end"><a class="btn ghost" href="${d ? "#/deck/" + d.id : "#/"}">Cancel</a><button class="btn" id="save">Save deck</button></div>`;
+  const R = $("#rows");
+  const draw = () => { R.innerHTML = rows.map((r, i) => `
+    <div class="card erow" data-i="${i}"><span class="num">${i + 1}</span>
+      <textarea class="input" data-f="term" rows="1" placeholder="Term">${esc(r.term)}</textarea>
+      <textarea class="input" data-f="def" rows="1" placeholder="Definition">${esc(r.def)}</textarea>
+      <button class="x" title="Remove card">✕</button></div>`).join(""); };
+  draw();
+  R.oninput = e => { const t = e.target; if (!t.dataset.f) return; rows[+t.closest(".erow").dataset.i][t.dataset.f] = t.value; };
+  R.onclick = e => { if (e.target.classList.contains("x")) { rows.splice(+e.target.closest(".erow").dataset.i, 1); draw(); } };
+  $("#add").onclick = () => { rows.push({ id: uid(), term: "", def: "" }); draw(); R.lastElementChild.querySelector("textarea").focus(); };
+  $("#addbulk").onclick = () => {
+    const parsed = parseBulk($("#bulk").value);
+    if (!parsed.length) return toast("No cards found — check the separators");
+    rows = rows.filter(r => r.term.trim() || r.def.trim()).concat(parsed.map(([term, def]) => ({ id: uid(), term, def })));
+    $("#bulk").value = ""; draw(); toast(`Added ${parsed.length} card${parsed.length > 1 ? "s" : ""}`);
+  };
+  $("#save").onclick = () => {
+    const title = $("#title").value.trim();
+    const cards = rows.filter(r => r.term.trim() && r.def.trim()).map(r => ({ id: r.id, term: r.term.trim(), def: r.def.trim(), starred: !!r.starred, m: r.m || 0 }));
+    if (!title) return toast("Give your deck a title");
+    if (!cards.length) return toast("Add at least one card with a term and a definition");
+    if (isNew) { d = { id: uid(), title, desc: "", cards: [] }; db.decks.unshift(d); }
+    d.title = title; d.desc = $("#desc").value.trim(); d.cards = cards; save();
+    location.hash = "#/deck/" + d.id;
+  };
+}
+
+// ---------- flashcards ----------
+function flashView(app, d) {
+  let order = d.cards.map(c => c.id), i = 0, flipped = false, done = false, starredOnly = false;
+  const know = new Set(), learning = new Set();
+  const card = () => d.cards.find(c => c.id === order[i]);
+  function draw() {
+    if (done) {
+      app.innerHTML = header(d, "Flashcards") + `<div class="card pad center"><h2>Round complete 🎉</h2>
+        <p>Know it: <b>${know.size}</b> · Still learning: <b>${learning.size}</b></p>
+        <div class="row center">${learning.size ? `<button class="btn" id="again">Study the ${learning.size} you're still learning</button>` : ""}
+        <button class="btn ghost" id="restart">Restart all cards</button></div></div>`;
+      return;
+    }
+    const c = card(), A = audio();
+    app.innerHTML = header(d, "Flashcards") + `
+      <div class="toolbar"><span class="muted">${i + 1} / ${order.length}</span>
+        <div class="row">${canSpeak ? `<button class="btn ghost small ${A.auto ? "active" : ""}" id="auto" title="Read each card aloud automatically">🔊 Auto-play</button>
+          <button class="btn ghost small ${A.slow ? "active" : ""}" id="slow" title="Slower speech">🐢 Slow</button>` : ""}
+          <button class="btn ghost small" id="shuf">Shuffle</button><button class="btn ghost small ${starredOnly ? "active" : ""}" id="staronly">★ Starred only</button></div></div>
+      <div class="bar"><span style="width:${(i / order.length) * 100}%"></span></div>
+      <div class="flip ${flipped ? "flipped" : ""}" id="fc">
+        <div class="face term-side">${sayBtn("sayT")}${esc(c.term)}</div><div class="face def-side">${sayBtn("sayD")}${esc(M(c))}</div>
+        <button class="star ${c.starred ? "on" : ""}" id="star" title="Star">★</button></div>
+      <div class="row center"><button class="btn ghost bad" id="no">✕ Still learning</button><button class="btn ghost" id="prev">←</button>
+        <button class="btn ghost" id="next">→</button><button class="btn ghost good" id="yes">✓ Know it</button></div>
+      <p class="muted small center" style="display:flex">Click or Space to flip · ← → to move · 1 still learning · 2 know it${canSpeak ? " · S to listen" : ""}</p>
+      ${canSpeak ? `<p class="muted small center" style="display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap">${isArticleDeck(d) ? "🇩🇪 Read aloud in German" : `Voice for terms ${langSelect("tl", termLang(d))}`}${hasMeanings(d) ? ` Meanings in ${meaningSelect()}` : ""}</p>` : ""}`;
+    if (A.auto) sayCurrent();
+  }
+  function sayCurrent() {
+    const c = card(); if (!c) return;
+    flipped ? sayDef(d, c, $("#sayD")) : sayTerm(d, c, $("#sayT"));
+  }
+  const reset = ids => { order = ids; i = 0; flipped = false; done = false; know.clear(); learning.clear(); draw(); };
+  const act = {
+    fc() { flipped = !flipped; $("#fc").classList.toggle("flipped", flipped); if (audio().auto) sayCurrent(); else stopSpeech(); },
+    sayT() { sayTerm(d, card(), $("#sayT")); },
+    sayD() { sayDef(d, card(), $("#sayD")); },
+    auto() { const A = audio(); A.auto = !A.auto; save(); $("#auto").classList.toggle("active", A.auto); A.auto ? sayCurrent() : stopSpeech(); },
+    slow() { const A = audio(); A.slow = !A.slow; save(); $("#slow").classList.toggle("active", A.slow); sayCurrent(); },
+    next() { if (i < order.length - 1) { i++; flipped = false; } else done = true; draw(); },
+    prev() { if (i > 0) { i--; flipped = false; draw(); } },
+    yes() { know.add(order[i]); learning.delete(order[i]); act.next(); },
+    no() { learning.add(order[i]); know.delete(order[i]); act.next(); },
+    star() { const c = card(); c.starred = !c.starred; save(); $("#star").classList.toggle("on", c.starred); },
+    shuf() { order = shuffle(order); i = 0; flipped = false; draw(); toast("Shuffled"); },
+    staronly() {
+      if (!starredOnly) { const s = d.cards.filter(c => c.starred).map(c => c.id); if (!s.length) return toast("Star some cards first"); starredOnly = true; reset(s); }
+      else { starredOnly = false; reset(d.cards.map(c => c.id)); }
+    },
+    again() { reset([...learning]); },
+    restart() { starredOnly = false; reset(d.cards.map(c => c.id)); },
+  };
+  app.onclick = e => { const b = e.target.closest("button,#fc"); if (b && act[b.id]) act[b.id](); };
+  app.onchange = e => {
+    if (e.target.id === "tl") { d.termLang = e.target.value; save(); act.sayT(); }
+    if (e.target.id === "meaning") { e.handled = true; db.meaning = e.target.value; save(); draw(); act.sayD(); }
+  };
+  draw();
+  const offKey = onKey(e => {
+    if (done || e.target.closest("select")) return;
+    const map = { " ": "fc", ArrowRight: "next", ArrowLeft: "prev", "1": "no", "2": "yes", ArrowUp: "fc", ArrowDown: "fc", s: flipped ? "sayD" : "sayT", S: flipped ? "sayD" : "sayT" };
+    if (map[e.key]) { e.preventDefault(); act[map[e.key]](); }
+  });
+  return () => { offKey(); app.onchange = null; };
+}
+
+// ---------- learn ----------
+function learnView(app, d) {
+  if (d.cards.length < 2) return notEnough(app, d, 2);
+  let queue = [], cur = null, opts = [], answered = false, prevM = 0, timer = null;
+  const remaining = () => d.cards.filter(c => (c.m || 0) < 2);
+  function nextQ() {
+    clearTimeout(timer);
+    if (!queue.length) queue = shuffle(remaining()).slice(0, 7);
+    if (!queue.length) return finish();
+    cur = queue.shift(); answered = false; draw();
+  }
+  function draw() {
+    const done = d.cards.length - remaining().length;
+    const head = header(d, "Learn", true) + `<div class="bar big"><span style="width:${done / d.cards.length * 100}%"></span></div>
+      <p class="muted small">${done} of ${d.cards.length} mastered · each card needs a correct multiple-choice and a correct written answer</p>`;
+    if ((cur.m || 0) === 0) {
+      const others = shuffle(d.cards.filter(c => c.id !== cur.id && norm(c.def) !== norm(cur.def))).slice(0, 3);
+      opts = shuffle([cur, ...others]);
+      app.innerHTML = head + `<div class="card pad"><p class="muted small">Term</p><h2 class="prompt">${esc(cur.term)}</h2>
+        <p class="muted small">Choose the matching definition</p>
+        <div class="opts">${opts.map((o, k) => `<button class="opt" data-id="${o.id}"><span class="k">${k + 1}</span><span>${esc(M(o))}</span></button>`).join("")}</div>
+        <div class="fb" id="fb"></div></div>`;
+    } else {
+      app.innerHTML = head + `<div class="card pad"><p class="muted small">Definition</p><h2 class="prompt">${esc(M(cur))}</h2>
+        <form id="wf"><input class="input big" id="ans" placeholder="Type the term" autocomplete="off" spellcheck="false">
+        <div class="row" style="margin-top:6px"><button class="btn" type="submit">Answer</button><button class="btn ghost" type="button" id="dk">I don't know</button></div></form>
+        <div class="fb" id="fb"></div></div>`;
+      $("#ans").focus();
+    }
+  }
+  function grade(ok, chosenId) {
+    answered = true; prevM = cur.m || 0;
+    if (ok) cur.m = prevM + 1; else { cur.m = 0; queue.push(cur); }
+    touchStreak(); save();
+    const written = prevM > 0;
+    if (!written) $$(".opt").forEach(b => { b.disabled = true; if (b.dataset.id === cur.id) b.classList.add("right"); else if (b.dataset.id === chosenId) b.classList.add("wrong"); });
+    else { $("#ans").disabled = true; $$("#wf button").forEach(b => b.disabled = true); }
+    $("#fb").innerHTML = ok
+      ? `<p class="good">⚽ Tor! Correct!</p>`
+      : `<p class="bad">🟨 Not quite.${written ? ` The answer is <b>${esc(cur.term)}</b>.` : ""}</p>
+         <div class="row">${written && $("#ans").value.trim() ? `<button class="btn ghost" id="override">I was right</button>` : ""}<button class="btn" id="cont">Continue</button></div>
+         <p class="muted small">Press Enter to continue</p>`;
+    if (ok) timer = setTimeout(nextQ, 900);
+  }
+  function finish() {
+    app.innerHTML = header(d, "Learn", true) + `<div class="card pad center"><h2>🏆 You've mastered all ${d.cards.length} cards!</h2>
+      <p class="muted">Nice work. Try a Test to check it sticks, or start over.</p>
+      <div class="row center"><a class="btn" href="#/test/${d.id}">Take a test</a><button class="btn ghost" id="relearn">Learn again from scratch</button></div></div>`;
+  }
+  app.onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.classList.contains("opt") && !answered) grade(b.dataset.id === cur.id, b.dataset.id);
+    else if (b.id === "dk" && !answered) grade(false);
+    else if (b.id === "cont") nextQ();
+    else if (b.id === "override") { cur.m = prevM + 1; queue = queue.filter(c => c !== cur); save(); nextQ(); }
+    else if (b.id === "relearn") { d.cards.forEach(c => c.m = 0); save(); queue = []; nextQ(); }
+  };
+  app.onsubmit = e => { e.preventDefault(); if (!answered) grade(answerMatches($("#ans").value, cur.term)); };
+  const offKey = onKey(e => {
+    if (!cur) return;
+    if (!answered && (cur.m || 0) === 0 && opts[+e.key - 1]) { const o = opts[+e.key - 1]; grade(o.id === cur.id, o.id); }
+    else if (answered && e.key === "Enter" && $("#cont")) nextQ();
+  });
+  // Enter inside the disabled answer input won't reach onKey, so catch it globally too
+  const enterAfter = e => { if (answered && e.key === "Enter" && $("#cont") && e.target.closest("input")) nextQ(); };
+  document.addEventListener("keydown", enterAfter);
+  nextQ();
+  return () => { clearTimeout(timer); offKey(); document.removeEventListener("keydown", enterAfter); };
+}
+
+// ---------- test ----------
+function testView(app, d) {
+  if (d.cards.length < 2) return notEnough(app, d, 2);
+  let qs = [];
+  function build() {
+    const n = Math.min(10, d.cards.length);
+    qs = shuffle(shuffle(d.cards).slice(0, n).map((c, k) => {
+      const type = ["mc", "tf", "written"][k % 3];
+      const others = shuffle(d.cards.filter(x => x.id !== c.id && norm(x.def) !== norm(c.def)));
+      if (type === "mc") return { type, c, opts: shuffle([c, ...others.slice(0, 3)]) };
+      if (type === "tf") { const truth = Math.random() < .5 || !others.length; return { type, c, truth, shown: truth ? M(c) : M(others[0]) }; }
+      return { type, c };
+    }));
+    app.innerHTML = header(d, "Test", true) + `<p class="muted">${qs.length} questions · multiple choice, true/false and written</p>
+      <form id="tf">${qs.map((q, k) => `<div class="card q" data-k="${k}"><div class="qn">Question ${k + 1} of ${qs.length}</div>
+        ${q.type === "mc" ? `<h2>${esc(q.c.term)}</h2>${q.opts.map(o => `<label><input type="radio" name="q${k}" value="${o.id}"><span>${esc(M(o))}</span></label>`).join("")}`
+        : q.type === "tf" ? `<h2>${esc(q.c.term)}</h2><p>means: <b>${esc(q.shown)}</b></p>
+            <div class="row"><label><input type="radio" name="q${k}" value="true">True</label><label><input type="radio" name="q${k}" value="false">False</label></div>`
+        : `<p class="muted small">Definition</p><h2>${esc(M(q.c))}</h2><input class="input" name="q${k}" placeholder="Type the term" autocomplete="off" spellcheck="false">`}
+        <div class="verdict"></div></div>`).join("")}
+      <div class="row end"><button class="btn" type="submit">Submit test</button></div></form>`;
+  }
+  app.onsubmit = e => {
+    e.preventDefault();
+    const f = $("#tf"), fd = new FormData(f);
+    const unanswered = qs.filter((q, k) => !String(fd.get("q" + k) || "").trim()).length;
+    if (unanswered && !confirm(`${unanswered} question${unanswered > 1 ? "s are" : " is"} unanswered. Submit anyway?`)) return;
+    let score = 0;
+    qs.forEach((q, k) => {
+      const v = String(fd.get("q" + k) || "");
+      const ok = q.type === "mc" ? v === q.c.id : q.type === "tf" ? v !== "" && (v === "true") === q.truth : answerMatches(v, q.c.term);
+      if (ok) score++;
+      const box = $(`.q[data-k="${k}"]`); box.classList.add(ok ? "right" : "wrong");
+      const correct = q.type === "mc" ? M(q.c) : q.type === "tf" ? (q.truth ? "True" : `False — it means "${M(q.c)}"`) : q.c.term;
+      box.querySelector(".verdict").className = "verdict " + (ok ? "good" : "bad");
+      box.querySelector(".verdict").innerHTML = ok ? "⚽ Tor!" : `🟨 Correct answer: ${esc(correct)}`;
+    });
+    $$("input", f).forEach(i => i.disabled = true);
+    f.querySelector("button[type=submit]").remove();
+    touchStreak(); save();
+    const p = Math.round(score / qs.length * 100);
+    f.insertAdjacentHTML("afterbegin", `<div class="card pad center"><p class="score">${p}%</p><p><b>${p >= 90 ? "🏆 Champions!" : p >= 70 ? "⚽ Great match!" : p >= 50 ? "⏱️ Half-time — keep pushing" : "🥅 Back to training"}</b><br>${score} of ${qs.length} correct</p>
+      <div class="row center"><button class="btn" type="button" id="newtest">New test</button><a class="btn ghost" href="#/learn/${d.id}">Practise in Learn</a></div></div>`);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+  app.onclick = e => { if (e.target.id === "newtest") { build(); window.scrollTo(0, 0); } };
+  build();
+}
+
+// ---------- match ----------
+function matchView(app, d) {
+  if (d.cards.length < 2) return notEnough(app, d, 2);
+  let tiles = [], sel = null, left = 0, penalty = 0, t0 = 0, tick = null, busy = false;
+  const elapsed = () => (performance.now() - t0) / 1000 + penalty;
+  function intro(result) {
+    clearInterval(tick);
+    const best = d.bestMatch;
+    app.innerHTML = header(d, "Match", true) + `<div class="card pad center">
+      ${result ? `<p class="score">${result.time.toFixed(1)}s</p><p>${result.record ? "🏆 New personal best!" : `Best: ${best.toFixed(1)}s`}</p>`
+               : `<h2>Match every term with its definition</h2><p class="muted">Click a tile, then its partner. Wrong picks add 1 second.${best ? ` Your best: <b>${best.toFixed(1)}s</b>` : ""}</p>`}
+      <button class="btn" id="go">${result ? "Play again" : "Start game"}</button></div>`;
+  }
+  function start() {
+    const cs = shuffle(d.cards).slice(0, 6);
+    tiles = shuffle(cs.flatMap(c => [{ id: c.id, text: c.term, kind: "t" }, { id: c.id, text: M(c), kind: "d" }]));
+    sel = null; left = cs.length; penalty = 0; busy = false; t0 = performance.now();
+    app.innerHTML = header(d, "Match", true) + `<div class="toolbar"><span class="muted">${left} pairs left</span><span class="timer" id="tm">0.0s</span></div>
+      <div class="tiles">${tiles.map((t, i) => `<button class="tile" data-i="${i}">${esc(t.text)}</button>`).join("")}</div>`;
+    tick = setInterval(() => { const tm = $("#tm"); if (tm) tm.textContent = elapsed().toFixed(1) + "s"; }, 100);
+  }
+  function pick(i) {
+    if (busy) return;
+    const el = $(`.tile[data-i="${i}"]`);
+    if (sel === null) { sel = i; el.classList.add("sel"); return; }
+    if (sel === i) { el.classList.remove("sel"); sel = null; return; }
+    const a = tiles[sel], b = tiles[i], elA = $(`.tile[data-i="${sel}"]`);
+    sel = null;
+    // A pair is right if the definition tile matches the term's definition (so repeated answers like "der" work with any matching term)
+    const termTile = a.kind === "t" ? a : b, defTile = a.kind === "t" ? b : a;
+    const termCard = d.cards.find(c => c.id === termTile.id);
+    if (a.kind !== b.kind && (a.id === b.id || norm(M(termCard)) === norm(defTile.text))) {
+      [elA, el].forEach(x => { x.classList.remove("sel"); x.classList.add("ok"); setTimeout(() => x.classList.add("gone"), 180); });
+      left--; $(".toolbar .muted").textContent = `${left} pairs left`;
+      if (!left) {
+        const time = elapsed(), record = !d.bestMatch || time < d.bestMatch;
+        if (record) d.bestMatch = time;
+        touchStreak(); save(); setTimeout(() => intro({ time, record }), 350);
+      }
+    } else {
+      penalty += 1; busy = true;
+      [elA, el].forEach(x => { x.classList.remove("sel"); x.classList.add("no"); });
+      setTimeout(() => { [elA, el].forEach(x => x.classList.remove("no")); busy = false; }, 450);
+    }
+  }
+  app.onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.id === "go") start(); else if (b.classList.contains("tile")) pick(+b.dataset.i);
+  };
+  intro();
+  return () => clearInterval(tick);
+}
+
+// ---------- word rain ----------
+function rainView(app, d) {
+  if (d.cards.length < 2) return notEnough(app, d, 2);
+  let raf = null, drops = [], missed = [], score = 0, lives = 3, level = 1, hits = 0, last = 0, spawnIn = 0, running = false, reverse = false;
+  const shown = c => reverse ? M(c) : c.term, answer = c => reverse ? c.term : M(c);
+  function intro(result) {
+    running = false; cancelAnimationFrame(raf);
+    const best = d.bestRain || 0;
+    app.innerHTML = header(d, "Word Rain", true) + `<div class="card pad center">
+      ${result ? `<p class="score">${result.score}</p><p>${result.record ? "🏆 New high score!" : `High score: ${best}`}</p>
+        ${missed.length ? `<p class="muted small">Missed: ${missed.slice(-5).map(c => `<b>${esc(shown(c))}</b> → ${esc(answer(c))}`).join(" · ")}</p>` : ""}`
+      : `<h2>Catch the words before they land</h2><p class="muted">Words fall from the top. Type the answer and press Enter to clear them. Three misses and the game is over.${best ? ` High score: <b>${best}</b>` : ""}</p>`}
+      <p><label class="muted small"><input type="checkbox" id="rev" ${reverse ? "checked" : ""}> Show definitions, type terms</label></p>
+      <button class="btn" id="go">${result ? "Play again" : "Start game"}</button></div>`;
+  }
+  function start() {
+    drops = []; missed = []; score = 0; lives = 3; level = 1; hits = 0; spawnIn = 0; running = true;
+    app.innerHTML = header(d, "Word Rain") + `
+      <div id="rgame"><div class="toolbar" style="margin:0"><span>Score <b id="sc">0</b> · Level <b id="lv">1</b></span><span id="lives">❤️❤️❤️</span></div>
+      <p class="muted small" id="rmsg" style="margin:2px 0;min-height:1.4em">&nbsp;</p>
+      <div class="rain" id="rain" style="margin:4px 0 8px"><div class="ground"></div></div>
+      <form id="rf"><input class="input big" id="rin" placeholder="Type an answer and press Enter" autocomplete="off" spellcheck="false"></form></div>`;
+    $("#rin").focus(); last = performance.now(); raf = requestAnimationFrame(loop);
+    fit(); setTimeout(fit, 350);
+  }
+  // Keep the score, the falling words and the answer box all on screen, even when the keyboard takes half of it
+  function fit() {
+    const g = $("#rgame"), area = $("#rain"); if (!g || !area) return;
+    const others = g.getBoundingClientRect().height - area.getBoundingClientRect().height;
+    area.style.height = Math.max(150, Math.min(420, window.innerHeight - others - 16)) + "px";
+    const r = g.getBoundingClientRect();
+    if (r.top < 0 || r.bottom > window.innerHeight) window.scrollBy(0, r.top - 8);
+  }
+  addEventListener("resize", fit);
+  if (window.visualViewport) visualViewport.addEventListener("resize", fit);
+  function spawn(area) {
+    const pool = d.cards.filter(c => !drops.some(x => x.c.id === c.id));
+    if (!pool.length) return;
+    const c = pool[Math.floor(Math.random() * pool.length)], el = document.createElement("div");
+    el.className = "drop"; el.textContent = shown(c); el.style.left = (18 + Math.random() * 64) + "%";
+    area.appendChild(el); drops.push({ c, el, y: -30 });
+  }
+  function loop(now) {
+    const area = $("#rain"); if (!running || !area) return;
+    const dt = Math.min(60, now - last) / 1000; last = now;
+    spawnIn -= dt;
+    if (spawnIn <= 0) { spawn(area); spawnIn = Math.max(1.2, 3.4 - level * 0.3); }
+    const speed = 26 + level * 9, floor = area.clientHeight - 34;
+    for (const dr of [...drops]) {
+      dr.y += speed * dt; dr.el.style.top = dr.y + "px";
+      if (dr.y > floor) {
+        drops.splice(drops.indexOf(dr), 1); dr.el.remove(); lives--; missed.push(dr.c);
+        $("#lives").textContent = "❤️".repeat(Math.max(lives, 0)) + "🤍".repeat(3 - Math.max(lives, 0));
+        $("#rmsg").innerHTML = `Missed: <b>${esc(shown(dr.c))}</b> → ${esc(answer(dr.c))}`;
+        if (lives <= 0) return gameOver();
+      }
+    }
+    raf = requestAnimationFrame(loop);
+  }
+  function gameOver() {
+    running = false; cancelAnimationFrame(raf);
+    const record = score > (d.bestRain || 0); if (record) d.bestRain = score;
+    touchStreak(); save(); setTimeout(() => intro({ score, record }), 500);
+  }
+  app.onsubmit = e => {
+    e.preventDefault(); const inp = $("#rin"); if (!inp || !inp.value.trim()) return;
+    const hit = drops.filter(dr => answerMatchesAny(inp.value, answer(dr.c)) || (!reverse && answerMatchesAny(inp.value, dr.c.def))).sort((a, b) => b.y - a.y)[0]; // clear the lowest match first
+    if (hit) {
+      drops.splice(drops.indexOf(hit), 1); hit.el.classList.add("hit"); setTimeout(() => hit.el.remove(), 200);
+      score += 10 * level; hits++; if (hits % 5 === 0) level++;
+      $("#sc").textContent = score; $("#lv").textContent = level; inp.value = ""; $("#rmsg").innerHTML = "&nbsp;";
+    } else { inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake"); inp.select(); }
+  };
+  app.onclick = e => { if (e.target.id === "go") { reverse = $("#rev").checked; start(); } };
+  intro();
+  return () => { running = false; cancelAnimationFrame(raf); removeEventListener("resize", fit); if (window.visualViewport) visualViewport.removeEventListener("resize", fit); };
+}
+
+// ---------- memory ----------
+function memoryView(app, d) {
+  if (d.cards.length < 2) return notEnough(app, d, 2);
+  let tiles = [], open = [], moves = 0, found = 0, pairs = 0, t0 = 0, tick = null, lock = false, timers = [];
+  function intro(result) {
+    clearInterval(tick);
+    const best = d.bestMemory;
+    app.innerHTML = header(d, "Memory", true) + `<div class="card pad center">
+      ${result ? `<p class="score">${result.moves} moves</p><p>${Math.round(result.time)}s · ${result.record ? "🏆 New best!" : `Best: ${best} moves`}</p>`
+               : `<h2>Find the hidden pairs</h2><p class="muted">Every card starts face down. Flip two at a time to find each term and its definition. Fewer moves is better.${best ? ` Best: <b>${best} moves</b>` : ""}</p>`}
+      <button class="btn" id="go">${result ? "Play again" : "Start game"}</button></div>`;
+  }
+  function start() {
+    const cs = shuffle(d.cards).slice(0, 8);
+    pairs = cs.length; open = []; moves = 0; found = 0; lock = false; t0 = performance.now();
+    tiles = shuffle(cs.flatMap(c => [{ id: c.id, text: c.term, kind: "t" }, { id: c.id, text: M(c), kind: "d" }]));
+    app.innerHTML = header(d, "Memory", true) + `
+      <div class="toolbar"><span class="muted">Moves <b id="mv">0</b> · Pairs <b id="pf">0</b>/${pairs}</span><span class="timer" id="tm">0s</span></div>
+      <div class="tiles mem">${tiles.map((t, i) => `<button class="tile down" data-i="${i}"><span>${esc(t.text)}</span></button>`).join("")}</div>`;
+    tick = setInterval(() => { const tm = $("#tm"); if (tm) tm.textContent = Math.floor((performance.now() - t0) / 1000) + "s"; }, 500);
+  }
+  const isPair = (a, b) => {
+    if (a.kind === b.kind) return false;
+    const t = a.kind === "t" ? a : b, df = a.kind === "t" ? b : a;
+    return a.id === b.id || norm(M(d.cards.find(c => c.id === t.id))) === norm(df.text);
+  };
+  function flip(i) {
+    const el = $(`.tile[data-i="${i}"]`);
+    if (lock || !el.classList.contains("down")) return;
+    el.classList.remove("down"); open.push(i);
+    if (open.length < 2) return;
+    const [a, b] = open, ea = $(`.tile[data-i="${a}"]`); open = [];
+    moves++; $("#mv").textContent = moves;
+    if (isPair(tiles[a], tiles[b])) {
+      ea.classList.add("ok"); el.classList.add("ok"); found++; $("#pf").textContent = found;
+      if (found === pairs) {
+        const time = (performance.now() - t0) / 1000, record = !d.bestMemory || moves < d.bestMemory;
+        if (record) d.bestMemory = moves;
+        touchStreak(); save(); timers.push(setTimeout(() => intro({ moves, time, record }), 700));
+      }
+    } else {
+      lock = true; ea.classList.add("no"); el.classList.add("no");
+      timers.push(setTimeout(() => { [ea, el].forEach(x => { x.classList.remove("no"); x.classList.add("down"); }); lock = false; }, 900));
+    }
+  }
+  app.onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.id === "go") start(); else if (b.classList.contains("tile")) flip(+b.dataset.i);
+  };
+  intro();
+  return () => { clearInterval(tick); timers.forEach(clearTimeout); };
+}
+
+// Warn when this browser won't let Recall save (e.g. an embedded preview), so imports don't silently disappear
+try { localStorage.setItem("recall.test", "1"); localStorage.removeItem("recall.test"); }
+catch {
+  document.querySelector("header.app").insertAdjacentHTML("afterend",
+    `<div style="background:var(--bad-soft);color:var(--bad);padding:10px 24px;font-weight:600">This window can't save your decks — anything you add or import will be lost when it reloads. Open index.html in Chrome, Edge or Firefox instead.</div>`);
+}
+route();
+// Offline copy for the installed web app (not needed inside the Android app, which ships the files)
+if (!NATIVE && "serviceWorker" in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>

@@ -1,0 +1,680 @@
+[
+    {
+        "title":  "A2 Lesson 3 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Alkohol",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Arm",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Aussage",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bahnhof",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bauch",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bein",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Besserung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Brust",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Creme",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Dessert",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Diät",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ehe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Eis",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Essig",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Fieber",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Finger",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Fuß",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gericht",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Geschmack",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gesundheit",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Grippe",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Haar",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Hals",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Hand",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Haut",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Heft",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Hemd",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Honig",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Husten",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Jacke",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Job",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Klavier",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Knie",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Körper",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kopf",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Krankheit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Material",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Medikament",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Menge",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Menü",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Nase",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ohr",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Portion",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Punkt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Rücken",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Sahne",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Schicht",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schmerz",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schnitzel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Schnupfen",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Soße",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Steak",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Tablette",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Universität",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Untersuchung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Wahl",
+                          "def":  "die (here singular only)"
+                      },
+                      {
+                          "term":  "Zwiebel",
+                          "def":  "die"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 3 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "der Alkohol",
+                          "def":  "alcohol"
+                      },
+                      {
+                          "term":  "der Appetit",
+                          "def":  "appetite"
+                      },
+                      {
+                          "term":  "der Arm",
+                          "def":  "arm"
+                      },
+                      {
+                          "term":  "die Aussage",
+                          "def":  "statement; testimony"
+                      },
+                      {
+                          "term":  "der Bahnhof",
+                          "def":  "train station"
+                      },
+                      {
+                          "term":  "der Bauch",
+                          "def":  "belly, stomach"
+                      },
+                      {
+                          "term":  "das Bein",
+                          "def":  "leg"
+                      },
+                      {
+                          "term":  "die Besserung",
+                          "def":  "improvement, recovery (Gute Besserung! = Get well soon!)"
+                      },
+                      {
+                          "term":  "die Brust",
+                          "def":  "chest, breast"
+                      },
+                      {
+                          "term":  "die Creme",
+                          "def":  "cream (cosmetic); creamy dessert"
+                      },
+                      {
+                          "term":  "das Dessert",
+                          "def":  "dessert"
+                      },
+                      {
+                          "term":  "die Diät",
+                          "def":  "diet"
+                      },
+                      {
+                          "term":  "die Ehe",
+                          "def":  "marriage"
+                      },
+                      {
+                          "term":  "das Eis",
+                          "def":  "ice; ice cream"
+                      },
+                      {
+                          "term":  "der Essig",
+                          "def":  "vinegar"
+                      },
+                      {
+                          "term":  "das Fieber",
+                          "def":  "fever"
+                      },
+                      {
+                          "term":  "der Finger",
+                          "def":  "finger"
+                      },
+                      {
+                          "term":  "der Fuß",
+                          "def":  "foot"
+                      },
+                      {
+                          "term":  "das Gericht",
+                          "def":  "dish (meal); court (law)"
+                      },
+                      {
+                          "term":  "der Geschmack",
+                          "def":  "taste, flavour"
+                      },
+                      {
+                          "term":  "die Gesundheit",
+                          "def":  "health (Gesundheit! = Bless you!)"
+                      },
+                      {
+                          "term":  "die Grippe",
+                          "def":  "flu, influenza"
+                      },
+                      {
+                          "term":  "das Haar",
+                          "def":  "hair"
+                      },
+                      {
+                          "term":  "der Hals",
+                          "def":  "neck, throat"
+                      },
+                      {
+                          "term":  "die Hand",
+                          "def":  "hand"
+                      },
+                      {
+                          "term":  "die Haut",
+                          "def":  "skin"
+                      },
+                      {
+                          "term":  "das Heft",
+                          "def":  "notebook, exercise book"
+                      },
+                      {
+                          "term":  "das Hemd",
+                          "def":  "shirt"
+                      },
+                      {
+                          "term":  "der Honig",
+                          "def":  "honey"
+                      },
+                      {
+                          "term":  "der Husten",
+                          "def":  "cough"
+                      },
+                      {
+                          "term":  "die Jacke",
+                          "def":  "jacket"
+                      },
+                      {
+                          "term":  "der Job",
+                          "def":  "job"
+                      },
+                      {
+                          "term":  "das Klavier",
+                          "def":  "piano"
+                      },
+                      {
+                          "term":  "das Knie",
+                          "def":  "knee"
+                      },
+                      {
+                          "term":  "der Körper",
+                          "def":  "body"
+                      },
+                      {
+                          "term":  "der Kopf",
+                          "def":  "head"
+                      },
+                      {
+                          "term":  "die Krankheit",
+                          "def":  "illness, disease"
+                      },
+                      {
+                          "term":  "das Material",
+                          "def":  "material"
+                      },
+                      {
+                          "term":  "das Medikament",
+                          "def":  "medicine, medication"
+                      },
+                      {
+                          "term":  "die Menge",
+                          "def":  "amount, quantity; crowd"
+                      },
+                      {
+                          "term":  "das Menü",
+                          "def":  "set menu, meal"
+                      },
+                      {
+                          "term":  "die Nase",
+                          "def":  "nose"
+                      },
+                      {
+                          "term":  "das Ohr",
+                          "def":  "ear"
+                      },
+                      {
+                          "term":  "die Portion",
+                          "def":  "portion"
+                      },
+                      {
+                          "term":  "der Punkt",
+                          "def":  "point, dot; full stop"
+                      },
+                      {
+                          "term":  "der Rücken",
+                          "def":  "back"
+                      },
+                      {
+                          "term":  "die Sahne",
+                          "def":  "cream (dairy)"
+                      },
+                      {
+                          "term":  "die Schicht",
+                          "def":  "shift (work); layer"
+                      },
+                      {
+                          "term":  "der Schmerz",
+                          "def":  "pain, ache"
+                      },
+                      {
+                          "term":  "das Schnitzel",
+                          "def":  "schnitzel, breaded cutlet"
+                      },
+                      {
+                          "term":  "der Schnupfen",
+                          "def":  "cold, runny nose"
+                      },
+                      {
+                          "term":  "die Soße",
+                          "def":  "sauce, gravy"
+                      },
+                      {
+                          "term":  "das Steak",
+                          "def":  "steak"
+                      },
+                      {
+                          "term":  "die Tablette",
+                          "def":  "tablet, pill"
+                      },
+                      {
+                          "term":  "der Tropfen",
+                          "def":  "drop"
+                      },
+                      {
+                          "term":  "die Universität",
+                          "def":  "university"
+                      },
+                      {
+                          "term":  "die Untersuchung",
+                          "def":  "examination, check-up; investigation"
+                      },
+                      {
+                          "term":  "die Wahl",
+                          "def":  "choice; election"
+                      },
+                      {
+                          "term":  "die Zwiebel",
+                          "def":  "onion"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 3 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "abnehmen, hat abgenommen",
+                          "def":  "to lose weight; to decrease"
+                      },
+                      {
+                          "term":  "enthalten + Akk., hat enthalten",
+                          "def":  "to contain"
+                      },
+                      {
+                          "term":  "sich ernähren, hat sich ernährt",
+                          "def":  "to eat, to nourish oneself (sich gesund ernähren = to eat healthily)"
+                      },
+                      {
+                          "term":  "fehlen + Dat.",
+                          "def":  "to be missing"
+                      },
+                      {
+                          "term":  "feststellen + Akk., hat festgestellt",
+                          "def":  "to find out, to notice"
+                      },
+                      {
+                          "term":  "fragen nach + Dat.",
+                          "def":  "to ask about"
+                      },
+                      {
+                          "term":  "gebraten (Partizip II von braten)",
+                          "def":  "fried, roasted"
+                      },
+                      {
+                          "term":  "gehören zu + Dat.",
+                          "def":  "to belong to, to be part of"
+                      },
+                      {
+                          "term":  "gemischt (Partizip II von mischen)",
+                          "def":  "mixed"
+                      },
+                      {
+                          "term":  "kriegen + Akk.",
+                          "def":  "to get"
+                      },
+                      {
+                          "term":  "lauter stellen + Akk.",
+                          "def":  "to turn up (the volume)"
+                      },
+                      {
+                          "term":  "raten, hat geraten",
+                          "def":  "to guess; to advise"
+                      },
+                      {
+                          "term":  "reden mit + Dat., hat geredet",
+                          "def":  "to talk to/with"
+                      },
+                      {
+                          "term":  "sammeln + Akk.",
+                          "def":  "to collect"
+                      },
+                      {
+                          "term":  "schimpfen mit + Dat.",
+                          "def":  "to scold, to tell off"
+                      },
+                      {
+                          "term":  "sterben, ist gestorben",
+                          "def":  "to die"
+                      },
+                      {
+                          "term":  "vermuten, hat vermutet",
+                          "def":  "to suppose, to presume"
+                      },
+                      {
+                          "term":  "wiegen + Akk., hat gewogen",
+                          "def":  "to weigh"
+                      },
+                      {
+                          "term":  "wissen, hat gewusst",
+                          "def":  "to know (a fact)"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 3 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "dick",
+                          "def":  "fat; thick"
+                      },
+                      {
+                          "term":  "dunkel",
+                          "def":  "dark"
+                      },
+                      {
+                          "term":  "eng",
+                          "def":  "narrow, tight"
+                      },
+                      {
+                          "term":  "gesund",
+                          "def":  "healthy"
+                      },
+                      {
+                          "term":  "heiß",
+                          "def":  "hot"
+                      },
+                      {
+                          "term":  "hoch",
+                          "def":  "high, tall"
+                      },
+                      {
+                          "term":  "kalt",
+                          "def":  "cold"
+                      },
+                      {
+                          "term":  "mager",
+                          "def":  "thin, skinny; low-fat"
+                      },
+                      {
+                          "term":  "satt",
+                          "def":  "full (after eating)"
+                      },
+                      {
+                          "term":  "schlank",
+                          "def":  "slim, slender"
+                      },
+                      {
+                          "term":  "schlecht",
+                          "def":  "bad, poor; unwell"
+                      },
+                      {
+                          "term":  "süß",
+                          "def":  "sweet, cute"
+                      },
+                      {
+                          "term":  "sympathisch",
+                          "def":  "likeable, nice"
+                      },
+                      {
+                          "term":  "trocken",
+                          "def":  "dry"
+                      },
+                      {
+                          "term":  "vegetarisch",
+                          "def":  "vegetarian"
+                      },
+                      {
+                          "term":  "verschieden",
+                          "def":  "different, various"
+                      },
+                      {
+                          "term":  "warm",
+                          "def":  "warm"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 3 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "Der Mensch ist, was er isst!",
+                          "def":  "You are what you eat!"
+                      },
+                      {
+                          "term":  "Gesundheit!",
+                          "def":  "Bless you! (after sneezing)"
+                      },
+                      {
+                          "term":  "gleichfalls",
+                          "def":  "same to you, likewise"
+                      },
+                      {
+                          "term":  "ihnen / Ihnen",
+                          "def":  "(to/for) them / (to/for) you (formal)"
+                      },
+                      {
+                          "term":  "mittags",
+                          "def":  "at noon, at midday"
+                      },
+                      {
+                          "term":  "morgens",
+                          "def":  "in the morning"
+                      },
+                      {
+                          "term":  "statt",
+                          "def":  "instead of"
+                      },
+                      {
+                          "term":  "unbedingt",
+                          "def":  "absolutely, definitely"
+                      },
+                      {
+                          "term":  "ungefähr",
+                          "def":  "about, approximately"
+                      },
+                      {
+                          "term":  "wen",
+                          "def":  "whom (accusative of wer)"
+                      }
+                  ]
+    }
+]

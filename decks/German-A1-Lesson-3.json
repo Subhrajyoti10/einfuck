@@ -1,0 +1,664 @@
+[
+    {
+        "title":  "A1 Lesson 3 - Articles \u0026 plurals",
+        "desc":  "Article and plural ending for each noun",
+        "cards":  [
+                      {
+                          "term":  "Abteilung",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Angebot",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Anzeige",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Bett",
+                          "def":  "das, -en"
+                      },
+                      {
+                          "term":  "Buch",
+                          "def":  "das, ¨er"
+                      },
+                      {
+                          "term":  "Couch",
+                          "def":  "die, -s"
+                      },
+                      {
+                          "term":  "Einwohner",
+                          "def":  "der, -"
+                      },
+                      {
+                          "term":  "Erdgeschoss",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Fahrrad",
+                          "def":  "das, ¨er"
+                      },
+                      {
+                          "term":  "Farbe",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Fotoapparat",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Geld",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Gespräch",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Glas",
+                          "def":  "das, ¨er"
+                      },
+                      {
+                          "term":  "Größe",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Hälfte",
+                          "def":  "die (here singular only)"
+                      },
+                      {
+                          "term":  "Hauptstadt",
+                          "def":  "die, ¨e"
+                      },
+                      {
+                          "term":  "Haushalt",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Kasse",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Kosmetik",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Küche",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Kühlschrank",
+                          "def":  "der, ¨e"
+                      },
+                      {
+                          "term":  "Kunde",
+                          "def":  "der, -n"
+                      },
+                      {
+                          "term":  "Million",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Möbelstück",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Notiz",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Preis",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Prozent",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Quadratkilometer",
+                          "def":  "der, - (km²)"
+                      },
+                      {
+                          "term":  "Regal",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Schrank",
+                          "def":  "der, ¨e"
+                      },
+                      {
+                          "term":  "Sessel",
+                          "def":  "der, -"
+                      },
+                      {
+                          "term":  "Sonderangebot",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Staubsauger",
+                          "def":  "der, -"
+                      },
+                      {
+                          "term":  "Stock",
+                          "def":  "der, Stockwerke"
+                      },
+                      {
+                          "term":  "Stuhl",
+                          "def":  "der, ¨e"
+                      },
+                      {
+                          "term":  "Stunde",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Teil",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Teppich",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Tisch",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Topf",
+                          "def":  "der, ¨e"
+                      },
+                      {
+                          "term":  "Verkäufer",
+                          "def":  "der, -"
+                      },
+                      {
+                          "term":  "Viertel",
+                          "def":  "das, - (ein Viertel der Deutschen)"
+                      },
+                      {
+                          "term":  "Währung",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Waschmaschine",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Werbung",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Zeitung",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Zustand",
+                          "def":  "der, ¨e"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 3 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die Abteilung",
+                          "def":  "department"
+                      },
+                      {
+                          "term":  "das Angebot",
+                          "def":  "offer, proposal"
+                      },
+                      {
+                          "term":  "die Anzeige",
+                          "def":  "advertisement"
+                      },
+                      {
+                          "term":  "das Bett",
+                          "def":  "bed"
+                      },
+                      {
+                          "term":  "das Buch",
+                          "def":  "book"
+                      },
+                      {
+                          "term":  "die Couch / das Sofa",
+                          "def":  "couch, sofa"
+                      },
+                      {
+                          "term":  "der Einwohner",
+                          "def":  "resident"
+                      },
+                      {
+                          "term":  "das Erdgeschoss",
+                          "def":  "ground floor"
+                      },
+                      {
+                          "term":  "das Fahrrad",
+                          "def":  "bicycle"
+                      },
+                      {
+                          "term":  "die Farbe",
+                          "def":  "colour"
+                      },
+                      {
+                          "term":  "der Fotoapparat",
+                          "def":  "camera"
+                      },
+                      {
+                          "term":  "das Geld",
+                          "def":  "money"
+                      },
+                      {
+                          "term":  "das Gespräch",
+                          "def":  "conversation"
+                      },
+                      {
+                          "term":  "das Glas",
+                          "def":  "glass"
+                      },
+                      {
+                          "term":  "die Größe",
+                          "def":  "size, height"
+                      },
+                      {
+                          "term":  "die Hälfte",
+                          "def":  "half"
+                      },
+                      {
+                          "term":  "die Hauptstadt",
+                          "def":  "capital city"
+                      },
+                      {
+                          "term":  "der Haushalt",
+                          "def":  "household"
+                      },
+                      {
+                          "term":  "die Kasse",
+                          "def":  "cash register, checkout"
+                      },
+                      {
+                          "term":  "die Kosmetik",
+                          "def":  "cosmetics"
+                      },
+                      {
+                          "term":  "die Küche",
+                          "def":  "kitchen"
+                      },
+                      {
+                          "term":  "der Kühlschrank",
+                          "def":  "refrigerator"
+                      },
+                      {
+                          "term":  "der Kunde",
+                          "def":  "customer"
+                      },
+                      {
+                          "term":  "die Million",
+                          "def":  "million"
+                      },
+                      {
+                          "term":  "das Möbelstück",
+                          "def":  "piece of furniture"
+                      },
+                      {
+                          "term":  "die Notiz",
+                          "def":  "note, memo"
+                      },
+                      {
+                          "term":  "der Preis",
+                          "def":  "price"
+                      },
+                      {
+                          "term":  "das Prozent",
+                          "def":  "percent"
+                      },
+                      {
+                          "term":  "der Quadratkilometer",
+                          "def":  "square kilometre"
+                      },
+                      {
+                          "term":  "das Regal",
+                          "def":  "shelf"
+                      },
+                      {
+                          "term":  "der Schrank",
+                          "def":  "cupboard, wardrobe"
+                      },
+                      {
+                          "term":  "der Sessel",
+                          "def":  "armchair"
+                      },
+                      {
+                          "term":  "das Sonderangebot",
+                          "def":  "special offer"
+                      },
+                      {
+                          "term":  "der Staubsauger",
+                          "def":  "vacuum cleaner"
+                      },
+                      {
+                          "term":  "der Stock",
+                          "def":  "floor, storey"
+                      },
+                      {
+                          "term":  "der Stuhl",
+                          "def":  "chair"
+                      },
+                      {
+                          "term":  "die Stunde",
+                          "def":  "hour, lesson"
+                      },
+                      {
+                          "term":  "der Teil",
+                          "def":  "part, section"
+                      },
+                      {
+                          "term":  "der Teppich",
+                          "def":  "carpet"
+                      },
+                      {
+                          "term":  "der Tisch",
+                          "def":  "table"
+                      },
+                      {
+                          "term":  "der Topf",
+                          "def":  "pot"
+                      },
+                      {
+                          "term":  "der Verkäufer",
+                          "def":  "salesperson"
+                      },
+                      {
+                          "term":  "das Viertel",
+                          "def":  "quarter; neighbourhood"
+                      },
+                      {
+                          "term":  "die Währung",
+                          "def":  "currency"
+                      },
+                      {
+                          "term":  "die Waschmaschine",
+                          "def":  "washing machine"
+                      },
+                      {
+                          "term":  "die Werbung",
+                          "def":  "advertising"
+                      },
+                      {
+                          "term":  "die Zeitung",
+                          "def":  "newspaper"
+                      },
+                      {
+                          "term":  "der Zustand",
+                          "def":  "condition, state"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 3 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "ausgeben",
+                          "def":  "to spend"
+                      },
+                      {
+                          "term":  "bekommen",
+                          "def":  "to receive, to get"
+                      },
+                      {
+                          "term":  "brauchen",
+                          "def":  "to need"
+                      },
+                      {
+                          "term":  "finden (Wo finde ich …?)",
+                          "def":  "to find (Where can I find …?)"
+                      },
+                      {
+                          "term":  "finden (Wie findest du das Sofa?)",
+                          "def":  "to think of, to like (How do you like the sofa?)"
+                      },
+                      {
+                          "term":  "funktionieren",
+                          "def":  "to function, to work"
+                      },
+                      {
+                          "term":  "kaufen",
+                          "def":  "to buy"
+                      },
+                      {
+                          "term":  "kosten",
+                          "def":  "to cost"
+                      },
+                      {
+                          "term":  "sammeln",
+                          "def":  "to collect"
+                      },
+                      {
+                          "term":  "schauen",
+                          "def":  "to look"
+                      },
+                      {
+                          "term":  "stimmen",
+                          "def":  "to be correct; to vote"
+                      },
+                      {
+                          "term":  "verkaufen",
+                          "def":  "to sell"
+                      },
+                      {
+                          "term":  "wechseln",
+                          "def":  "to change, to exchange"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 3 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "andere",
+                          "def":  "other"
+                      },
+                      {
+                          "term":  "bequem",
+                          "def":  "comfortable"
+                      },
+                      {
+                          "term":  "billig",
+                          "def":  "cheap, inexpensive"
+                      },
+                      {
+                          "term":  "egal",
+                          "def":  "doesn\u0027t matter, whatever"
+                      },
+                      {
+                          "term":  "einfach",
+                          "def":  "easy, simple"
+                      },
+                      {
+                          "term":  "gebraucht",
+                          "def":  "used, second-hand"
+                      },
+                      {
+                          "term":  "günstig",
+                          "def":  "good value, reasonably priced; convenient"
+                      },
+                      {
+                          "term":  "interessant",
+                          "def":  "interesting"
+                      },
+                      {
+                          "term":  "jung",
+                          "def":  "young"
+                      },
+                      {
+                          "term":  "krank",
+                          "def":  "sick, ill"
+                      },
+                      {
+                          "term":  "langweilig",
+                          "def":  "boring"
+                      },
+                      {
+                          "term":  "modern",
+                          "def":  "modern"
+                      },
+                      {
+                          "term":  "nett",
+                          "def":  "nice, kind"
+                      },
+                      {
+                          "term":  "praktisch",
+                          "def":  "practical, useful"
+                      },
+                      {
+                          "term":  "schlecht",
+                          "def":  "bad"
+                      },
+                      {
+                          "term":  "schön",
+                          "def":  "beautiful"
+                      },
+                      {
+                          "term":  "super",
+                          "def":  "great"
+                      },
+                      {
+                          "term":  "teuer",
+                          "def":  "expensive"
+                      },
+                      {
+                          "term":  "toll",
+                          "def":  "amazing"
+                      },
+                      {
+                          "term":  "wenige",
+                          "def":  "few"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 3 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "aber",
+                          "def":  "but, however"
+                      },
+                      {
+                          "term":  "Auf Wiederhören",
+                          "def":  "goodbye (on the phone)"
+                      },
+                      {
+                          "term":  "bis",
+                          "def":  "until, till"
+                      },
+                      {
+                          "term":  "da hinten",
+                          "def":  "back there"
+                      },
+                      {
+                          "term":  "dann",
+                          "def":  "then"
+                      },
+                      {
+                          "term":  "da vorne",
+                          "def":  "up front, over there"
+                      },
+                      {
+                          "term":  "dies-",
+                          "def":  "this"
+                      },
+                      {
+                          "term":  "dort",
+                          "def":  "there"
+                      },
+                      {
+                          "term":  "erst",
+                          "def":  "only, not until; first"
+                      },
+                      {
+                          "term":  "fast",
+                          "def":  "almost"
+                      },
+                      {
+                          "term":  "gar nicht teuer",
+                          "def":  "not expensive at all"
+                      },
+                      {
+                          "term":  "ganz hübsch",
+                          "def":  "quite pretty"
+                      },
+                      {
+                          "term":  "genauso viele",
+                          "def":  "just as many"
+                      },
+                      {
+                          "term":  "in Ruhe lassen",
+                          "def":  "to leave alone"
+                      },
+                      {
+                          "term":  "inzwischen",
+                          "def":  "meanwhile, by now"
+                      },
+                      {
+                          "term":  "leider",
+                          "def":  "unfortunately"
+                      },
+                      {
+                          "term":  "nächst- (bis zum nächsten Mal)",
+                          "def":  "next (until next time)"
+                      },
+                      {
+                          "term":  "na klar",
+                          "def":  "of course, sure"
+                      },
+                      {
+                          "term":  "oft",
+                          "def":  "often"
+                      },
+                      {
+                          "term":  "ohne",
+                          "def":  "without"
+                      },
+                      {
+                          "term":  "ein paar",
+                          "def":  "a couple, a few"
+                      },
+                      {
+                          "term":  "recht haben",
+                          "def":  "to be right"
+                      },
+                      {
+                          "term":  "warum?",
+                          "def":  "why?"
+                      },
+                      {
+                          "term":  "wieder",
+                          "def":  "again"
+                      },
+                      {
+                          "term":  "wieso?",
+                          "def":  "why? (how come?)"
+                      },
+                      {
+                          "term":  "wie viel?",
+                          "def":  "how much?"
+                      },
+                      {
+                          "term":  "wie viele?",
+                          "def":  "how many?"
+                      },
+                      {
+                          "term":  "circa",
+                          "def":  "approximately"
+                      },
+                      {
+                          "term":  "zu groß",
+                          "def":  "too big"
+                      }
+                  ]
+    }
+]

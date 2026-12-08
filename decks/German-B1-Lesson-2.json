@@ -1,0 +1,820 @@
+[
+    {
+        "title":  "B1 Lesson 2 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Absicht",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Antrag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Balkontür",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bewegung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Blatt",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Blut",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Druck",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Durchfall",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Entdeckung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Erde",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Erfindung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Erfolg",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Erlebnis",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Flur",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gas",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Geduld",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Hausarzt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Hochschule",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Hocker",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Hoffnung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Holz",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Kosmetikerin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Krankenkasse (Kasse)",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Landschaft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Medikament",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Muskelkater",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Mittel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Mitternacht",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Nadel",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Passiv",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Patient",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Prognose",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Prozess",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Publikum",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Reaktion",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schnupfen",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Sonnenbrand",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Spritze",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Stimme",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Tablette",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Tanzkurs",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Tod",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Tropfen",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Verfahren",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Versprechen",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Viertelstunde",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Vorhang",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wahl",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Wettervorhersage",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Zentimeter",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Zitrone",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Zukunft",
+                          "def":  "die (singular only)"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 2 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die Absicht",
+                          "def":  "intention"
+                      },
+                      {
+                          "term":  "der Antrag",
+                          "def":  "application"
+                      },
+                      {
+                          "term":  "die Balkontür",
+                          "def":  "balcony door"
+                      },
+                      {
+                          "term":  "die Bewegung",
+                          "def":  "movement; exercise"
+                      },
+                      {
+                          "term":  "das Blatt",
+                          "def":  "leaf; sheet (of paper)"
+                      },
+                      {
+                          "term":  "das Blut",
+                          "def":  "blood"
+                      },
+                      {
+                          "term":  "der Druck",
+                          "def":  "pressure"
+                      },
+                      {
+                          "term":  "der Durchfall",
+                          "def":  "diarrhoea"
+                      },
+                      {
+                          "term":  "die Entdeckung",
+                          "def":  "discovery"
+                      },
+                      {
+                          "term":  "die Erde",
+                          "def":  "earth, ground"
+                      },
+                      {
+                          "term":  "die Erfindung",
+                          "def":  "invention"
+                      },
+                      {
+                          "term":  "der Erfolg",
+                          "def":  "success"
+                      },
+                      {
+                          "term":  "das Erlebnis",
+                          "def":  "experience"
+                      },
+                      {
+                          "term":  "der Flur",
+                          "def":  "hallway, corridor"
+                      },
+                      {
+                          "term":  "das Gas",
+                          "def":  "gas"
+                      },
+                      {
+                          "term":  "die Geduld",
+                          "def":  "patience"
+                      },
+                      {
+                          "term":  "der Hausarzt",
+                          "def":  "family doctor, GP"
+                      },
+                      {
+                          "term":  "die Hochschule",
+                          "def":  "university, college"
+                      },
+                      {
+                          "term":  "der Hocker",
+                          "def":  "stool"
+                      },
+                      {
+                          "term":  "die Hoffnung (auf + Akk.)",
+                          "def":  "hope (for sth.)"
+                      },
+                      {
+                          "term":  "das Holz",
+                          "def":  "wood"
+                      },
+                      {
+                          "term":  "die Kosmetikerin",
+                          "def":  "beautician (female)"
+                      },
+                      {
+                          "term":  "die Krankenkasse (Kasse)",
+                          "def":  "health insurance company"
+                      },
+                      {
+                          "term":  "die Landschaft",
+                          "def":  "landscape"
+                      },
+                      {
+                          "term":  "das Medikament",
+                          "def":  "medicine, medication"
+                      },
+                      {
+                          "term":  "der Muskelkater",
+                          "def":  "sore muscles"
+                      },
+                      {
+                          "term":  "das Mittel",
+                          "def":  "means; remedy, medicine"
+                      },
+                      {
+                          "term":  "die Mitternacht",
+                          "def":  "midnight"
+                      },
+                      {
+                          "term":  "die Nadel",
+                          "def":  "needle, pin"
+                      },
+                      {
+                          "term":  "das Passiv",
+                          "def":  "passive (voice)"
+                      },
+                      {
+                          "term":  "der Patient",
+                          "def":  "patient"
+                      },
+                      {
+                          "term":  "die Prognose",
+                          "def":  "forecast, prognosis"
+                      },
+                      {
+                          "term":  "der Prozess",
+                          "def":  "process; trial"
+                      },
+                      {
+                          "term":  "das Publikum",
+                          "def":  "audience"
+                      },
+                      {
+                          "term":  "die Reaktion",
+                          "def":  "reaction"
+                      },
+                      {
+                          "term":  "der Schnupfen",
+                          "def":  "(head) cold"
+                      },
+                      {
+                          "term":  "der Sonnenbrand",
+                          "def":  "sunburn"
+                      },
+                      {
+                          "term":  "die Spritze",
+                          "def":  "injection; syringe"
+                      },
+                      {
+                          "term":  "die Stimme",
+                          "def":  "voice; vote"
+                      },
+                      {
+                          "term":  "die Tablette",
+                          "def":  "tablet, pill"
+                      },
+                      {
+                          "term":  "der Tanzkurs",
+                          "def":  "dance class"
+                      },
+                      {
+                          "term":  "der Tod",
+                          "def":  "death"
+                      },
+                      {
+                          "term":  "der Tropfen",
+                          "def":  "drop"
+                      },
+                      {
+                          "term":  "das Verfahren",
+                          "def":  "method, procedure"
+                      },
+                      {
+                          "term":  "das Versprechen",
+                          "def":  "promise"
+                      },
+                      {
+                          "term":  "die Viertelstunde",
+                          "def":  "quarter of an hour"
+                      },
+                      {
+                          "term":  "der Vorhang",
+                          "def":  "curtain"
+                      },
+                      {
+                          "term":  "die Wahl",
+                          "def":  "choice; election"
+                      },
+                      {
+                          "term":  "die Wettervorhersage",
+                          "def":  "weather forecast"
+                      },
+                      {
+                          "term":  "der Zentimeter",
+                          "def":  "centimetre"
+                      },
+                      {
+                          "term":  "die Zitrone",
+                          "def":  "lemon"
+                      },
+                      {
+                          "term":  "die Zukunft",
+                          "def":  "future"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 2 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "achten auf + Akk.",
+                          "def":  "to pay attention to so./sth."
+                      },
+                      {
+                          "term":  "anbieten + Dat. + Akk.",
+                          "def":  "to offer so. sth."
+                      },
+                      {
+                          "term":  "annehmen + Akk.",
+                          "def":  "to accept sth.; to assume"
+                      },
+                      {
+                          "term":  "aufgeben + Akk.",
+                          "def":  "to give up, to quit"
+                      },
+                      {
+                          "term":  "begründen + Akk.",
+                          "def":  "to justify, to give reasons for; to found"
+                      },
+                      {
+                          "term":  "bestimmen + Akk.",
+                          "def":  "to determine, to decide"
+                      },
+                      {
+                          "term":  "brauchen + Akk.",
+                          "def":  "to need sth."
+                      },
+                      {
+                          "term":  "diskutieren über + Akk.",
+                          "def":  "to discuss sth."
+                      },
+                      {
+                          "term":  "drücken + Akk.",
+                          "def":  "to press, to push"
+                      },
+                      {
+                          "term":  "erreichen + Akk.",
+                          "def":  "to reach; to catch (a train, bus)"
+                      },
+                      {
+                          "term":  "frieren",
+                          "def":  "to freeze, to be cold"
+                      },
+                      {
+                          "term":  "geschlossen halten + Akk.",
+                          "def":  "to keep sth. closed"
+                      },
+                      {
+                          "term":  "gewinnen + Akk.",
+                          "def":  "to win; to gain"
+                      },
+                      {
+                          "term":  "helfen + Dat. bei + Dat.",
+                          "def":  "to help so. with sth."
+                      },
+                      {
+                          "term":  "klopfen",
+                          "def":  "to knock"
+                      },
+                      {
+                          "term":  "kreisen",
+                          "def":  "to circle, to circulate"
+                      },
+                      {
+                          "term":  "kriegen + Akk.",
+                          "def":  "to get sth. (colloquial)"
+                      },
+                      {
+                          "term":  "leben von + Dat.",
+                          "def":  "to live on sth., to make a living from sth."
+                      },
+                      {
+                          "term":  "lehren + Akk.",
+                          "def":  "to teach"
+                      },
+                      {
+                          "term":  "leiden an + Dat.",
+                          "def":  "to suffer from sth."
+                      },
+                      {
+                          "term":  "lösen + Akk. (in + Dat.)",
+                          "def":  "to solve; to dissolve (in)"
+                      },
+                      {
+                          "term":  "nehmen + Akk.",
+                          "def":  "to take sth."
+                      },
+                      {
+                          "term":  "rechnen mit + Dat.",
+                          "def":  "to expect sth., to reckon with sth."
+                      },
+                      {
+                          "term":  "riechen nach + Dat.",
+                          "def":  "to smell of sth."
+                      },
+                      {
+                          "term":  "schwitzen",
+                          "def":  "to sweat"
+                      },
+                      {
+                          "term":  "sich beschäftigen mit + Dat.",
+                          "def":  "to occupy oneself with sth."
+                      },
+                      {
+                          "term":  "sich bewegen",
+                          "def":  "to move"
+                      },
+                      {
+                          "term":  "sich einstellen",
+                          "def":  "to set in, to arise"
+                      },
+                      {
+                          "term":  "sich hinsetzen",
+                          "def":  "to sit down"
+                      },
+                      {
+                          "term":  "sich legen",
+                          "def":  "to lie down; to subside, to blow over"
+                      },
+                      {
+                          "term":  "sich treffen mit + Dat.",
+                          "def":  "to meet up with so."
+                      },
+                      {
+                          "term":  "sich verlassen auf + Akk.",
+                          "def":  "to rely on so./sth."
+                      },
+                      {
+                          "term":  "sich vorbereiten auf + Akk.",
+                          "def":  "to prepare for sth."
+                      },
+                      {
+                          "term":  "steuern + Akk.",
+                          "def":  "to steer, to control"
+                      },
+                      {
+                          "term":  "verlieren + Akk.",
+                          "def":  "to lose"
+                      },
+                      {
+                          "term":  "verlassen + Akk.",
+                          "def":  "to leave so./sth."
+                      },
+                      {
+                          "term":  "verschreiben + Dat. + Akk.",
+                          "def":  "to prescribe (sth. to so.)"
+                      },
+                      {
+                          "term":  "versprechen + Dat. + Akk.",
+                          "def":  "to promise so. sth."
+                      },
+                      {
+                          "term":  "verteilen + Akk.",
+                          "def":  "to distribute sth."
+                      },
+                      {
+                          "term":  "verursachen + Akk.",
+                          "def":  "to cause sth."
+                      },
+                      {
+                          "term":  "wehtun + Dat.",
+                          "def":  "to hurt (so.)"
+                      },
+                      {
+                          "term":  "werten + Akk.",
+                          "def":  "to rate, to evaluate"
+                      },
+                      {
+                          "term":  "wusste (Präteritum von wissen)",
+                          "def":  "knew"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 2 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "alternativ",
+                          "def":  "alternative"
+                      },
+                      {
+                          "term":  "anstrengend",
+                          "def":  "exhausting, strenuous"
+                      },
+                      {
+                          "term":  "beruhigt",
+                          "def":  "reassured, calmed down"
+                      },
+                      {
+                          "term":  "europäisch",
+                          "def":  "European"
+                      },
+                      {
+                          "term":  "fantastisch",
+                          "def":  "fantastic"
+                      },
+                      {
+                          "term":  "friedlich",
+                          "def":  "peaceful"
+                      },
+                      {
+                          "term":  "ewig",
+                          "def":  "eternal"
+                      },
+                      {
+                          "term":  "gering",
+                          "def":  "low, small, slight"
+                      },
+                      {
+                          "term":  "griechisch",
+                          "def":  "Greek"
+                      },
+                      {
+                          "term":  "himmlisch",
+                          "def":  "heavenly"
+                      },
+                      {
+                          "term":  "konzentriert",
+                          "def":  "focused, concentrated"
+                      },
+                      {
+                          "term":  "kräftig",
+                          "def":  "strong, powerful"
+                      },
+                      {
+                          "term":  "mehrere",
+                          "def":  "several"
+                      },
+                      {
+                          "term":  "scheußlich",
+                          "def":  "horrible, hideous"
+                      },
+                      {
+                          "term":  "seltsam",
+                          "def":  "strange, odd"
+                      },
+                      {
+                          "term":  "traumhaft",
+                          "def":  "dreamlike, wonderful"
+                      },
+                      {
+                          "term":  "unheimlich",
+                          "def":  "eerie, scary; incredibly"
+                      },
+                      {
+                          "term":  "vergeblich",
+                          "def":  "futile, in vain"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 2 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "alle",
+                          "def":  "all, everyone"
+                      },
+                      {
+                          "term":  "auf jeden Fall",
+                          "def":  "in any case, definitely"
+                      },
+                      {
+                          "term":  "aufs Land",
+                          "def":  "to the countryside"
+                      },
+                      {
+                          "term":  "bisher",
+                          "def":  "so far, until now"
+                      },
+                      {
+                          "term":  "bewusster leben",
+                          "def":  "to live more consciously"
+                      },
+                      {
+                          "term":  "ehrlich gesagt",
+                          "def":  "to be honest"
+                      },
+                      {
+                          "term":  "ein Geschäft führen",
+                          "def":  "to run a business"
+                      },
+                      {
+                          "term":  "eine Art (Flugzeug)",
+                          "def":  "a kind of (aeroplane)"
+                      },
+                      {
+                          "term":  "eine Zeit lang",
+                          "def":  "for a while"
+                      },
+                      {
+                          "term":  "einen Kater haben",
+                          "def":  "to have a hangover"
+                      },
+                      {
+                          "term":  "einen Schluckauf haben",
+                          "def":  "to have the hiccups"
+                      },
+                      {
+                          "term":  "eines Tages",
+                          "def":  "one day, someday"
+                      },
+                      {
+                          "term":  "entweder ... oder",
+                          "def":  "either ... or"
+                      },
+                      {
+                          "term":  "ernst nehmen + Akk.",
+                          "def":  "to take sth. seriously"
+                      },
+                      {
+                          "term":  "es geht um + Akk.",
+                          "def":  "it\u0027s about ..."
+                      },
+                      {
+                          "term":  "jemandem etwas/nichts tun",
+                          "def":  "to do something/nothing to so. (harm)"
+                      },
+                      {
+                          "term":  "fast überhaupt nicht",
+                          "def":  "almost not at all"
+                      },
+                      {
+                          "term":  "für morgen",
+                          "def":  "for tomorrow"
+                      },
+                      {
+                          "term":  "in der Regel",
+                          "def":  "as a rule"
+                      },
+                      {
+                          "term":  "in Mode kommen",
+                          "def":  "to come into fashion"
+                      },
+                      {
+                          "term":  "Karten legen",
+                          "def":  "to read the cards, to tell fortunes"
+                      },
+                      {
+                          "term":  "klipp und klar",
+                          "def":  "clearly, in plain language"
+                      },
+                      {
+                          "term":  "knapp 2 %",
+                          "def":  "just under 2%"
+                      },
+                      {
+                          "term":  "mit einem Schlag",
+                          "def":  "all at once"
+                      },
+                      {
+                          "term":  "monatelang",
+                          "def":  "for months"
+                      },
+                      {
+                          "term":  "um ... zu + Infinitiv",
+                          "def":  "in order to"
+                      },
+                      {
+                          "term":  "vor meinen Augen",
+                          "def":  "before my eyes"
+                      },
+                      {
+                          "term":  "während",
+                          "def":  "during; while"
+                      },
+                      {
+                          "term":  "wer immer",
+                          "def":  "whoever"
+                      },
+                      {
+                          "term":  "zu sprechen sein",
+                          "def":  "to be available (to talk)"
+                      },
+                      {
+                          "term":  "zu Ende bringen + Akk.",
+                          "def":  "to see sth. through, to finish"
+                      },
+                      {
+                          "term":  "zur Ruhe kommen",
+                          "def":  "to settle down, to calm down"
+                      }
+                  ]
+    }
+]

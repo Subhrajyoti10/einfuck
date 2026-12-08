@@ -1,0 +1,716 @@
+[
+    {
+        "title":  "A1 Lesson 2 - Articles \u0026 plurals",
+        "desc":  "Article and plural ending for each noun",
+        "cards":  [
+                      {
+                          "term":  "Alter",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Anfang",
+                          "def":  "der, ¨e"
+                      },
+                      {
+                          "term":  "Angestellte",
+                          "def":  "die/der, -n"
+                      },
+                      {
+                          "term":  "Anmeldung",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Apfelsaft",
+                          "def":  "der, ¨e"
+                      },
+                      {
+                          "term":  "Appetit",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Auskunft",
+                          "def":  "die, ¨e"
+                      },
+                      {
+                          "term":  "Ausweis",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Auto",
+                          "def":  "das, -s"
+                      },
+                      {
+                          "term":  "Besuch",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Bier",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Buchstabe",
+                          "def":  "der, -n"
+                      },
+                      {
+                          "term":  "Dank",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Ei",
+                          "def":  "das, -er"
+                      },
+                      {
+                          "term":  "Eis",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Familienstand",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Fehler",
+                          "def":  "der, -"
+                      },
+                      {
+                          "term":  "Fernseher",
+                          "def":  "der, -"
+                      },
+                      {
+                          "term":  "Firma",
+                          "def":  "die, Firmen"
+                      },
+                      {
+                          "term":  "Formular",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Führerschein",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Geburtsjahr",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Geburtsort",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Haus",
+                          "def":  "das, ¨er"
+                      },
+                      {
+                          "term":  "Kollegin",
+                          "def":  "die, -nen"
+                      },
+                      {
+                          "term":  "Kuchen",
+                          "def":  "der, -"
+                      },
+                      {
+                          "term":  "Lampe",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Mantel",
+                          "def":  "der, ¨"
+                      },
+                      {
+                          "term":  "Methode",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Milch",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Mineralwasser",
+                          "def":  "das, ¨"
+                      },
+                      {
+                          "term":  "Monat",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Nachbar",
+                          "def":  "der, -n"
+                      },
+                      {
+                          "term":  "Nachmittag",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Orangensaft",
+                          "def":  "der, ¨e"
+                      },
+                      {
+                          "term":  "Paar",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Portion",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Religion",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Salat",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Seite",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Situation",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Speisekarte",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Staatsangehörigkeit",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Straße",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Stück",
+                          "def":  "das, -e"
+                      },
+                      {
+                          "term":  "Student",
+                          "def":  "der, -en"
+                      },
+                      {
+                          "term":  "Suppe",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Tasse",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Tür",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Wasser",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Wein",
+                          "def":  "der, -e"
+                      },
+                      {
+                          "term":  "Woche",
+                          "def":  "die, -n"
+                      },
+                      {
+                          "term":  "Wohnung",
+                          "def":  "die, -en"
+                      },
+                      {
+                          "term":  "Würstchen",
+                          "def":  "das, -"
+                      },
+                      {
+                          "term":  "Zimmer",
+                          "def":  "das, -"
+                      },
+                      {
+                          "term":  "Zentrum",
+                          "def":  "das, Zentren"
+                      },
+                      {
+                          "term":  "Zucker",
+                          "def":  "der (singular only)"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 2 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "das Alter",
+                          "def":  "age"
+                      },
+                      {
+                          "term":  "der Anfang",
+                          "def":  "start"
+                      },
+                      {
+                          "term":  "die Angestellte",
+                          "def":  "employee"
+                      },
+                      {
+                          "term":  "der Apfelsaft",
+                          "def":  "apple juice"
+                      },
+                      {
+                          "term":  "der Appetit",
+                          "def":  "appetite"
+                      },
+                      {
+                          "term":  "die Auskunft",
+                          "def":  "information"
+                      },
+                      {
+                          "term":  "der Ausweis",
+                          "def":  "ID card"
+                      },
+                      {
+                          "term":  "das Auto",
+                          "def":  "car"
+                      },
+                      {
+                          "term":  "der Besuch",
+                          "def":  "visit"
+                      },
+                      {
+                          "term":  "das Bier",
+                          "def":  "beer"
+                      },
+                      {
+                          "term":  "der Buchstabe",
+                          "def":  "letter, character"
+                      },
+                      {
+                          "term":  "der Dank",
+                          "def":  "thanks"
+                      },
+                      {
+                          "term":  "das Ei",
+                          "def":  "egg"
+                      },
+                      {
+                          "term":  "das Eis",
+                          "def":  "ice, ice cream"
+                      },
+                      {
+                          "term":  "der Familienstand",
+                          "def":  "marital status"
+                      },
+                      {
+                          "term":  "der Fehler",
+                          "def":  "mistake"
+                      },
+                      {
+                          "term":  "der Fernseher",
+                          "def":  "television"
+                      },
+                      {
+                          "term":  "die Firma",
+                          "def":  "company"
+                      },
+                      {
+                          "term":  "das Formular",
+                          "def":  "form"
+                      },
+                      {
+                          "term":  "der Führerschein",
+                          "def":  "driver\u0027s license"
+                      },
+                      {
+                          "term":  "das Geburtsjahr",
+                          "def":  "year of birth"
+                      },
+                      {
+                          "term":  "der Geburtsort",
+                          "def":  "place of birth"
+                      },
+                      {
+                          "term":  "das Haus",
+                          "def":  "house"
+                      },
+                      {
+                          "term":  "die Kollegin",
+                          "def":  "colleague"
+                      },
+                      {
+                          "term":  "der Kuchen",
+                          "def":  "cake"
+                      },
+                      {
+                          "term":  "die Lampe",
+                          "def":  "lamp"
+                      },
+                      {
+                          "term":  "das Lied",
+                          "def":  "song"
+                      },
+                      {
+                          "term":  "der Mantel",
+                          "def":  "coat, jacket"
+                      },
+                      {
+                          "term":  "die Methode",
+                          "def":  "method"
+                      },
+                      {
+                          "term":  "die Milch",
+                          "def":  "milk"
+                      },
+                      {
+                          "term":  "das Mineralwasser",
+                          "def":  "mineral water"
+                      },
+                      {
+                          "term":  "der Monat",
+                          "def":  "month"
+                      },
+                      {
+                          "term":  "der Nachbar",
+                          "def":  "neighbour"
+                      },
+                      {
+                          "term":  "der Nachmittag",
+                          "def":  "afternoon"
+                      },
+                      {
+                          "term":  "der Orangensaft",
+                          "def":  "orange juice"
+                      },
+                      {
+                          "term":  "das Paar",
+                          "def":  "pair"
+                      },
+                      {
+                          "term":  "die Portion",
+                          "def":  "portion"
+                      },
+                      {
+                          "term":  "die Religion",
+                          "def":  "religion"
+                      },
+                      {
+                          "term":  "der Salat",
+                          "def":  "salad"
+                      },
+                      {
+                          "term":  "die Seite",
+                          "def":  "side"
+                      },
+                      {
+                          "term":  "die Situation",
+                          "def":  "situation"
+                      },
+                      {
+                          "term":  "die Speisekarte",
+                          "def":  "menu"
+                      },
+                      {
+                          "term":  "die Staatsangehörigkeit",
+                          "def":  "nationality"
+                      },
+                      {
+                          "term":  "die Straße",
+                          "def":  "street, road"
+                      },
+                      {
+                          "term":  "das Stück (ein Stück Kuchen)",
+                          "def":  "piece (of paper / cake etc)"
+                      },
+                      {
+                          "term":  "der Student",
+                          "def":  "student"
+                      },
+                      {
+                          "term":  "die Suppe",
+                          "def":  "soup"
+                      },
+                      {
+                          "term":  "die Tasse",
+                          "def":  "cup"
+                      },
+                      {
+                          "term":  "die Tür",
+                          "def":  "door"
+                      },
+                      {
+                          "term":  "das Wasser",
+                          "def":  "water"
+                      },
+                      {
+                          "term":  "der Wein",
+                          "def":  "wine"
+                      },
+                      {
+                          "term":  "die Woche",
+                          "def":  "week"
+                      },
+                      {
+                          "term":  "die Wohnung",
+                          "def":  "flat, apartment"
+                      },
+                      {
+                          "term":  "das Würstchen",
+                          "def":  "sausage"
+                      },
+                      {
+                          "term":  "das Zimmer",
+                          "def":  "room"
+                      },
+                      {
+                          "term":  "das Zentrum",
+                          "def":  "center"
+                      },
+                      {
+                          "term":  "der Zucker",
+                          "def":  "sugar"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 2 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "begrüßen",
+                          "def":  "to greet"
+                      },
+                      {
+                          "term":  "bestellen",
+                          "def":  "to order"
+                      },
+                      {
+                          "term":  "besuchen",
+                          "def":  "to visit/attend"
+                      },
+                      {
+                          "term":  "buchstabieren",
+                          "def":  "to spell"
+                      },
+                      {
+                          "term":  "essen",
+                          "def":  "to eat"
+                      },
+                      {
+                          "term":  "fehlen",
+                          "def":  "to be missing"
+                      },
+                      {
+                          "term":  "gibt (geben)",
+                          "def":  "to give"
+                      },
+                      {
+                          "term":  "geboren sein",
+                          "def":  "to be born"
+                      },
+                      {
+                          "term":  "gehen",
+                          "def":  "to walk"
+                      },
+                      {
+                          "term":  "glauben",
+                          "def":  "to believe"
+                      },
+                      {
+                          "term":  "haben",
+                          "def":  "to have"
+                      },
+                      {
+                          "term":  "hilft (helfen)",
+                          "def":  "to help"
+                      },
+                      {
+                          "term":  "klingeln",
+                          "def":  "to ring"
+                      },
+                      {
+                          "term":  "lädt ein (einladen)",
+                          "def":  "to invite"
+                      },
+                      {
+                          "term":  "nehmen",
+                          "def":  "to take"
+                      },
+                      {
+                          "term":  "öffnen",
+                          "def":  "to open"
+                      },
+                      {
+                          "term":  "stehen",
+                          "def":  "to stand"
+                      },
+                      {
+                          "term":  "trinken",
+                          "def":  "to drink"
+                      },
+                      {
+                          "term":  "weiß (wissen)",
+                          "def":  "to know"
+                      },
+                      {
+                          "term":  "wiederholen",
+                          "def":  "to repeat"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 2 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "alt",
+                          "def":  "old"
+                      },
+                      {
+                          "term":  "deutlich",
+                          "def":  "clear"
+                      },
+                      {
+                          "term":  "freundlich",
+                          "def":  "friendly"
+                      },
+                      {
+                          "term":  "hübsch",
+                          "def":  "pretty"
+                      },
+                      {
+                          "term":  "international",
+                          "def":  "international"
+                      },
+                      {
+                          "term":  "geschieden",
+                          "def":  "divorced"
+                      },
+                      {
+                          "term":  "klein",
+                          "def":  "small"
+                      },
+                      {
+                          "term":  "langsam",
+                          "def":  "slow"
+                      },
+                      {
+                          "term":  "laut",
+                          "def":  "loud"
+                      },
+                      {
+                          "term":  "ledig",
+                          "def":  "single"
+                      },
+                      {
+                          "term":  "männlich",
+                          "def":  "masculine, male"
+                      },
+                      {
+                          "term":  "neu",
+                          "def":  "new"
+                      },
+                      {
+                          "term":  "unfreundlich",
+                          "def":  "unfriendly"
+                      },
+                      {
+                          "term":  "verheiratet",
+                          "def":  "married"
+                      },
+                      {
+                          "term":  "weiblich",
+                          "def":  "feminine, female"
+                      },
+                      {
+                          "term":  "wunderbar",
+                          "def":  "wonderful"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 2 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "also",
+                          "def":  "so, therefore"
+                      },
+                      {
+                          "term":  "an (an der Wohnungstür)",
+                          "def":  "at (at the apartment door)"
+                      },
+                      {
+                          "term":  "halt",
+                          "def":  "stop"
+                      },
+                      {
+                          "term":  "in der Mitte",
+                          "def":  "in the middle"
+                      },
+                      {
+                          "term":  "gerne",
+                          "def":  "gladly"
+                      },
+                      {
+                          "term":  "gleich (Der Tee kommt gleich.)",
+                          "def":  "soon, right away (The tea is coming right away.)"
+                      },
+                      {
+                          "term":  "jede",
+                          "def":  "every"
+                      },
+                      {
+                          "term":  "jemand",
+                          "def":  "someone"
+                      },
+                      {
+                          "term":  "links",
+                          "def":  "left"
+                      },
+                      {
+                          "term":  "meist",
+                          "def":  "most"
+                      },
+                      {
+                          "term":  "natürlich",
+                          "def":  "naturally, of course"
+                      },
+                      {
+                          "term":  "nur",
+                          "def":  "only"
+                      },
+                      {
+                          "term":  "oben",
+                          "def":  "above"
+                      },
+                      {
+                          "term":  "rechts",
+                          "def":  "right"
+                      },
+                      {
+                          "term":  "unten",
+                          "def":  "below"
+                      },
+                      {
+                          "term":  "vielleicht",
+                          "def":  "perhaps, maybe"
+                      },
+                      {
+                          "term":  "wann?",
+                          "def":  "when?"
+                      },
+                      {
+                          "term":  "wer?",
+                          "def":  "who?"
+                      },
+                      {
+                          "term":  "wie lange?",
+                          "def":  "how long?"
+                      },
+                      {
+                          "term":  "wirklich",
+                          "def":  "really"
+                      },
+                      {
+                          "term":  "zweimal",
+                          "def":  "twice"
+                      }
+                  ]
+    }
+]

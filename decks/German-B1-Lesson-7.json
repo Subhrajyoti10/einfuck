@@ -1,0 +1,392 @@
+[
+    {
+        "title":  "B1 Lesson 7 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Achtung",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Angst",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Anschluss",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Ansicht",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bildschirm",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Broschüre",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "CD-ROM-Laufwerk",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Charakter",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Datei",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Diskette",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Drucker",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kontrolle",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Mond",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Notdienst",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Programmierer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Resultat",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Schwierigkeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Sinn",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Stecker",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Teil",
+                          "def":  "der/das"
+                      },
+                      {
+                          "term":  "Titel",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wohl",
+                          "def":  "das (singular only)"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 7 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die Achtung",
+                          "def":  "attention; respect (Achtung! = Watch out!)"
+                      },
+                      {
+                          "term":  "die Angst",
+                          "def":  "fear"
+                      },
+                      {
+                          "term":  "der Anschluss",
+                          "def":  "connection"
+                      },
+                      {
+                          "term":  "die Ansicht",
+                          "def":  "opinion, view"
+                      },
+                      {
+                          "term":  "der Bildschirm",
+                          "def":  "screen, monitor"
+                      },
+                      {
+                          "term":  "die Broschüre",
+                          "def":  "brochure"
+                      },
+                      {
+                          "term":  "das CD-ROM-Laufwerk",
+                          "def":  "CD-ROM drive"
+                      },
+                      {
+                          "term":  "der Charakter",
+                          "def":  "character"
+                      },
+                      {
+                          "term":  "die Datei",
+                          "def":  "(computer) file"
+                      },
+                      {
+                          "term":  "die Diskette",
+                          "def":  "floppy disk"
+                      },
+                      {
+                          "term":  "der Drucker",
+                          "def":  "printer"
+                      },
+                      {
+                          "term":  "die Kontrolle",
+                          "def":  "check, inspection; control"
+                      },
+                      {
+                          "term":  "der Mond",
+                          "def":  "moon"
+                      },
+                      {
+                          "term":  "der Notdienst",
+                          "def":  "emergency service"
+                      },
+                      {
+                          "term":  "der Programmierer",
+                          "def":  "programmer"
+                      },
+                      {
+                          "term":  "das Resultat",
+                          "def":  "result"
+                      },
+                      {
+                          "term":  "die Schwierigkeit",
+                          "def":  "difficulty"
+                      },
+                      {
+                          "term":  "der Sinn",
+                          "def":  "meaning, sense"
+                      },
+                      {
+                          "term":  "der Stecker",
+                          "def":  "plug"
+                      },
+                      {
+                          "term":  "der/das Teil",
+                          "def":  "part; piece"
+                      },
+                      {
+                          "term":  "der Titel",
+                          "def":  "title"
+                      },
+                      {
+                          "term":  "das Wohl",
+                          "def":  "well-being (Zum Wohl! = Cheers!)"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 7 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "jemandem aus dem Weg gehen",
+                          "def":  "to avoid so., to get out of so.\u0027s way"
+                      },
+                      {
+                          "term":  "beachten + Akk. / dass ...",
+                          "def":  "to observe, to bear in mind (that ...)"
+                      },
+                      {
+                          "term":  "bedienen + Akk.",
+                          "def":  "to operate (a machine); to serve (a customer)"
+                      },
+                      {
+                          "term":  "begegnen + Dat.",
+                          "def":  "to meet, to encounter so./sth."
+                      },
+                      {
+                          "term":  "bekommen + Akk.",
+                          "def":  "to get, to receive sth."
+                      },
+                      {
+                          "term":  "dauern",
+                          "def":  "to last, to take (time)"
+                      },
+                      {
+                          "term":  "drucken + Akk.",
+                          "def":  "to print sth."
+                      },
+                      {
+                          "term":  "einordnen + Akk.",
+                          "def":  "to classify, to sort sth."
+                      },
+                      {
+                          "term":  "einsperren + Akk. (+ place)",
+                          "def":  "to lock so./sth. up"
+                      },
+                      {
+                          "term":  "entscheiden + Akk.",
+                          "def":  "to decide sth."
+                      },
+                      {
+                          "term":  "geschenkt bekommen + Akk.",
+                          "def":  "to get sth. as a present"
+                      },
+                      {
+                          "term":  "hin und her schalten",
+                          "def":  "to switch back and forth"
+                      },
+                      {
+                          "term":  "in Frage stellen + Akk.",
+                          "def":  "to question, to challenge sth."
+                      },
+                      {
+                          "term":  "lassen + Akk.",
+                          "def":  "to leave; to let"
+                      },
+                      {
+                          "term":  "näher rücken",
+                          "def":  "to draw nearer, to move closer"
+                      },
+                      {
+                          "term":  "retten + Akk. (jemandem das Leben retten)",
+                          "def":  "to save, to rescue (to save so.\u0027s life)"
+                      },
+                      {
+                          "term":  "Ruhe haben",
+                          "def":  "to have peace and quiet"
+                      },
+                      {
+                          "term":  "sich ansehen + Akk.",
+                          "def":  "to have a look at, to watch sth./so."
+                      },
+                      {
+                          "term":  "speichern + Akk.",
+                          "def":  "to save, to store sth."
+                      },
+                      {
+                          "term":  "streiken",
+                          "def":  "to go on strike"
+                      },
+                      {
+                          "term":  "übersetzen + Akk. in + Akk.",
+                          "def":  "to translate sth. into"
+                      },
+                      {
+                          "term":  "jemanden um Hilfe bitten",
+                          "def":  "to ask so. for help"
+                      },
+                      {
+                          "term":  "verbieten + Dat. + Akk.",
+                          "def":  "to forbid (so. sth.), to ban"
+                      },
+                      {
+                          "term":  "zusammenfassen + Akk.",
+                          "def":  "to summarise sth."
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 7 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "besonders viel",
+                          "def":  "especially much, a great deal"
+                      },
+                      {
+                          "term":  "böse",
+                          "def":  "angry; evil, bad"
+                      },
+                      {
+                          "term":  "bunt",
+                          "def":  "colourful"
+                      },
+                      {
+                          "term":  "durchschnittlich",
+                          "def":  "average"
+                      },
+                      {
+                          "term":  "lebendig",
+                          "def":  "alive, lively"
+                      },
+                      {
+                          "term":  "schön ruhig",
+                          "def":  "nice and quiet"
+                      },
+                      {
+                          "term":  "überhaupt keine",
+                          "def":  "none at all"
+                      },
+                      {
+                          "term":  "überlegt",
+                          "def":  "considered, well thought-out"
+                      },
+                      {
+                          "term":  "vielversprechend",
+                          "def":  "promising"
+                      },
+                      {
+                          "term":  "voller",
+                          "def":  "full of"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 7 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "all das / all dies",
+                          "def":  "all that / all this"
+                      },
+                      {
+                          "term":  "das nächste Mal",
+                          "def":  "next time"
+                      },
+                      {
+                          "term":  "deiner Meinung nach",
+                          "def":  "in your opinion"
+                      },
+                      {
+                          "term":  "erst einmal",
+                          "def":  "first of all, for now"
+                      },
+                      {
+                          "term":  "immer wieder",
+                          "def":  "again and again"
+                      },
+                      {
+                          "term":  "in den letzten 10–15 Jahren",
+                          "def":  "in the last 10–15 years"
+                      },
+                      {
+                          "term":  "nicht so gern",
+                          "def":  "not so keen (on)"
+                      },
+                      {
+                          "term":  "so lange",
+                          "def":  "so long, for such a long time"
+                      },
+                      {
+                          "term":  "tatsächlich",
+                          "def":  "actually, really, indeed"
+                      },
+                      {
+                          "term":  "unheimlich viel/wenig",
+                          "def":  "incredibly much/little"
+                      },
+                      {
+                          "term":  "viel mehr",
+                          "def":  "much more"
+                      },
+                      {
+                          "term":  "zuletzt",
+                          "def":  "last, finally"
+                      }
+                  ]
+    }
+]

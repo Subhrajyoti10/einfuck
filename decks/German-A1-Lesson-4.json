@@ -1,0 +1,808 @@
+[
+    {
+        "title":  "A1 Lesson 4 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Banane",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bonbon",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Brot",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Bruder",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Büro",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Butter",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Chance",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Dose",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Durchsage",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Durst",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Fisch",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Flasche",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Fleisch",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Gang",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Geburtstag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gemüse",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Geschenk",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Geschichte",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Gewürz",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Gramm",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Hunger",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Kartoffel",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Käse",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Kasten",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kilo",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Kneipe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kollege",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Koffer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kontakt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kugelschreiber",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Liter",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Mehl",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Messer",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Mutter",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ober",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Obst",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Öl",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Orange",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ort",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Packung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Paket",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Partner",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Pfeffer",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Pfund",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Problem",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "(Milch-)Produkt",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Projekt",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Putzmittel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Rat",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Reis",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Salz",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Schachtel",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schinken",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Sohn",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Supermarkt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Süßigkeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Taxi",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Ticket",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Tipp",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Tochter",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Tomate",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Tüte",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Vater",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Verein",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Verzeihung",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Volkshochschule",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Waschmittel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Wunsch",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wurst",
+                          "def":  "die"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 4 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die Banane",
+                          "def":  "banana"
+                      },
+                      {
+                          "term":  "das Bonbon",
+                          "def":  "sweet, hard candy"
+                      },
+                      {
+                          "term":  "das Brot",
+                          "def":  "bread"
+                      },
+                      {
+                          "term":  "der Bruder",
+                          "def":  "brother"
+                      },
+                      {
+                          "term":  "das Büro",
+                          "def":  "office"
+                      },
+                      {
+                          "term":  "die Butter",
+                          "def":  "butter"
+                      },
+                      {
+                          "term":  "die Chance",
+                          "def":  "chance"
+                      },
+                      {
+                          "term":  "die Dose",
+                          "def":  "can, tin"
+                      },
+                      {
+                          "term":  "die Durchsage",
+                          "def":  "announcement"
+                      },
+                      {
+                          "term":  "der Durst",
+                          "def":  "thirst"
+                      },
+                      {
+                          "term":  "der Fisch",
+                          "def":  "fish"
+                      },
+                      {
+                          "term":  "die Flasche",
+                          "def":  "bottle"
+                      },
+                      {
+                          "term":  "das Fleisch",
+                          "def":  "meat"
+                      },
+                      {
+                          "term":  "der Gang",
+                          "def":  "corridor"
+                      },
+                      {
+                          "term":  "der Geburtstag",
+                          "def":  "birthday"
+                      },
+                      {
+                          "term":  "das Gemüse",
+                          "def":  "vegetables"
+                      },
+                      {
+                          "term":  "das Geschenk",
+                          "def":  "gift, present"
+                      },
+                      {
+                          "term":  "die Geschichte",
+                          "def":  "history, story"
+                      },
+                      {
+                          "term":  "das Gewürz",
+                          "def":  "spice"
+                      },
+                      {
+                          "term":  "das Gramm",
+                          "def":  "gram"
+                      },
+                      {
+                          "term":  "der Hunger",
+                          "def":  "hunger"
+                      },
+                      {
+                          "term":  "die Kartoffel",
+                          "def":  "potato"
+                      },
+                      {
+                          "term":  "der Käse",
+                          "def":  "cheese"
+                      },
+                      {
+                          "term":  "der Kasten",
+                          "def":  "box, crate"
+                      },
+                      {
+                          "term":  "das Kilo",
+                          "def":  "kilo"
+                      },
+                      {
+                          "term":  "die Kneipe",
+                          "def":  "pub, bar"
+                      },
+                      {
+                          "term":  "der Kollege",
+                          "def":  "colleague (male)"
+                      },
+                      {
+                          "term":  "der Koffer",
+                          "def":  "suitcase"
+                      },
+                      {
+                          "term":  "der Kontakt",
+                          "def":  "contact"
+                      },
+                      {
+                          "term":  "der Kugelschreiber",
+                          "def":  "pen, ballpoint pen"
+                      },
+                      {
+                          "term":  "der Liter",
+                          "def":  "litre"
+                      },
+                      {
+                          "term":  "das Mehl",
+                          "def":  "flour"
+                      },
+                      {
+                          "term":  "das Messer",
+                          "def":  "knife"
+                      },
+                      {
+                          "term":  "die Mutter",
+                          "def":  "mother"
+                      },
+                      {
+                          "term":  "der Ober / der Kellner",
+                          "def":  "waiter"
+                      },
+                      {
+                          "term":  "das Obst",
+                          "def":  "fruit"
+                      },
+                      {
+                          "term":  "das Öl",
+                          "def":  "oil"
+                      },
+                      {
+                          "term":  "die Orange",
+                          "def":  "orange"
+                      },
+                      {
+                          "term":  "der Ort",
+                          "def":  "place, location"
+                      },
+                      {
+                          "term":  "die Packung (eine Packung Erdnüsse)",
+                          "def":  "pack, packet (a pack of peanuts)"
+                      },
+                      {
+                          "term":  "das Paket (ein Paket Waschmittel)",
+                          "def":  "package, parcel (a package of detergent)"
+                      },
+                      {
+                          "term":  "der Partner",
+                          "def":  "partner"
+                      },
+                      {
+                          "term":  "der Pfeffer",
+                          "def":  "pepper"
+                      },
+                      {
+                          "term":  "das Pfund",
+                          "def":  "pound"
+                      },
+                      {
+                          "term":  "das Problem",
+                          "def":  "problem"
+                      },
+                      {
+                          "term":  "das (Milch-)Produkt",
+                          "def":  "(dairy) product"
+                      },
+                      {
+                          "term":  "das Projekt",
+                          "def":  "project"
+                      },
+                      {
+                          "term":  "das Putzmittel",
+                          "def":  "cleaning product"
+                      },
+                      {
+                          "term":  "der Rat",
+                          "def":  "advice"
+                      },
+                      {
+                          "term":  "der Reis",
+                          "def":  "rice"
+                      },
+                      {
+                          "term":  "das Salz",
+                          "def":  "salt"
+                      },
+                      {
+                          "term":  "die Schachtel",
+                          "def":  "box, carton"
+                      },
+                      {
+                          "term":  "der Schinken",
+                          "def":  "ham"
+                      },
+                      {
+                          "term":  "der Sohn",
+                          "def":  "son"
+                      },
+                      {
+                          "term":  "der Supermarkt",
+                          "def":  "supermarket"
+                      },
+                      {
+                          "term":  "die Süßigkeit",
+                          "def":  "sweet, candy"
+                      },
+                      {
+                          "term":  "das Taxi",
+                          "def":  "taxi"
+                      },
+                      {
+                          "term":  "das Ticket",
+                          "def":  "ticket"
+                      },
+                      {
+                          "term":  "der Tipp",
+                          "def":  "tip"
+                      },
+                      {
+                          "term":  "die Tochter",
+                          "def":  "daughter"
+                      },
+                      {
+                          "term":  "die Tomate",
+                          "def":  "tomato"
+                      },
+                      {
+                          "term":  "die Tüte",
+                          "def":  "bag"
+                      },
+                      {
+                          "term":  "der Vater",
+                          "def":  "father"
+                      },
+                      {
+                          "term":  "der Verein",
+                          "def":  "club, association"
+                      },
+                      {
+                          "term":  "die Verzeihung",
+                          "def":  "forgiveness; excuse me"
+                      },
+                      {
+                          "term":  "die Volkshochschule",
+                          "def":  "adult education centre"
+                      },
+                      {
+                          "term":  "das Waschmittel",
+                          "def":  "washing powder, detergent"
+                      },
+                      {
+                          "term":  "der Wunsch",
+                          "def":  "wish"
+                      },
+                      {
+                          "term":  "die Wurst",
+                          "def":  "sausage"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 4 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "backen",
+                          "def":  "to bake"
+                      },
+                      {
+                          "term":  "beginnen",
+                          "def":  "to begin"
+                      },
+                      {
+                          "term":  "beobachten",
+                          "def":  "to observe, to watch"
+                      },
+                      {
+                          "term":  "bitten um",
+                          "def":  "to ask for, to request"
+                      },
+                      {
+                          "term":  "bleiben",
+                          "def":  "to stay"
+                      },
+                      {
+                          "term":  "denken",
+                          "def":  "to think"
+                      },
+                      {
+                          "term":  "einkaufen",
+                          "def":  "to shop"
+                      },
+                      {
+                          "term":  "erzählen",
+                          "def":  "to tell, to narrate"
+                      },
+                      {
+                          "term":  "gefallen",
+                          "def":  "to please, to appeal to"
+                      },
+                      {
+                          "term":  "aufhören (hört auf)",
+                          "def":  "to stop"
+                      },
+                      {
+                          "term":  "lächeln",
+                          "def":  "to smile"
+                      },
+                      {
+                          "term":  "lachen",
+                          "def":  "to laugh"
+                      },
+                      {
+                          "term":  "aufmachen (mache auf)",
+                          "def":  "to open"
+                      },
+                      {
+                          "term":  "mitbringen",
+                          "def":  "to bring along"
+                      },
+                      {
+                          "term":  "probieren",
+                          "def":  "to try, to taste"
+                      },
+                      {
+                          "term":  "schenken",
+                          "def":  "to give (as a gift)"
+                      },
+                      {
+                          "term":  "schreien",
+                          "def":  "to scream, to shout"
+                      },
+                      {
+                          "term":  "verstehen",
+                          "def":  "to understand"
+                      },
+                      {
+                          "term":  "warten",
+                          "def":  "to wait"
+                      },
+                      {
+                          "term":  "weinen",
+                          "def":  "to cry"
+                      },
+                      {
+                          "term":  "wünschen",
+                          "def":  "to wish"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 4 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "besser",
+                          "def":  "better"
+                      },
+                      {
+                          "term":  "frisch",
+                          "def":  "fresh"
+                      },
+                      {
+                          "term":  "fröhlich",
+                          "def":  "cheerful"
+                      },
+                      {
+                          "term":  "gemütlich",
+                          "def":  "cosy, comfortable"
+                      },
+                      {
+                          "term":  "halb",
+                          "def":  "half, halfway"
+                      },
+                      {
+                          "term":  "lang",
+                          "def":  "long"
+                      },
+                      {
+                          "term":  "leer",
+                          "def":  "empty"
+                      },
+                      {
+                          "term":  "leise",
+                          "def":  "quiet"
+                      },
+                      {
+                          "term":  "kurz",
+                          "def":  "short"
+                      },
+                      {
+                          "term":  "nervös",
+                          "def":  "nervous"
+                      },
+                      {
+                          "term":  "rot",
+                          "def":  "red"
+                      },
+                      {
+                          "term":  "sauer (Die Leute sind sauer.)",
+                          "def":  "angry, annoyed; sour (The people are angry.)"
+                      },
+                      {
+                          "term":  "spät",
+                          "def":  "late"
+                      },
+                      {
+                          "term":  "traurig",
+                          "def":  "sad, unhappy"
+                      },
+                      {
+                          "term":  "wichtig",
+                          "def":  "important"
+                      },
+                      {
+                          "term":  "zufrieden",
+                          "def":  "satisfied, content"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 4 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "am Ende",
+                          "def":  "at the end"
+                      },
+                      {
+                          "term":  "außerdem",
+                          "def":  "besides, in addition"
+                      },
+                      {
+                          "term":  "bald",
+                          "def":  "soon"
+                      },
+                      {
+                          "term":  "endlich",
+                          "def":  "finally, at last"
+                      },
+                      {
+                          "term":  "herein (Herein!)",
+                          "def":  "in, inside (Come in!)"
+                      },
+                      {
+                          "term":  "in Ordnung",
+                          "def":  "all right, OK"
+                      },
+                      {
+                          "term":  "zu guter Letzt",
+                          "def":  "last but not least, in the end"
+                      },
+                      {
+                          "term":  "manchmal",
+                          "def":  "sometimes"
+                      },
+                      {
+                          "term":  "nach (nach dem Volleyball)",
+                          "def":  "after (after volleyball)"
+                      },
+                      {
+                          "term":  "nicht mehr",
+                          "def":  "no longer, not any more"
+                      },
+                      {
+                          "term":  "nichts",
+                          "def":  "nothing"
+                      },
+                      {
+                          "term":  "niemand",
+                          "def":  "nobody, no one"
+                      },
+                      {
+                          "term":  "Platz nehmen",
+                          "def":  "to take a seat"
+                      },
+                      {
+                          "term":  "sofort",
+                          "def":  "immediately"
+                      },
+                      {
+                          "term":  "sogar",
+                          "def":  "even"
+                      },
+                      {
+                          "term":  "Sonst noch etwas?",
+                          "def":  "Anything else?"
+                      },
+                      {
+                          "term":  "vor (vor dem Essen)",
+                          "def":  "before (before the meal)"
+                      },
+                      {
+                          "term":  "zurück",
+                          "def":  "back"
+                      },
+                      {
+                          "term":  "zurzeit",
+                          "def":  "currently, at the moment"
+                      }
+                  ]
+    }
+]

@@ -1,0 +1,732 @@
+[
+    {
+        "title":  "B1 Lesson 4 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Arbeitnehmer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Arbeitsamt",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Arbeitsplatz",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Ausgleich",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Aushilfe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Beamte",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bedienung",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Beginn",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Beschäftigte",
+                          "def":  "der/die"
+                      },
+                      {
+                          "term":  "Bohne",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bürger",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Daten",
+                          "def":  "die (plural)"
+                      },
+                      {
+                          "term":  "Dienst",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Eintrittskarte",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Enge",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Entfernung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Euro",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Feierabend",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Ferien",
+                          "def":  "die (plural)"
+                      },
+                      {
+                          "term":  "Frisör",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gehalt",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Grundschule",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Hauptberuf",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Informatik",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Institut",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Internet",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Kaffeemaschine",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kauffrau",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kenntnisse",
+                          "def":  "die (plural)"
+                      },
+                      {
+                          "term":  "Kraftfahrzeug",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Kleinanzeige",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kommunikation",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Kopie",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Krankenschwester",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Leitung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Motor",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Physik",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Polizei",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Rechnung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Reparatur",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Richtung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Runde",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Rundschau",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Schere",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schmerz",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Sekunde",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Star",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Stellengesuch",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Stellung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Tankstelle",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Teilzeit",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Verantwortung",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Vertreter",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Vollzeit",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Voraussetzung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Zeugnis",
+                          "def":  "das"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 4 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "der Arbeitnehmer",
+                          "def":  "employee"
+                      },
+                      {
+                          "term":  "das Arbeitsamt",
+                          "def":  "job centre, employment office"
+                      },
+                      {
+                          "term":  "der Arbeitsplatz",
+                          "def":  "workplace; job"
+                      },
+                      {
+                          "term":  "der Ausgleich",
+                          "def":  "balance, compensation"
+                      },
+                      {
+                          "term":  "die Aushilfe",
+                          "def":  "temporary help, temp"
+                      },
+                      {
+                          "term":  "der Beamte",
+                          "def":  "civil servant, official"
+                      },
+                      {
+                          "term":  "die Bedienung",
+                          "def":  "service; waiter/waitress"
+                      },
+                      {
+                          "term":  "der Beginn",
+                          "def":  "beginning, start"
+                      },
+                      {
+                          "term":  "der/die Beschäftigte",
+                          "def":  "employee"
+                      },
+                      {
+                          "term":  "die Bohne",
+                          "def":  "bean"
+                      },
+                      {
+                          "term":  "der Bürger",
+                          "def":  "citizen"
+                      },
+                      {
+                          "term":  "die Daten (plural)",
+                          "def":  "data"
+                      },
+                      {
+                          "term":  "der Dienst",
+                          "def":  "service; duty"
+                      },
+                      {
+                          "term":  "die Eintrittskarte",
+                          "def":  "(admission) ticket"
+                      },
+                      {
+                          "term":  "die Enge",
+                          "def":  "narrowness, tightness"
+                      },
+                      {
+                          "term":  "die Entfernung",
+                          "def":  "distance; removal"
+                      },
+                      {
+                          "term":  "der Euro",
+                          "def":  "euro"
+                      },
+                      {
+                          "term":  "der Feierabend",
+                          "def":  "end of the working day, closing time"
+                      },
+                      {
+                          "term":  "die Ferien (plural)",
+                          "def":  "holidays, vacation"
+                      },
+                      {
+                          "term":  "der Frisör",
+                          "def":  "hairdresser"
+                      },
+                      {
+                          "term":  "das Gehalt",
+                          "def":  "salary"
+                      },
+                      {
+                          "term":  "die Grundschule",
+                          "def":  "primary school, elementary school"
+                      },
+                      {
+                          "term":  "der Hauptberuf",
+                          "def":  "main occupation"
+                      },
+                      {
+                          "term":  "die Informatik",
+                          "def":  "computer science"
+                      },
+                      {
+                          "term":  "das Institut",
+                          "def":  "institute"
+                      },
+                      {
+                          "term":  "das Internet",
+                          "def":  "internet"
+                      },
+                      {
+                          "term":  "die Kaffeemaschine",
+                          "def":  "coffee machine"
+                      },
+                      {
+                          "term":  "die Kauffrau",
+                          "def":  "businesswoman; (female) clerk"
+                      },
+                      {
+                          "term":  "die Kenntnisse (plural)",
+                          "def":  "knowledge, skills"
+                      },
+                      {
+                          "term":  "das Kraftfahrzeug",
+                          "def":  "motor vehicle"
+                      },
+                      {
+                          "term":  "die Kleinanzeige",
+                          "def":  "classified ad"
+                      },
+                      {
+                          "term":  "die Kommunikation",
+                          "def":  "communication"
+                      },
+                      {
+                          "term":  "die Kopie",
+                          "def":  "copy"
+                      },
+                      {
+                          "term":  "die Krankenschwester",
+                          "def":  "nurse (female)"
+                      },
+                      {
+                          "term":  "die Leitung",
+                          "def":  "management; line, pipe"
+                      },
+                      {
+                          "term":  "der Motor",
+                          "def":  "engine, motor"
+                      },
+                      {
+                          "term":  "die Physik",
+                          "def":  "physics"
+                      },
+                      {
+                          "term":  "die Polizei",
+                          "def":  "police"
+                      },
+                      {
+                          "term":  "die Rechnung",
+                          "def":  "bill, invoice"
+                      },
+                      {
+                          "term":  "die Reparatur",
+                          "def":  "repair"
+                      },
+                      {
+                          "term":  "die Richtung",
+                          "def":  "direction"
+                      },
+                      {
+                          "term":  "die Runde",
+                          "def":  "round; lap"
+                      },
+                      {
+                          "term":  "die Rundschau",
+                          "def":  "review (news)"
+                      },
+                      {
+                          "term":  "die Schere",
+                          "def":  "scissors"
+                      },
+                      {
+                          "term":  "der Schmerz",
+                          "def":  "pain, ache"
+                      },
+                      {
+                          "term":  "die Sekunde",
+                          "def":  "second"
+                      },
+                      {
+                          "term":  "der Star",
+                          "def":  "star (celebrity)"
+                      },
+                      {
+                          "term":  "das Stellengesuch",
+                          "def":  "\"job wanted\" ad"
+                      },
+                      {
+                          "term":  "die Stellung",
+                          "def":  "position, job"
+                      },
+                      {
+                          "term":  "die Tankstelle",
+                          "def":  "petrol station, gas station"
+                      },
+                      {
+                          "term":  "die Teilzeit",
+                          "def":  "part-time"
+                      },
+                      {
+                          "term":  "die Verantwortung",
+                          "def":  "responsibility"
+                      },
+                      {
+                          "term":  "der Vertreter",
+                          "def":  "representative; sales rep"
+                      },
+                      {
+                          "term":  "die Vollzeit",
+                          "def":  "full-time"
+                      },
+                      {
+                          "term":  "die Voraussetzung",
+                          "def":  "requirement, prerequisite"
+                      },
+                      {
+                          "term":  "das Zeugnis",
+                          "def":  "certificate; school report; reference"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 4 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "anmelden + Akk. (angemeldet)",
+                          "def":  "to register, to sign up (registered)"
+                      },
+                      {
+                          "term":  "ausfüllen + Akk.",
+                          "def":  "to fill sth. in"
+                      },
+                      {
+                          "term":  "bringen + Akk. zu + Dat.",
+                          "def":  "to get so. to do sth., to make so. do sth."
+                      },
+                      {
+                          "term":  "erfahren + Akk.",
+                          "def":  "to find out, to learn; to experience"
+                      },
+                      {
+                          "term":  "gestohlen (Partizip II von stehlen)",
+                          "def":  "stolen"
+                      },
+                      {
+                          "term":  "lachen",
+                          "def":  "to laugh"
+                      },
+                      {
+                          "term":  "legen + Akk.",
+                          "def":  "to lay, to put (down)"
+                      },
+                      {
+                          "term":  "leiten + Akk.",
+                          "def":  "to lead, to manage"
+                      },
+                      {
+                          "term":  "prüfen + Akk.",
+                          "def":  "to check, to test"
+                      },
+                      {
+                          "term":  "schwimmen gehen",
+                          "def":  "to go swimming"
+                      },
+                      {
+                          "term":  "sich bewerben um + Akk. (bei + Dat.)",
+                          "def":  "to apply for sth. (to so.)"
+                      },
+                      {
+                          "term":  "sich zurückerinnern an + Akk.",
+                          "def":  "to look back on, to remember"
+                      },
+                      {
+                          "term":  "stecken + Akk.",
+                          "def":  "to put, to stick; to plug in"
+                      },
+                      {
+                          "term":  "verlangen + Akk.",
+                          "def":  "to demand, to ask for"
+                      },
+                      {
+                          "term":  "wachsen",
+                          "def":  "to grow"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 4 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "ambulant",
+                          "def":  "outpatient"
+                      },
+                      {
+                          "term":  "ausländisch",
+                          "def":  "foreign"
+                      },
+                      {
+                          "term":  "fest",
+                          "def":  "firm, solid; fixed"
+                      },
+                      {
+                          "term":  "festes Gehalt",
+                          "def":  "fixed salary"
+                      },
+                      {
+                          "term":  "fleißig",
+                          "def":  "hard-working, diligent"
+                      },
+                      {
+                          "term":  "gefragt sein",
+                          "def":  "to be in demand"
+                      },
+                      {
+                          "term":  "netto",
+                          "def":  "net"
+                      },
+                      {
+                          "term":  "selbstverständlich",
+                          "def":  "of course; self-evident"
+                      },
+                      {
+                          "term":  "stundenweise",
+                          "def":  "by the hour"
+                      },
+                      {
+                          "term":  "technisch",
+                          "def":  "technical"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 4 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "als + Person/Beruf",
+                          "def":  "as (a person/profession)"
+                      },
+                      {
+                          "term":  "Darf ich fragen ...?",
+                          "def":  "May I ask ...?"
+                      },
+                      {
+                          "term":  "ebenso",
+                          "def":  "likewise, just as"
+                      },
+                      {
+                          "term":  "ein paar Stunden",
+                          "def":  "a couple of hours"
+                      },
+                      {
+                          "term":  "eine Zeit lang",
+                          "def":  "for a while"
+                      },
+                      {
+                          "term":  "etwas ganz anderes",
+                          "def":  "something completely different"
+                      },
+                      {
+                          "term":  "eventuell",
+                          "def":  "possibly, perhaps"
+                      },
+                      {
+                          "term":  "die Firma",
+                          "def":  "company, firm"
+                      },
+                      {
+                          "term":  "fast jeden Tag",
+                          "def":  "almost every day"
+                      },
+                      {
+                          "term":  "früh morgens",
+                          "def":  "early in the morning"
+                      },
+                      {
+                          "term":  "gut zwei Stunden",
+                          "def":  "a good two hours"
+                      },
+                      {
+                          "term":  "im Laufe der Zeit",
+                          "def":  "over the course of time"
+                      },
+                      {
+                          "term":  "immer mehr",
+                          "def":  "more and more"
+                      },
+                      {
+                          "term":  "immer öfter",
+                          "def":  "more and more often"
+                      },
+                      {
+                          "term":  "innerhalb + Gen.",
+                          "def":  "within, inside of"
+                      },
+                      {
+                          "term":  "knapp fünfzig Leute",
+                          "def":  "just under fifty people"
+                      },
+                      {
+                          "term":  "mehrere Jahre",
+                          "def":  "several years"
+                      },
+                      {
+                          "term":  "meist",
+                          "def":  "mostly, usually"
+                      },
+                      {
+                          "term":  "nebenbei",
+                          "def":  "on the side; by the way"
+                      },
+                      {
+                          "term":  "persönliche Daten",
+                          "def":  "personal data"
+                      },
+                      {
+                          "term":  "pro Tag",
+                          "def":  "per day"
+                      },
+                      {
+                          "term":  "pro Woche",
+                          "def":  "per week"
+                      },
+                      {
+                          "term":  "Punkt 18 Uhr",
+                          "def":  "at 6 pm sharp"
+                      },
+                      {
+                          "term":  "schwarzarbeiten",
+                          "def":  "to work illegally (cash in hand)"
+                      },
+                      {
+                          "term":  "sodass / so dass",
+                          "def":  "so that"
+                      },
+                      {
+                          "term":  "Schritt für Schritt",
+                          "def":  "step by step"
+                      },
+                      {
+                          "term":  "seit + Dat.",
+                          "def":  "since, for"
+                      },
+                      {
+                          "term":  "so oft",
+                          "def":  "so often"
+                      },
+                      {
+                          "term":  "sobald",
+                          "def":  "as soon as"
+                      },
+                      {
+                          "term":  "um Erlaubnis fragen",
+                          "def":  "to ask for permission"
+                      },
+                      {
+                          "term":  "viel zu wenig",
+                          "def":  "far too little"
+                      },
+                      {
+                          "term":  "viermal im Jahr",
+                          "def":  "four times a year"
+                      },
+                      {
+                          "term":  "von überall",
+                          "def":  "from everywhere"
+                      },
+                      {
+                          "term":  "vor zwei Jahren",
+                          "def":  "two years ago"
+                      },
+                      {
+                          "term":  "vorn",
+                          "def":  "at the front"
+                      },
+                      {
+                          "term":  "zeitlich begrenzt",
+                          "def":  "temporary, for a limited time"
+                      },
+                      {
+                          "term":  "zu Beginn",
+                          "def":  "at the beginning"
+                      },
+                      {
+                          "term":  "zur selben Zeit",
+                          "def":  "at the same time"
+                      }
+                  ]
+    }
+]

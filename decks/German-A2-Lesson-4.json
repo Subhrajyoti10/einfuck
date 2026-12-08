@@ -1,0 +1,492 @@
+[
+    {
+        "title":  "A2 Lesson 4 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Anzug",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bluse",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Blut",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Briefkasten",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Fall",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gefühl",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Gras",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Größe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Himmel",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Hochzeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Hoffnung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Hose",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Jeans",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kleidung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Krankenwagen",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kraft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Liebe",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Lokal",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Mode",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Pech",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Pflanze",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Picknick",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Politiker",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Pullover",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Programm",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Rock",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Rundfunk",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Schaden",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schuh",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schlüssel",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Tod",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Tradition",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "T-Shirt",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Typ",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Verkehrsmittel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Wand",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Wärme",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Wahrheit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Wissen",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Zeichnung",
+                          "def":  "die"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 4 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "der Anzug",
+                          "def":  "suit"
+                      },
+                      {
+                          "term":  "die Bluse",
+                          "def":  "blouse"
+                      },
+                      {
+                          "term":  "das Blut",
+                          "def":  "blood"
+                      },
+                      {
+                          "term":  "der Briefkasten",
+                          "def":  "mailbox, letterbox"
+                      },
+                      {
+                          "term":  "der Fall",
+                          "def":  "case (auf jeden Fall = in any case); fall"
+                      },
+                      {
+                          "term":  "das Gefühl",
+                          "def":  "feeling, emotion"
+                      },
+                      {
+                          "term":  "das Gras",
+                          "def":  "grass"
+                      },
+                      {
+                          "term":  "die Größe",
+                          "def":  "size; height"
+                      },
+                      {
+                          "term":  "der Himmel",
+                          "def":  "sky; heaven"
+                      },
+                      {
+                          "term":  "die Hochzeit",
+                          "def":  "wedding"
+                      },
+                      {
+                          "term":  "die Hoffnung",
+                          "def":  "hope"
+                      },
+                      {
+                          "term":  "die Hose",
+                          "def":  "trousers, pants"
+                      },
+                      {
+                          "term":  "die Jeans",
+                          "def":  "jeans"
+                      },
+                      {
+                          "term":  "die Kleidung",
+                          "def":  "clothes, clothing"
+                      },
+                      {
+                          "term":  "der Krankenwagen",
+                          "def":  "ambulance"
+                      },
+                      {
+                          "term":  "die Kraft",
+                          "def":  "strength, power, force"
+                      },
+                      {
+                          "term":  "die Liebe",
+                          "def":  "love"
+                      },
+                      {
+                          "term":  "das Lokal",
+                          "def":  "pub, restaurant"
+                      },
+                      {
+                          "term":  "die Mode",
+                          "def":  "fashion"
+                      },
+                      {
+                          "term":  "das Pech",
+                          "def":  "bad luck"
+                      },
+                      {
+                          "term":  "die Pflanze",
+                          "def":  "plant"
+                      },
+                      {
+                          "term":  "das Picknick",
+                          "def":  "picnic"
+                      },
+                      {
+                          "term":  "der Politiker",
+                          "def":  "politician"
+                      },
+                      {
+                          "term":  "der Pullover",
+                          "def":  "jumper, sweater"
+                      },
+                      {
+                          "term":  "das Programm",
+                          "def":  "programme; (TV) channel"
+                      },
+                      {
+                          "term":  "der Rock",
+                          "def":  "skirt"
+                      },
+                      {
+                          "term":  "der Rundfunk",
+                          "def":  "radio, broadcasting"
+                      },
+                      {
+                          "term":  "der Schaden",
+                          "def":  "damage, harm"
+                      },
+                      {
+                          "term":  "der Schuh",
+                          "def":  "shoe"
+                      },
+                      {
+                          "term":  "der Schlüssel",
+                          "def":  "key"
+                      },
+                      {
+                          "term":  "der Tod",
+                          "def":  "death"
+                      },
+                      {
+                          "term":  "die Tradition",
+                          "def":  "tradition"
+                      },
+                      {
+                          "term":  "das T-Shirt",
+                          "def":  "T-shirt"
+                      },
+                      {
+                          "term":  "der Typ",
+                          "def":  "guy, bloke; type"
+                      },
+                      {
+                          "term":  "das Verkehrsmittel",
+                          "def":  "means of transport"
+                      },
+                      {
+                          "term":  "die Wand",
+                          "def":  "wall (inside)"
+                      },
+                      {
+                          "term":  "die Wärme",
+                          "def":  "warmth, heat"
+                      },
+                      {
+                          "term":  "die Wahrheit",
+                          "def":  "truth"
+                      },
+                      {
+                          "term":  "das Wissen",
+                          "def":  "knowledge"
+                      },
+                      {
+                          "term":  "die Zeichnung",
+                          "def":  "drawing"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 4 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "sich ärgern (über + Akk.)",
+                          "def":  "to get annoyed, to get angry (about)"
+                      },
+                      {
+                          "term":  "anbieten + Dat. + Akk., hat angeboten",
+                          "def":  "to offer (someone something)"
+                      },
+                      {
+                          "term":  "ankommen auf + Akk.",
+                          "def":  "to depend on (Es kommt darauf an. = It depends.)"
+                      },
+                      {
+                          "term":  "denken an + Akk., hat gedacht",
+                          "def":  "to think of/about"
+                      },
+                      {
+                          "term":  "empfehlen + Dat. + Akk., hat empfohlen",
+                          "def":  "to recommend (something to someone)"
+                      },
+                      {
+                          "term":  "gewinnen + Akk., hat gewonnen",
+                          "def":  "to win"
+                      },
+                      {
+                          "term":  "senden + Dat. + Akk., hat gesendet/gesandt",
+                          "def":  "to send (something to someone)"
+                      },
+                      {
+                          "term":  "stattfinden, hat stattgefunden",
+                          "def":  "to take place"
+                      },
+                      {
+                          "term":  "sich verändern, hat sich verändert",
+                          "def":  "to change"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 4 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "allgemein",
+                          "def":  "general, common"
+                      },
+                      {
+                          "term":  "arm",
+                          "def":  "poor"
+                      },
+                      {
+                          "term":  "ausgezeichnet",
+                          "def":  "excellent"
+                      },
+                      {
+                          "term":  "blass",
+                          "def":  "pale"
+                      },
+                      {
+                          "term":  "blau",
+                          "def":  "blue (colloquial: drunk)"
+                      },
+                      {
+                          "term":  "dunkel",
+                          "def":  "dark"
+                      },
+                      {
+                          "term":  "eng",
+                          "def":  "narrow, tight"
+                      },
+                      {
+                          "term":  "gelb",
+                          "def":  "yellow"
+                      },
+                      {
+                          "term":  "gewöhnlich",
+                          "def":  "usual, ordinary; usually"
+                      },
+                      {
+                          "term":  "glatt",
+                          "def":  "smooth; slippery"
+                      },
+                      {
+                          "term":  "grau",
+                          "def":  "grey"
+                      },
+                      {
+                          "term":  "hart",
+                          "def":  "hard, tough"
+                      },
+                      {
+                          "term":  "hell",
+                          "def":  "bright, light"
+                      },
+                      {
+                          "term":  "intelligent",
+                          "def":  "intelligent"
+                      },
+                      {
+                          "term":  "katholisch",
+                          "def":  "Catholic"
+                      },
+                      {
+                          "term":  "klassisch",
+                          "def":  "classical, classic"
+                      },
+                      {
+                          "term":  "künstlich",
+                          "def":  "artificial, man-made"
+                      },
+                      {
+                          "term":  "öffentlich",
+                          "def":  "public"
+                      },
+                      {
+                          "term":  "orange",
+                          "def":  "orange"
+                      },
+                      {
+                          "term":  "schmutzig",
+                          "def":  "dirty"
+                      },
+                      {
+                          "term":  "schwarz",
+                          "def":  "black (colloquial: illegal, off the books)"
+                      },
+                      {
+                          "term":  "weit",
+                          "def":  "far; wide"
+                      },
+                      {
+                          "term":  "weiß",
+                          "def":  "white"
+                      },
+                      {
+                          "term":  "wütend",
+                          "def":  "angry, furious"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 4 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "in Braun",
+                          "def":  "in brown (e.g. ein Anzug in Braun = a suit in brown)"
+                      },
+                      {
+                          "term":  "Das kommt darauf an.",
+                          "def":  "It depends."
+                      }
+                  ]
+    }
+]

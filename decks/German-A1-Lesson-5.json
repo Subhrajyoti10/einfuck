@@ -1,0 +1,916 @@
+[
+    {
+        "title":  "A1 Lesson 5 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "April",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Arbeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Arbeitszeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Auge",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "August",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Ausbildung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ausflug",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bahn",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Chef",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Datum",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Dezember",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Dienstag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Disco",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Donnerstag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Einkommen",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Eltern",
+                          "def":  "die (plural only)"
+                      },
+                      {
+                          "term":  "Erfahrung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Erlaubnis",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Fax",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Februar",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Fernsehen",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Film",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Freitag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Freizeit",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Frühling",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Fußball",
+                          "def":  "der (here singular)"
+                      },
+                      {
+                          "term":  "Hand",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Hausfrau",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Herbst",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Hilfe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Hotel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Interesse",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Januar",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Juli",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Juni",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kalender",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kino",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Konzert",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Krankenhaus",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Lehrer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Mai",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "März",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Mensch",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Mittag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Mittwoch",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Möglichkeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Montag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Museum",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Nachteil",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "November",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Oktober",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Park",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Partnerin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Party",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Praxis",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Restaurant",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Samstag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schauspieler",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schule",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Sekretärin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "September",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Sommer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Sonntag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Sport",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Stress",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Stelle",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Team",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Technik",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Tennis",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Termin",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Test",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Theater",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Uhr",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Uhrzeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Urlaub",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Veranstaltung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Verbot",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Vormittag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Vorschlag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Vorstellung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Vorteil",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wecker",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Winter",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wochenende",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Zoo",
+                          "def":  "der"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 5 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "der April",
+                          "def":  "April"
+                      },
+                      {
+                          "term":  "die Arbeit",
+                          "def":  "work, job"
+                      },
+                      {
+                          "term":  "die Arbeitszeit",
+                          "def":  "working hours"
+                      },
+                      {
+                          "term":  "das Auge",
+                          "def":  "eye"
+                      },
+                      {
+                          "term":  "der August",
+                          "def":  "August"
+                      },
+                      {
+                          "term":  "die Ausbildung",
+                          "def":  "(vocational) training"
+                      },
+                      {
+                          "term":  "der Ausflug",
+                          "def":  "trip, outing"
+                      },
+                      {
+                          "term":  "die Bahn",
+                          "def":  "train, railway"
+                      },
+                      {
+                          "term":  "der Chef",
+                          "def":  "boss, head"
+                      },
+                      {
+                          "term":  "das Datum",
+                          "def":  "date"
+                      },
+                      {
+                          "term":  "der Dezember",
+                          "def":  "December"
+                      },
+                      {
+                          "term":  "der Dienstag",
+                          "def":  "Tuesday"
+                      },
+                      {
+                          "term":  "die Disco",
+                          "def":  "disco"
+                      },
+                      {
+                          "term":  "der Donnerstag",
+                          "def":  "Thursday"
+                      },
+                      {
+                          "term":  "das Einkommen",
+                          "def":  "income"
+                      },
+                      {
+                          "term":  "die Eltern",
+                          "def":  "parents"
+                      },
+                      {
+                          "term":  "die Erfahrung",
+                          "def":  "experience"
+                      },
+                      {
+                          "term":  "die Erlaubnis",
+                          "def":  "permission"
+                      },
+                      {
+                          "term":  "das Fax",
+                          "def":  "fax"
+                      },
+                      {
+                          "term":  "der Februar",
+                          "def":  "February"
+                      },
+                      {
+                          "term":  "das Fernsehen",
+                          "def":  "television"
+                      },
+                      {
+                          "term":  "der Film",
+                          "def":  "film, movie"
+                      },
+                      {
+                          "term":  "der Freitag",
+                          "def":  "Friday"
+                      },
+                      {
+                          "term":  "die Freizeit",
+                          "def":  "free time"
+                      },
+                      {
+                          "term":  "der Frühling",
+                          "def":  "spring"
+                      },
+                      {
+                          "term":  "der Fußball",
+                          "def":  "football"
+                      },
+                      {
+                          "term":  "die Hand",
+                          "def":  "hand"
+                      },
+                      {
+                          "term":  "die Hausfrau",
+                          "def":  "housewife"
+                      },
+                      {
+                          "term":  "der Herbst",
+                          "def":  "autumn"
+                      },
+                      {
+                          "term":  "die Hilfe",
+                          "def":  "help"
+                      },
+                      {
+                          "term":  "das Hotel",
+                          "def":  "hotel"
+                      },
+                      {
+                          "term":  "das Interesse",
+                          "def":  "interest"
+                      },
+                      {
+                          "term":  "der Januar",
+                          "def":  "January"
+                      },
+                      {
+                          "term":  "der Juli",
+                          "def":  "July"
+                      },
+                      {
+                          "term":  "der Juni",
+                          "def":  "June"
+                      },
+                      {
+                          "term":  "der Kalender",
+                          "def":  "calendar"
+                      },
+                      {
+                          "term":  "das Kino",
+                          "def":  "cinema"
+                      },
+                      {
+                          "term":  "das Konzert",
+                          "def":  "concert"
+                      },
+                      {
+                          "term":  "das Krankenhaus",
+                          "def":  "hospital"
+                      },
+                      {
+                          "term":  "der Lehrer",
+                          "def":  "teacher (male)"
+                      },
+                      {
+                          "term":  "der Mai",
+                          "def":  "May"
+                      },
+                      {
+                          "term":  "der März",
+                          "def":  "March"
+                      },
+                      {
+                          "term":  "der Mensch",
+                          "def":  "person, human being"
+                      },
+                      {
+                          "term":  "der Mittag",
+                          "def":  "noon, midday"
+                      },
+                      {
+                          "term":  "der Mittwoch",
+                          "def":  "Wednesday"
+                      },
+                      {
+                          "term":  "die Möglichkeit",
+                          "def":  "possibility, chance"
+                      },
+                      {
+                          "term":  "der Montag",
+                          "def":  "Monday"
+                      },
+                      {
+                          "term":  "das Museum",
+                          "def":  "museum"
+                      },
+                      {
+                          "term":  "der Nachteil",
+                          "def":  "disadvantage"
+                      },
+                      {
+                          "term":  "der November",
+                          "def":  "November"
+                      },
+                      {
+                          "term":  "der Oktober",
+                          "def":  "October"
+                      },
+                      {
+                          "term":  "der Park",
+                          "def":  "park"
+                      },
+                      {
+                          "term":  "die Partnerin",
+                          "def":  "partner (female)"
+                      },
+                      {
+                          "term":  "die Party",
+                          "def":  "party"
+                      },
+                      {
+                          "term":  "die Praxis",
+                          "def":  "(doctor\u0027s) practice; practical experience"
+                      },
+                      {
+                          "term":  "das Restaurant",
+                          "def":  "restaurant"
+                      },
+                      {
+                          "term":  "der Samstag",
+                          "def":  "Saturday"
+                      },
+                      {
+                          "term":  "der Schauspieler",
+                          "def":  "actor"
+                      },
+                      {
+                          "term":  "die Schule",
+                          "def":  "school"
+                      },
+                      {
+                          "term":  "die Sekretärin",
+                          "def":  "secretary (female)"
+                      },
+                      {
+                          "term":  "der September",
+                          "def":  "September"
+                      },
+                      {
+                          "term":  "der Sommer",
+                          "def":  "summer"
+                      },
+                      {
+                          "term":  "der Sonntag",
+                          "def":  "Sunday"
+                      },
+                      {
+                          "term":  "der Sport",
+                          "def":  "sport"
+                      },
+                      {
+                          "term":  "der Stress",
+                          "def":  "stress"
+                      },
+                      {
+                          "term":  "die Stelle",
+                          "def":  "job, position; place"
+                      },
+                      {
+                          "term":  "das Team",
+                          "def":  "team"
+                      },
+                      {
+                          "term":  "die Technik",
+                          "def":  "technology, technique"
+                      },
+                      {
+                          "term":  "das Tennis",
+                          "def":  "tennis"
+                      },
+                      {
+                          "term":  "der Termin",
+                          "def":  "appointment"
+                      },
+                      {
+                          "term":  "der Test",
+                          "def":  "test"
+                      },
+                      {
+                          "term":  "das Theater",
+                          "def":  "theatre"
+                      },
+                      {
+                          "term":  "die Uhr",
+                          "def":  "clock, watch"
+                      },
+                      {
+                          "term":  "die Uhrzeit",
+                          "def":  "time of day"
+                      },
+                      {
+                          "term":  "der Urlaub",
+                          "def":  "holiday, vacation"
+                      },
+                      {
+                          "term":  "die Veranstaltung",
+                          "def":  "event"
+                      },
+                      {
+                          "term":  "das Verbot",
+                          "def":  "ban, prohibition"
+                      },
+                      {
+                          "term":  "der Vormittag",
+                          "def":  "morning (before noon)"
+                      },
+                      {
+                          "term":  "der Vorschlag",
+                          "def":  "suggestion"
+                      },
+                      {
+                          "term":  "die Vorstellung",
+                          "def":  "introduction; performance"
+                      },
+                      {
+                          "term":  "der Vorteil",
+                          "def":  "advantage"
+                      },
+                      {
+                          "term":  "der Wecker",
+                          "def":  "alarm clock"
+                      },
+                      {
+                          "term":  "der Winter",
+                          "def":  "winter"
+                      },
+                      {
+                          "term":  "das Wochenende",
+                          "def":  "weekend"
+                      },
+                      {
+                          "term":  "der Zoo",
+                          "def":  "zoo"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 5 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "abholen",
+                          "def":  "to pick up, to collect"
+                      },
+                      {
+                          "term":  "anfangen",
+                          "def":  "to begin, to start"
+                      },
+                      {
+                          "term":  "ausgehen",
+                          "def":  "to go out"
+                      },
+                      {
+                          "term":  "besorgen",
+                          "def":  "to get, to buy"
+                      },
+                      {
+                          "term":  "dürfen",
+                          "def":  "may, to be allowed to"
+                      },
+                      {
+                          "term":  "einziehen",
+                          "def":  "to move in"
+                      },
+                      {
+                          "term":  "holen",
+                          "def":  "to get, to fetch"
+                      },
+                      {
+                          "term":  "können",
+                          "def":  "can, to be able to"
+                      },
+                      {
+                          "term":  "mitkommen",
+                          "def":  "to come along"
+                      },
+                      {
+                          "term":  "müssen",
+                          "def":  "must, to have to"
+                      },
+                      {
+                          "term":  "packen",
+                          "def":  "to pack"
+                      },
+                      {
+                          "term":  "rauchen",
+                          "def":  "to smoke"
+                      },
+                      {
+                          "term":  "reisen",
+                          "def":  "to travel"
+                      },
+                      {
+                          "term":  "anrufen",
+                          "def":  "to call (on the phone)"
+                      },
+                      {
+                          "term":  "schwimmen",
+                          "def":  "to swim"
+                      },
+                      {
+                          "term":  "sollen",
+                          "def":  "should, to be supposed to"
+                      },
+                      {
+                          "term":  "spazieren gehen",
+                          "def":  "to go for a walk"
+                      },
+                      {
+                          "term":  "studieren",
+                          "def":  "to study (at university)"
+                      },
+                      {
+                          "term":  "tanzen",
+                          "def":  "to dance"
+                      },
+                      {
+                          "term":  "testen",
+                          "def":  "to test"
+                      },
+                      {
+                          "term":  "unterschreiben",
+                          "def":  "to sign"
+                      },
+                      {
+                          "term":  "verdienen",
+                          "def":  "to earn; to deserve"
+                      },
+                      {
+                          "term":  "werden",
+                          "def":  "to become; will"
+                      },
+                      {
+                          "term":  "wollen",
+                          "def":  "to want"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 5 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "beste",
+                          "def":  "best"
+                      },
+                      {
+                          "term":  "dringend",
+                          "def":  "urgent"
+                      },
+                      {
+                          "term":  "dumm",
+                          "def":  "stupid"
+                      },
+                      {
+                          "term":  "eigen",
+                          "def":  "own"
+                      },
+                      {
+                          "term":  "frei",
+                          "def":  "free; available, not busy"
+                      },
+                      {
+                          "term":  "ruhig",
+                          "def":  "quiet, calm"
+                      },
+                      {
+                          "term":  "später",
+                          "def":  "later"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 5 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "ab (ab 24. August)",
+                          "def":  "from (from 24 August)"
+                      },
+                      {
+                          "term":  "abends",
+                          "def":  "in the evening"
+                      },
+                      {
+                          "term":  "alleine",
+                          "def":  "alone"
+                      },
+                      {
+                          "term":  "ein anderes Mal",
+                          "def":  "another time"
+                      },
+                      {
+                          "term":  "feste Arbeitszeiten",
+                          "def":  "fixed working hours"
+                      },
+                      {
+                          "term":  "kaputt",
+                          "def":  "broken"
+                      },
+                      {
+                          "term":  "(keine) Lust haben",
+                          "def":  "to (not) feel like it"
+                      },
+                      {
+                          "term":  "möglichst",
+                          "def":  "as … as possible"
+                      },
+                      {
+                          "term":  "morgen",
+                          "def":  "tomorrow"
+                      },
+                      {
+                          "term":  "nachts",
+                          "def":  "at night"
+                      },
+                      {
+                          "term":  "nie",
+                          "def":  "never"
+                      },
+                      {
+                          "term":  "rund um die Uhr",
+                          "def":  "around the clock"
+                      },
+                      {
+                          "term":  "schade",
+                          "def":  "what a pity, too bad"
+                      },
+                      {
+                          "term":  "Schluss machen",
+                          "def":  "to call it a day, to finish"
+                      },
+                      {
+                          "term":  "spätestens",
+                          "def":  "at the latest"
+                      },
+                      {
+                          "term":  "um (um 17 Uhr)",
+                          "def":  "at (at 5 p.m.)"
+                      },
+                      {
+                          "term":  "Viertel vor / nach",
+                          "def":  "quarter to / past"
+                      },
+                      {
+                          "term":  "von Montag bis Mittwoch",
+                          "def":  "from Monday to Wednesday"
+                      },
+                      {
+                          "term":  "Wie spät ist es?",
+                          "def":  "What time is it?"
+                      },
+                      {
+                          "term":  "Wie viel Uhr ist es?",
+                          "def":  "What time is it?"
+                      }
+                  ]
+    }
+]

@@ -1,0 +1,536 @@
+[
+    {
+        "title":  "B1 Lesson 3 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Angst",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ausländer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bild",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Bombe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Eintritt",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Erfinderin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Europäer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Fall",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Fremde",
+                          "def":  "der/die"
+                      },
+                      {
+                          "term":  "Gefühl",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Geschmack",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Heimat",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Heimweh",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Herkunft",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Industrie",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Instrument",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Interesse",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Kontakt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Krieg",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kultur",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Lust",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Loch",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Nationalität",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Präsident",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Rechte",
+                          "def":  "die (plural)"
+                      },
+                      {
+                          "term":  "Schrift",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Sprichwort",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Staatsangehörigkeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Traum",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Türke",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Türkin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ufer",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Verlust",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Verständnis",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Wohnungsschlüssel",
+                          "def":  "der"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 3 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die Angst (vor + Dat.)",
+                          "def":  "fear (of)"
+                      },
+                      {
+                          "term":  "der Ausländer",
+                          "def":  "foreigner"
+                      },
+                      {
+                          "term":  "das Bild",
+                          "def":  "picture"
+                      },
+                      {
+                          "term":  "die Bombe",
+                          "def":  "bomb"
+                      },
+                      {
+                          "term":  "der Eintritt",
+                          "def":  "entry; admission (fee)"
+                      },
+                      {
+                          "term":  "die Erfinderin",
+                          "def":  "inventor (female)"
+                      },
+                      {
+                          "term":  "der Europäer",
+                          "def":  "European"
+                      },
+                      {
+                          "term":  "der Fall",
+                          "def":  "case; fall"
+                      },
+                      {
+                          "term":  "der/die Fremde",
+                          "def":  "stranger, foreigner"
+                      },
+                      {
+                          "term":  "das Gefühl",
+                          "def":  "feeling, emotion"
+                      },
+                      {
+                          "term":  "der Geschmack",
+                          "def":  "taste, flavour"
+                      },
+                      {
+                          "term":  "die Heimat",
+                          "def":  "home, homeland"
+                      },
+                      {
+                          "term":  "das Heimweh (nach + Dat.)",
+                          "def":  "homesickness (for)"
+                      },
+                      {
+                          "term":  "die Herkunft",
+                          "def":  "origin"
+                      },
+                      {
+                          "term":  "die Industrie",
+                          "def":  "industry"
+                      },
+                      {
+                          "term":  "das Instrument",
+                          "def":  "instrument"
+                      },
+                      {
+                          "term":  "das Interesse (an + Dat.)",
+                          "def":  "interest (in)"
+                      },
+                      {
+                          "term":  "der Kontakt",
+                          "def":  "contact"
+                      },
+                      {
+                          "term":  "der Krieg",
+                          "def":  "war"
+                      },
+                      {
+                          "term":  "die Kultur",
+                          "def":  "culture"
+                      },
+                      {
+                          "term":  "die Lust (auf + Akk.)",
+                          "def":  "desire (for), feeling like (doing sth.)"
+                      },
+                      {
+                          "term":  "das Loch",
+                          "def":  "hole"
+                      },
+                      {
+                          "term":  "die Nationalität",
+                          "def":  "nationality"
+                      },
+                      {
+                          "term":  "der Präsident",
+                          "def":  "president"
+                      },
+                      {
+                          "term":  "die Rechte (plural)",
+                          "def":  "rights"
+                      },
+                      {
+                          "term":  "die Schrift",
+                          "def":  "writing, script; handwriting"
+                      },
+                      {
+                          "term":  "das Sprichwort",
+                          "def":  "proverb, saying"
+                      },
+                      {
+                          "term":  "die Staatsangehörigkeit",
+                          "def":  "citizenship, nationality"
+                      },
+                      {
+                          "term":  "der Traum",
+                          "def":  "dream"
+                      },
+                      {
+                          "term":  "der Türke",
+                          "def":  "Turk (male)"
+                      },
+                      {
+                          "term":  "die Türkin",
+                          "def":  "Turk (female)"
+                      },
+                      {
+                          "term":  "das Ufer",
+                          "def":  "bank, shore"
+                      },
+                      {
+                          "term":  "der Verlust",
+                          "def":  "loss"
+                      },
+                      {
+                          "term":  "das Verständnis",
+                          "def":  "understanding, sympathy"
+                      },
+                      {
+                          "term":  "der Wohnungsschlüssel",
+                          "def":  "flat key, apartment key"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 3 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "abschließen + Akk.",
+                          "def":  "to finish, to complete; to lock"
+                      },
+                      {
+                          "term":  "annehmen, dass ...",
+                          "def":  "to assume that ..."
+                      },
+                      {
+                          "term":  "ausmachen + Akk.",
+                          "def":  "to turn sth. off"
+                      },
+                      {
+                          "term":  "beantragen + Akk.",
+                          "def":  "to apply for sth."
+                      },
+                      {
+                          "term":  "danken + Dat. für + Akk.",
+                          "def":  "to thank so. for sth."
+                      },
+                      {
+                          "term":  "einsteigen in + Akk.",
+                          "def":  "to get on/into (a vehicle)"
+                      },
+                      {
+                          "term":  "erfüllen + Dat. + Akk.",
+                          "def":  "to fulfil (e.g. to grant so. a wish)"
+                      },
+                      {
+                          "term":  "gebrauchen + Akk.",
+                          "def":  "to use sth."
+                      },
+                      {
+                          "term":  "halten + Akk.",
+                          "def":  "to hold sth."
+                      },
+                      {
+                          "term":  "halten zu + Dat.",
+                          "def":  "to stand by so."
+                      },
+                      {
+                          "term":  "offen stehen",
+                          "def":  "to be open, to stand open"
+                      },
+                      {
+                          "term":  "Schaden nehmen",
+                          "def":  "to be damaged, to suffer harm"
+                      },
+                      {
+                          "term":  "sehen lernen",
+                          "def":  "to learn to see"
+                      },
+                      {
+                          "term":  "sich operieren lassen",
+                          "def":  "to have surgery"
+                      },
+                      {
+                          "term":  "stehen bleiben",
+                          "def":  "to stop, to stand still"
+                      },
+                      {
+                          "term":  "umarmen + Akk.",
+                          "def":  "to hug, to embrace so."
+                      },
+                      {
+                          "term":  "verloren gehen",
+                          "def":  "to get lost, to be lost"
+                      },
+                      {
+                          "term":  "vorstellen + Dat. + Akk.",
+                          "def":  "to introduce so./sth. to so."
+                      },
+                      {
+                          "term":  "werden aus + Dat.",
+                          "def":  "to become of so./sth."
+                      },
+                      {
+                          "term":  "werfen + Akk.",
+                          "def":  "to throw sth."
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 3 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "blind",
+                          "def":  "blind"
+                      },
+                      {
+                          "term":  "frei",
+                          "def":  "free"
+                      },
+                      {
+                          "term":  "genial",
+                          "def":  "brilliant, ingenious"
+                      },
+                      {
+                          "term":  "hell",
+                          "def":  "bright, light"
+                      },
+                      {
+                          "term":  "hübsch",
+                          "def":  "pretty, good-looking"
+                      },
+                      {
+                          "term":  "nervös",
+                          "def":  "nervous"
+                      },
+                      {
+                          "term":  "wunderbar",
+                          "def":  "wonderful"
+                      },
+                      {
+                          "term":  "wunderschön",
+                          "def":  "beautiful"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 3 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "alles in allem",
+                          "def":  "all in all"
+                      },
+                      {
+                          "term":  "als Kind",
+                          "def":  "as a child"
+                      },
+                      {
+                          "term":  "als ob",
+                          "def":  "as if"
+                      },
+                      {
+                          "term":  "andere",
+                          "def":  "other(s)"
+                      },
+                      {
+                          "term":  "auf der Welt",
+                          "def":  "in the world"
+                      },
+                      {
+                          "term":  "Auf!",
+                          "def":  "Up! Come on!"
+                      },
+                      {
+                          "term":  "besonders",
+                          "def":  "especially"
+                      },
+                      {
+                          "term":  "deswegen",
+                          "def":  "therefore, that\u0027s why"
+                      },
+                      {
+                          "term":  "ein Leben lang",
+                          "def":  "for a lifetime"
+                      },
+                      {
+                          "term":  "eine Seite nach der anderen",
+                          "def":  "one page after another"
+                      },
+                      {
+                          "term":  "einen Tag lang",
+                          "def":  "for a day"
+                      },
+                      {
+                          "term":  "einige",
+                          "def":  "some, a few"
+                      },
+                      {
+                          "term":  "fast nie",
+                          "def":  "almost never"
+                      },
+                      {
+                          "term":  "genauso",
+                          "def":  "just as, exactly the same"
+                      },
+                      {
+                          "term":  "im Gegenteil",
+                          "def":  "on the contrary"
+                      },
+                      {
+                          "term":  "immer weiter",
+                          "def":  "further and further, on and on"
+                      },
+                      {
+                          "term":  "in der Eile",
+                          "def":  "in a hurry"
+                      },
+                      {
+                          "term":  "in der Regel",
+                          "def":  "as a rule"
+                      },
+                      {
+                          "term":  "kein Mensch",
+                          "def":  "nobody, not a soul"
+                      },
+                      {
+                          "term":  "nicht mehr",
+                          "def":  "no longer, not any more"
+                      },
+                      {
+                          "term":  "kürzlich",
+                          "def":  "recently"
+                      },
+                      {
+                          "term":  "nicht so gut",
+                          "def":  "not so good"
+                      },
+                      {
+                          "term":  "unterdessen",
+                          "def":  "meanwhile, in the meantime"
+                      },
+                      {
+                          "term":  "So ein Quatsch!",
+                          "def":  "What nonsense!"
+                      },
+                      {
+                          "term":  "so gut wie nichts",
+                          "def":  "next to nothing"
+                      },
+                      {
+                          "term":  "so viel",
+                          "def":  "so much"
+                      },
+                      {
+                          "term":  "wieder und wieder",
+                          "def":  "again and again"
+                      },
+                      {
+                          "term":  "zurzeit",
+                          "def":  "currently, at the moment"
+                      }
+                  ]
+    }
+]

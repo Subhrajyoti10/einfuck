@@ -1,0 +1,436 @@
+[
+    {
+        "title":  "B1 Lesson 5 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Brille",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Chefin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Gabel",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Hinweis",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Jogging",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Klage",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "König",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Lust",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Missverständnis",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Mühe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Mut",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Rettung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schnitt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Spiegel",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Sprachenschule",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Stand",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Typ",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Vergnügen",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Wissenschaft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Zahnschmerzen",
+                          "def":  "die (plural)"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 5 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die Brille",
+                          "def":  "glasses"
+                      },
+                      {
+                          "term":  "die Chefin",
+                          "def":  "boss (female)"
+                      },
+                      {
+                          "term":  "die Gabel",
+                          "def":  "fork"
+                      },
+                      {
+                          "term":  "der Hinweis",
+                          "def":  "hint, tip, note"
+                      },
+                      {
+                          "term":  "das Jogging",
+                          "def":  "jogging"
+                      },
+                      {
+                          "term":  "die Klage",
+                          "def":  "complaint; lawsuit"
+                      },
+                      {
+                          "term":  "der König",
+                          "def":  "king"
+                      },
+                      {
+                          "term":  "die Lust",
+                          "def":  "desire, wish (Lust haben = to feel like)"
+                      },
+                      {
+                          "term":  "das Missverständnis",
+                          "def":  "misunderstanding"
+                      },
+                      {
+                          "term":  "die Mühe",
+                          "def":  "effort, trouble"
+                      },
+                      {
+                          "term":  "der Mut",
+                          "def":  "courage"
+                      },
+                      {
+                          "term":  "die Rettung",
+                          "def":  "rescue"
+                      },
+                      {
+                          "term":  "der Schnitt",
+                          "def":  "cut; haircut"
+                      },
+                      {
+                          "term":  "der Spiegel",
+                          "def":  "mirror"
+                      },
+                      {
+                          "term":  "die Sprachenschule",
+                          "def":  "language school"
+                      },
+                      {
+                          "term":  "der Stand",
+                          "def":  "stand, stall; level, state"
+                      },
+                      {
+                          "term":  "der Typ",
+                          "def":  "type; guy"
+                      },
+                      {
+                          "term":  "das Vergnügen",
+                          "def":  "pleasure"
+                      },
+                      {
+                          "term":  "die Wissenschaft",
+                          "def":  "science"
+                      },
+                      {
+                          "term":  "die Zahnschmerzen (plural)",
+                          "def":  "toothache"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 5 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "ablehnen + Akk.",
+                          "def":  "to decline, to reject"
+                      },
+                      {
+                          "term":  "anmachen + Akk.",
+                          "def":  "to turn sth. on"
+                      },
+                      {
+                          "term":  "ansehen + Akk.",
+                          "def":  "to look at, to watch"
+                      },
+                      {
+                          "term":  "betrügen + Akk.",
+                          "def":  "to cheat (on), to deceive so."
+                      },
+                      {
+                          "term":  "den Eindruck vermitteln, dass ...",
+                          "def":  "to give the impression that ..."
+                      },
+                      {
+                          "term":  "die Nase voll haben (von + Dat.)",
+                          "def":  "to be fed up (with sth.)"
+                      },
+                      {
+                          "term":  "egal sein + Dat.",
+                          "def":  "to not matter to so. (Das ist mir egal. = I don\u0027t care.)"
+                      },
+                      {
+                          "term":  "einschalten + Akk.",
+                          "def":  "to switch sth. on"
+                      },
+                      {
+                          "term":  "entscheiden über + Akk.",
+                          "def":  "to decide on/about sth."
+                      },
+                      {
+                          "term":  "fallen (+ direction)",
+                          "def":  "to fall (into/onto sth.)"
+                      },
+                      {
+                          "term":  "genug haben von + Dat.",
+                          "def":  "to have had enough of sth."
+                      },
+                      {
+                          "term":  "heben + Akk.",
+                          "def":  "to lift sth."
+                      },
+                      {
+                          "term":  "kämpfen um + Akk.",
+                          "def":  "to fight for sth."
+                      },
+                      {
+                          "term":  "leben können mit + Dat.",
+                          "def":  "to be able to live with sth."
+                      },
+                      {
+                          "term":  "liegen an + Dat. / daran, dass ...",
+                          "def":  "to be due to sth. / to be because ..."
+                      },
+                      {
+                          "term":  "schalten",
+                          "def":  "to switch; to change gear"
+                      },
+                      {
+                          "term":  "selber schuld sein (an + Dat.)",
+                          "def":  "to have only oneself to blame (for sth.)"
+                      },
+                      {
+                          "term":  "sich ärgern über + Akk. / darüber, dass ...",
+                          "def":  "to be annoyed about sth. / that ..."
+                      },
+                      {
+                          "term":  "sich anstrengen",
+                          "def":  "to make an effort, to try hard"
+                      },
+                      {
+                          "term":  "sich bemühen, ... zu + Infinitiv",
+                          "def":  "to try hard to do sth."
+                      },
+                      {
+                          "term":  "sich beschweren (über + Akk. / bei + Dat.)",
+                          "def":  "to complain (about sth. / to so.)"
+                      },
+                      {
+                          "term":  "sich bewerben um + Akk.",
+                          "def":  "to apply for sth."
+                      },
+                      {
+                          "term":  "sich drücken vor + Dat.",
+                          "def":  "to dodge sth., to get out of sth."
+                      },
+                      {
+                          "term":  "sich gefallen lassen + Akk.",
+                          "def":  "to put up with sth."
+                      },
+                      {
+                          "term":  "sich unterhalten mit + Dat.",
+                          "def":  "to talk (with so.)"
+                      },
+                      {
+                          "term":  "sich weigern, ... zu + Infinitiv",
+                          "def":  "to refuse to do sth."
+                      },
+                      {
+                          "term":  "sich Zeit nehmen für + Akk.",
+                          "def":  "to take time for sth."
+                      },
+                      {
+                          "term":  "sich zu Wort melden",
+                          "def":  "to ask to speak, to speak up"
+                      },
+                      {
+                          "term":  "Spaß haben an + Dat.",
+                          "def":  "to enjoy sth."
+                      },
+                      {
+                          "term":  "treten (+ direction)",
+                          "def":  "to kick; to step"
+                      },
+                      {
+                          "term":  "jemandem um den Hals fallen",
+                          "def":  "to throw one\u0027s arms around so.\u0027s neck"
+                      },
+                      {
+                          "term":  "jemanden um Hilfe bitten",
+                          "def":  "to ask so. for help"
+                      },
+                      {
+                          "term":  "warnen + Akk. vor + Dat.",
+                          "def":  "to warn so. about so./sth."
+                      },
+                      {
+                          "term":  "zufrieden sein mit + Dat.",
+                          "def":  "to be satisfied with sth."
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 5 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "abwesend",
+                          "def":  "absent"
+                      },
+                      {
+                          "term":  "ärgerlich",
+                          "def":  "annoying; annoyed"
+                      },
+                      {
+                          "term":  "angezogen sein",
+                          "def":  "to be dressed"
+                      },
+                      {
+                          "term":  "aufgeregt sein",
+                          "def":  "to be excited, nervous"
+                      },
+                      {
+                          "term":  "aufmerksam",
+                          "def":  "attentive"
+                      },
+                      {
+                          "term":  "berufstätig",
+                          "def":  "working, employed"
+                      },
+                      {
+                          "term":  "gepflegt",
+                          "def":  "well-groomed, neat"
+                      },
+                      {
+                          "term":  "fix und fertig",
+                          "def":  "exhausted, worn out"
+                      },
+                      {
+                          "term":  "kompetent",
+                          "def":  "competent"
+                      },
+                      {
+                          "term":  "leise",
+                          "def":  "quiet"
+                      },
+                      {
+                          "term":  "passiv",
+                          "def":  "passive"
+                      },
+                      {
+                          "term":  "stumm",
+                          "def":  "mute, silent"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 5 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "Alles in Ordnung!",
+                          "def":  "Everything\u0027s fine!"
+                      },
+                      {
+                          "term":  "das ganze Wochenende",
+                          "def":  "the whole weekend"
+                      },
+                      {
+                          "term":  "Das kommt davon!",
+                          "def":  "That\u0027s what you get! / Serves you right!"
+                      },
+                      {
+                          "term":  "egal welcher Art",
+                          "def":  "of whatever kind"
+                      },
+                      {
+                          "term":  "ein für alle Mal",
+                          "def":  "once and for all"
+                      },
+                      {
+                          "term":  "Es reicht!",
+                          "def":  "That\u0027s enough!"
+                      },
+                      {
+                          "term":  "etwas Wichtiges",
+                          "def":  "something important"
+                      },
+                      {
+                          "term":  "genau wie",
+                          "def":  "exactly like, just like"
+                      },
+                      {
+                          "term":  "(Das ist) gut gelaufen.",
+                          "def":  "That went well."
+                      },
+                      {
+                          "term":  "in dem Fall",
+                          "def":  "in that case"
+                      },
+                      {
+                          "term":  "mit spitzen Fingern",
+                          "def":  "gingerly, with the fingertips"
+                      },
+                      {
+                          "term":  "öfter mal",
+                          "def":  "every now and then"
+                      },
+                      {
+                          "term":  "von allein",
+                          "def":  "by itself, on its own"
+                      },
+                      {
+                          "term":  "von der Seite",
+                          "def":  "from the side"
+                      },
+                      {
+                          "term":  "zum zweiten Mal",
+                          "def":  "for the second time"
+                      }
+                  ]
+    }
+]

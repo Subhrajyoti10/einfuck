@@ -1,0 +1,432 @@
+[
+    {
+        "title":  "B1 Lesson 6 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Abfall",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "alternative Energie",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Batterie",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bauer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Beitrag",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Egoismus",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Fitness-Studio",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Gemeinschaft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Gerechtigkeit",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Heizung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Holz",
+                          "def":  "das (here singular only)"
+                      },
+                      {
+                          "term":  "Konto",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Lebensmittel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Lebenssinn",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Menge",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Minus",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Müll",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Mülltrennung",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Nächste",
+                          "def":  "der/die"
+                      },
+                      {
+                          "term":  "Netz",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Plastik",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Plus",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Spielzeug",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Sportverein",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Stau",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Teilnehmerin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Umwelt",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Umweltschutz",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Verreiste",
+                          "def":  "der/die"
+                      },
+                      {
+                          "term":  "Verwaltung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Wert",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Zentrale",
+                          "def":  "die"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 6 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "der Abfall",
+                          "def":  "waste, rubbish"
+                      },
+                      {
+                          "term":  "die alternative Energie",
+                          "def":  "alternative energy"
+                      },
+                      {
+                          "term":  "die Batterie",
+                          "def":  "battery"
+                      },
+                      {
+                          "term":  "der Bauer",
+                          "def":  "farmer"
+                      },
+                      {
+                          "term":  "der Beitrag",
+                          "def":  "contribution; (membership) fee"
+                      },
+                      {
+                          "term":  "der Egoismus",
+                          "def":  "selfishness, egoism"
+                      },
+                      {
+                          "term":  "das Fitness-Studio",
+                          "def":  "gym"
+                      },
+                      {
+                          "term":  "die Gemeinschaft",
+                          "def":  "community"
+                      },
+                      {
+                          "term":  "die Gerechtigkeit",
+                          "def":  "justice, fairness"
+                      },
+                      {
+                          "term":  "die Heizung",
+                          "def":  "heating; radiator"
+                      },
+                      {
+                          "term":  "das Holz",
+                          "def":  "wood"
+                      },
+                      {
+                          "term":  "das Konto",
+                          "def":  "(bank) account"
+                      },
+                      {
+                          "term":  "das Lebensmittel",
+                          "def":  "food (item); (plural) groceries"
+                      },
+                      {
+                          "term":  "der Lebenssinn",
+                          "def":  "meaning of life"
+                      },
+                      {
+                          "term":  "die Menge",
+                          "def":  "amount, quantity; crowd"
+                      },
+                      {
+                          "term":  "das Minus",
+                          "def":  "minus; deficit"
+                      },
+                      {
+                          "term":  "der Müll",
+                          "def":  "rubbish, trash"
+                      },
+                      {
+                          "term":  "die Mülltrennung",
+                          "def":  "waste separation"
+                      },
+                      {
+                          "term":  "der/die Nächste",
+                          "def":  "the next one; fellow human being"
+                      },
+                      {
+                          "term":  "das Netz",
+                          "def":  "net; network"
+                      },
+                      {
+                          "term":  "das Plastik",
+                          "def":  "plastic"
+                      },
+                      {
+                          "term":  "das Plus",
+                          "def":  "plus; advantage"
+                      },
+                      {
+                          "term":  "das Spielzeug",
+                          "def":  "toy"
+                      },
+                      {
+                          "term":  "der Sportverein",
+                          "def":  "sports club"
+                      },
+                      {
+                          "term":  "der Stau",
+                          "def":  "traffic jam"
+                      },
+                      {
+                          "term":  "die Teilnehmerin",
+                          "def":  "participant (female)"
+                      },
+                      {
+                          "term":  "die Umwelt",
+                          "def":  "environment"
+                      },
+                      {
+                          "term":  "der Umweltschutz",
+                          "def":  "environmental protection"
+                      },
+                      {
+                          "term":  "der/die Verreiste",
+                          "def":  "person who is away travelling"
+                      },
+                      {
+                          "term":  "die Verwaltung",
+                          "def":  "administration"
+                      },
+                      {
+                          "term":  "der Wert",
+                          "def":  "value, worth"
+                      },
+                      {
+                          "term":  "die Zentrale",
+                          "def":  "head office, headquarters"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 6 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "an einer Hand abzählen (können)",
+                          "def":  "to (be able to) count on one hand"
+                      },
+                      {
+                          "term":  "anfangen",
+                          "def":  "to start, to begin"
+                      },
+                      {
+                          "term":  "anzeigen + Akk. / dass ...",
+                          "def":  "to display, to indicate (that ...)"
+                      },
+                      {
+                          "term":  "erhöhen + Akk.",
+                          "def":  "to raise, to increase"
+                      },
+                      {
+                          "term":  "es macht + Dat. Spaß, ... zu + Infinitiv",
+                          "def":  "so. enjoys doing sth."
+                      },
+                      {
+                          "term":  "frieren",
+                          "def":  "to freeze, to be cold"
+                      },
+                      {
+                          "term":  "gefragt sein",
+                          "def":  "to be in demand"
+                      },
+                      {
+                          "term":  "gewinnen an + Dat.",
+                          "def":  "to gain in (e.g. an Bedeutung = in importance)"
+                      },
+                      {
+                          "term":  "konsumieren + Akk.",
+                          "def":  "to consume"
+                      },
+                      {
+                          "term":  "kritisch sein",
+                          "def":  "to be critical"
+                      },
+                      {
+                          "term":  "sich drehen um + Akk.",
+                          "def":  "to revolve around; to be about"
+                      },
+                      {
+                          "term":  "Sinn geben + Dat.",
+                          "def":  "to give meaning to sth."
+                      },
+                      {
+                          "term":  "sparen + Akk.",
+                          "def":  "to save sth."
+                      },
+                      {
+                          "term":  "übertragen + Akk. (+ direction)",
+                          "def":  "to transfer, to transmit; to broadcast"
+                      },
+                      {
+                          "term":  "übrig bleiben",
+                          "def":  "to be left over, to remain"
+                      },
+                      {
+                          "term":  "veröffentlichen + Akk.",
+                          "def":  "to publish sth."
+                      },
+                      {
+                          "term":  "versichern + Akk. / dass ...",
+                          "def":  "to insure sth. / to assure so. that ..."
+                      },
+                      {
+                          "term":  "verzeihen + Dat. + Akk.",
+                          "def":  "to forgive so. (for sth.)"
+                      },
+                      {
+                          "term":  "wegwerfen + Akk.",
+                          "def":  "to throw sth. away"
+                      },
+                      {
+                          "term":  "wiederverwerten + Akk.",
+                          "def":  "to recycle sth."
+                      },
+                      {
+                          "term":  "wert sein",
+                          "def":  "to be worth (sth.)"
+                      },
+                      {
+                          "term":  "zu Mittag essen",
+                          "def":  "to have lunch"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 6 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "alternativ",
+                          "def":  "alternative"
+                      },
+                      {
+                          "term":  "freiwillig",
+                          "def":  "voluntary"
+                      },
+                      {
+                          "term":  "sozial",
+                          "def":  "social"
+                      },
+                      {
+                          "term":  "umweltfeindlich",
+                          "def":  "harmful to the environment"
+                      },
+                      {
+                          "term":  "umweltfreundlich",
+                          "def":  "environmentally friendly"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 6 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "(Reparaturen) aller Art",
+                          "def":  "(repairs) of all kinds"
+                      },
+                      {
+                          "term":  "das ganze Jahr",
+                          "def":  "all year, the whole year"
+                      },
+                      {
+                          "term":  "gelernter Koch",
+                          "def":  "trained chef"
+                      },
+                      {
+                          "term":  "jedoch",
+                          "def":  "however"
+                      },
+                      {
+                          "term":  "mein bester Kumpel",
+                          "def":  "my best mate, my best buddy"
+                      },
+                      {
+                          "term":  "noch eine",
+                          "def":  "another one"
+                      },
+                      {
+                          "term":  "so was Ähnliches",
+                          "def":  "something similar"
+                      },
+                      {
+                          "term":  "um fünf Euro (teurer)",
+                          "def":  "(more expensive) by five euros"
+                      },
+                      {
+                          "term":  "zum Glück",
+                          "def":  "luckily, fortunately"
+                      }
+                  ]
+    }
+]

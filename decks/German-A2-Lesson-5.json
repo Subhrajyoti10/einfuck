@@ -1,0 +1,908 @@
+[
+    {
+        "title":  "A2 Lesson 5 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Arbeitgeber",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Balkon",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Besichtigungstermin",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Dorf",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Ecke",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Fenster",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Gefühl",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Gegensatz",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Geschmack",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Heimweh",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Hit",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Inserat",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Katze",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Kaution",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Keller",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kilometer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Klavier",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Land",
+                          "def":  "das (here singular only: countryside)"
+                      },
+                      {
+                          "term":  "Laden",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Lastkraftwagen",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Quadratmeter",
+                          "def":  "der/das"
+                      },
+                      {
+                          "term":  "Makler",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Maklerin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Miete",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Mieter",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Minute",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Nachbarschaft",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Nähe",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Natur",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Nebenkosten",
+                          "def":  "die (plural only)"
+                      },
+                      {
+                          "term":  "Raum",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Rente",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Sachen",
+                          "def":  "die (plural)"
+                      },
+                      {
+                          "term":  "Tätigkeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Terrasse",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Tier",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Unterschrift",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ursache",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Verhältnis",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Vermieter",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Vermieterin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Vorschrift",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Wand",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "WC",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Welt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Wirkung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Zeitungsartikel",
+                          "def":  "der"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 5 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "der Arbeitgeber",
+                          "def":  "employer"
+                      },
+                      {
+                          "term":  "der Balkon",
+                          "def":  "balcony"
+                      },
+                      {
+                          "term":  "der Besichtigungstermin",
+                          "def":  "viewing appointment (for a flat)"
+                      },
+                      {
+                          "term":  "das Dorf",
+                          "def":  "village"
+                      },
+                      {
+                          "term":  "die Ecke",
+                          "def":  "corner"
+                      },
+                      {
+                          "term":  "das Fenster",
+                          "def":  "window"
+                      },
+                      {
+                          "term":  "das Gefühl",
+                          "def":  "feeling, emotion"
+                      },
+                      {
+                          "term":  "der Gegensatz",
+                          "def":  "contrast, opposite"
+                      },
+                      {
+                          "term":  "der Geschmack",
+                          "def":  "taste, flavour"
+                      },
+                      {
+                          "term":  "das Heimweh",
+                          "def":  "homesickness"
+                      },
+                      {
+                          "term":  "der Hit",
+                          "def":  "hit (song)"
+                      },
+                      {
+                          "term":  "das Inserat",
+                          "def":  "advertisement, classified ad"
+                      },
+                      {
+                          "term":  "die Katze",
+                          "def":  "cat"
+                      },
+                      {
+                          "term":  "die Kaution",
+                          "def":  "(security) deposit"
+                      },
+                      {
+                          "term":  "der Keller",
+                          "def":  "cellar, basement"
+                      },
+                      {
+                          "term":  "der Kilometer",
+                          "def":  "kilometre"
+                      },
+                      {
+                          "term":  "das Klavier",
+                          "def":  "piano"
+                      },
+                      {
+                          "term":  "das Land",
+                          "def":  "countryside (auf dem Land); country"
+                      },
+                      {
+                          "term":  "der Laden",
+                          "def":  "shop, store"
+                      },
+                      {
+                          "term":  "der Lastkraftwagen",
+                          "def":  "lorry, truck"
+                      },
+                      {
+                          "term":  "der/das Quadratmeter",
+                          "def":  "square metre"
+                      },
+                      {
+                          "term":  "der Makler",
+                          "def":  "estate agent (male)"
+                      },
+                      {
+                          "term":  "die Maklerin",
+                          "def":  "estate agent (female)"
+                      },
+                      {
+                          "term":  "die Miete",
+                          "def":  "rent"
+                      },
+                      {
+                          "term":  "der Mieter",
+                          "def":  "tenant"
+                      },
+                      {
+                          "term":  "die Minute",
+                          "def":  "minute"
+                      },
+                      {
+                          "term":  "die Nachbarschaft",
+                          "def":  "neighbourhood"
+                      },
+                      {
+                          "term":  "die Nähe",
+                          "def":  "vicinity, nearness (in der Nähe = nearby)"
+                      },
+                      {
+                          "term":  "die Natur",
+                          "def":  "nature"
+                      },
+                      {
+                          "term":  "die Nebenkosten",
+                          "def":  "additional costs, utilities (plural)"
+                      },
+                      {
+                          "term":  "der Raum",
+                          "def":  "room, space"
+                      },
+                      {
+                          "term":  "die Rente",
+                          "def":  "pension"
+                      },
+                      {
+                          "term":  "die Sachen",
+                          "def":  "things, belongings (plural)"
+                      },
+                      {
+                          "term":  "die Tätigkeit",
+                          "def":  "activity, occupation"
+                      },
+                      {
+                          "term":  "die Terrasse",
+                          "def":  "terrace, patio"
+                      },
+                      {
+                          "term":  "das Tier",
+                          "def":  "animal"
+                      },
+                      {
+                          "term":  "die Unterschrift",
+                          "def":  "signature"
+                      },
+                      {
+                          "term":  "die Ursache",
+                          "def":  "cause, reason"
+                      },
+                      {
+                          "term":  "das Verhältnis",
+                          "def":  "relationship; ratio"
+                      },
+                      {
+                          "term":  "der Vermieter",
+                          "def":  "landlord"
+                      },
+                      {
+                          "term":  "die Vermieterin",
+                          "def":  "landlady"
+                      },
+                      {
+                          "term":  "die Vorschrift",
+                          "def":  "rule, regulation"
+                      },
+                      {
+                          "term":  "die Wand",
+                          "def":  "wall"
+                      },
+                      {
+                          "term":  "das WC",
+                          "def":  "toilet"
+                      },
+                      {
+                          "term":  "die Welt",
+                          "def":  "world"
+                      },
+                      {
+                          "term":  "die Wirkung",
+                          "def":  "effect, impact"
+                      },
+                      {
+                          "term":  "der Zeitungsartikel",
+                          "def":  "newspaper article"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 5 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "aufmachen + Akk.",
+                          "def":  "to open"
+                      },
+                      {
+                          "term":  "aus dem Weg gehen + Dat.",
+                          "def":  "to avoid (someone), to get out of the way"
+                      },
+                      {
+                          "term":  "ausgeben + Akk.",
+                          "def":  "to spend (money)"
+                      },
+                      {
+                          "term":  "ausgehen",
+                          "def":  "to go out; to run out"
+                      },
+                      {
+                          "term":  "baden",
+                          "def":  "to take a bath, to bathe"
+                      },
+                      {
+                          "term":  "befragen + Akk. (sich gegenseitig befragen)",
+                          "def":  "to question, to interview (to interview each other)"
+                      },
+                      {
+                          "term":  "behandeln + Akk.",
+                          "def":  "to treat"
+                      },
+                      {
+                          "term":  "bescheiden (adjective)",
+                          "def":  "modest, humble"
+                      },
+                      {
+                          "term":  "betragen + Akk.",
+                          "def":  "to amount to (Die Miete beträgt 800 €.)"
+                      },
+                      {
+                          "term":  "das Recht haben + zu + Infinitiv",
+                          "def":  "to have the right to"
+                      },
+                      {
+                          "term":  "einrichten + Akk.",
+                          "def":  "to furnish, to set up"
+                      },
+                      {
+                          "term":  "einziehen (zog ein, ist eingezogen)",
+                          "def":  "to move in"
+                      },
+                      {
+                          "term":  "entdecken + Akk.",
+                          "def":  "to discover"
+                      },
+                      {
+                          "term":  "erfahren + Akk.",
+                          "def":  "to find out, to learn"
+                      },
+                      {
+                          "term":  "erlauben + Dat. + Akk.",
+                          "def":  "to allow, to permit (someone something)"
+                      },
+                      {
+                          "term":  "feststellen + dass-Satz",
+                          "def":  "to find out, to notice (that)"
+                      },
+                      {
+                          "term":  "fing … an (Präteritum von anfangen)",
+                          "def":  "started, began"
+                      },
+                      {
+                          "term":  "folgen + Dat.",
+                          "def":  "to follow"
+                      },
+                      {
+                          "term":  "freie Hand lassen + Dat.",
+                          "def":  "to give someone a free hand"
+                      },
+                      {
+                          "term":  "gehören + Dat.",
+                          "def":  "to belong to"
+                      },
+                      {
+                          "term":  "interessiert sein an + Dat.",
+                          "def":  "to be interested in"
+                      },
+                      {
+                          "term":  "konnte (Präteritum von können)",
+                          "def":  "could, was able to"
+                      },
+                      {
+                          "term":  "etwas los sein",
+                          "def":  "to be rid of something"
+                      },
+                      {
+                          "term":  "nachdenken über + Akk.",
+                          "def":  "to think about, to reflect on"
+                      },
+                      {
+                          "term":  "putzen + Akk.",
+                          "def":  "to clean"
+                      },
+                      {
+                          "term":  "reichen + Dat.",
+                          "def":  "to be enough (for someone)"
+                      },
+                      {
+                          "term":  "sauber machen",
+                          "def":  "to clean (up)"
+                      },
+                      {
+                          "term":  "schaffen + Akk.",
+                          "def":  "to manage, to accomplish"
+                      },
+                      {
+                          "term":  "schwerfallen + Dat. + zu + Infinitiv",
+                          "def":  "to be difficult (for someone)"
+                      },
+                      {
+                          "term":  "sich ähnlich sehen",
+                          "def":  "to look alike"
+                      },
+                      {
+                          "term":  "sich informieren über + Akk.",
+                          "def":  "to find out about, to inform oneself about"
+                      },
+                      {
+                          "term":  "sich interessieren für + Akk.",
+                          "def":  "to be interested in"
+                      },
+                      {
+                          "term":  "sich verstehen mit + Dat.",
+                          "def":  "to get along with"
+                      },
+                      {
+                          "term":  "sich wohlfühlen",
+                          "def":  "to feel comfortable, to feel at home"
+                      },
+                      {
+                          "term":  "tauschen + Akk. + mit + Dat.",
+                          "def":  "to swap, to exchange (something with someone)"
+                      },
+                      {
+                          "term":  "trug (Präteritum von tragen)",
+                          "def":  "wore, carried"
+                      },
+                      {
+                          "term":  "umziehen",
+                          "def":  "to move (house)"
+                      },
+                      {
+                          "term":  "verbieten + Dat. + Akk.",
+                          "def":  "to forbid, to ban (someone something)"
+                      },
+                      {
+                          "term":  "vereinbaren + Akk. + mit + Dat.",
+                          "def":  "to arrange, to agree (something with someone)"
+                      },
+                      {
+                          "term":  "vermieten + Akk.",
+                          "def":  "to rent out, to let"
+                      },
+                      {
+                          "term":  "wollte (Präteritum von wollen)",
+                          "def":  "wanted to"
+                      },
+                      {
+                          "term":  "ziehen + Akk. / + Richtung",
+                          "def":  "to pull, to draw / to move (somewhere)"
+                      },
+                      {
+                          "term":  "zusammenleben unter einem Dach",
+                          "def":  "to live together under one roof"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 5 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "ander-",
+                          "def":  "other, different"
+                      },
+                      {
+                          "term":  "beschäftigt",
+                          "def":  "busy; employed"
+                      },
+                      {
+                          "term":  "bitter",
+                          "def":  "bitter"
+                      },
+                      {
+                          "term":  "dringend",
+                          "def":  "urgent; urgently"
+                      },
+                      {
+                          "term":  "entfernt",
+                          "def":  "away, distant (5 km entfernt = 5 km away)"
+                      },
+                      {
+                          "term":  "froh",
+                          "def":  "glad, happy"
+                      },
+                      {
+                          "term":  "gelegen",
+                          "def":  "located, situated"
+                      },
+                      {
+                          "term":  "großzügig",
+                          "def":  "generous; spacious"
+                      },
+                      {
+                          "term":  "inklusive",
+                          "def":  "including, inclusive"
+                      },
+                      {
+                          "term":  "innen",
+                          "def":  "inside"
+                      },
+                      {
+                          "term":  "konservativ",
+                          "def":  "conservative"
+                      },
+                      {
+                          "term":  "nah",
+                          "def":  "near, close"
+                      },
+                      {
+                          "term":  "persönlich",
+                          "def":  "personal; in person"
+                      },
+                      {
+                          "term":  "sauber",
+                          "def":  "clean"
+                      },
+                      {
+                          "term":  "schrecklich",
+                          "def":  "terrible"
+                      },
+                      {
+                          "term":  "selbstständig",
+                          "def":  "independent; self-employed"
+                      },
+                      {
+                          "term":  "solch-",
+                          "def":  "such"
+                      },
+                      {
+                          "term":  "spannend",
+                          "def":  "exciting, thrilling"
+                      },
+                      {
+                          "term":  "vernünftig",
+                          "def":  "sensible, reasonable"
+                      },
+                      {
+                          "term":  "verrückt",
+                          "def":  "crazy"
+                      },
+                      {
+                          "term":  "zentral",
+                          "def":  "central"
+                      },
+                      {
+                          "term":  "zu kalt",
+                          "def":  "too cold"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 5 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "ab sofort",
+                          "def":  "as of now, effective immediately"
+                      },
+                      {
+                          "term":  "ab wann",
+                          "def":  "from when"
+                      },
+                      {
+                          "term":  "alle zwei Tage",
+                          "def":  "every two days"
+                      },
+                      {
+                          "term":  "allerdings",
+                          "def":  "however; though"
+                      },
+                      {
+                          "term":  "auf dem Land",
+                          "def":  "in the countryside"
+                      },
+                      {
+                          "term":  "außerhalb",
+                          "def":  "outside (of town)"
+                      },
+                      {
+                          "term":  "bevor",
+                          "def":  "before (conjunction)"
+                      },
+                      {
+                          "term":  "circa",
+                          "def":  "approximately"
+                      },
+                      {
+                          "term":  "damals",
+                          "def":  "back then, at that time"
+                      },
+                      {
+                          "term":  "Das wurde auch Zeit!",
+                          "def":  "It\u0027s about time!"
+                      },
+                      {
+                          "term":  "dauernd",
+                          "def":  "constantly"
+                      },
+                      {
+                          "term":  "donnerstags",
+                          "def":  "on Thursdays"
+                      },
+                      {
+                          "term":  "durcheinander",
+                          "def":  "in a mess, mixed up"
+                      },
+                      {
+                          "term":  "ebenfalls",
+                          "def":  "likewise, also"
+                      },
+                      {
+                          "term":  "ehrlich gesagt",
+                          "def":  "to be honest"
+                      },
+                      {
+                          "term":  "ein bisschen",
+                          "def":  "a bit, slightly"
+                      },
+                      {
+                          "term":  "ein wenig",
+                          "def":  "a little"
+                      },
+                      {
+                          "term":  "einmal die Woche",
+                          "def":  "once a week"
+                      },
+                      {
+                          "term":  "einmal im Monat",
+                          "def":  "once a month"
+                      },
+                      {
+                          "term":  "fast alle",
+                          "def":  "almost everyone"
+                      },
+                      {
+                          "term":  "ganz anders",
+                          "def":  "completely different"
+                      },
+                      {
+                          "term":  "höchstens",
+                          "def":  "at most"
+                      },
+                      {
+                          "term":  "im Grünen",
+                          "def":  "out in the countryside, surrounded by greenery"
+                      },
+                      {
+                          "term":  "im hohen Alter",
+                          "def":  "in old age"
+                      },
+                      {
+                          "term":  "in der Stadt",
+                          "def":  "in the city"
+                      },
+                      {
+                          "term":  "kein Wunder",
+                          "def":  "no wonder"
+                      },
+                      {
+                          "term":  "koste es, was es wolle",
+                          "def":  "at any cost"
+                      },
+                      {
+                          "term":  "mal eben",
+                          "def":  "quickly, just (for a moment)"
+                      },
+                      {
+                          "term":  "mitten (in + Dat.)",
+                          "def":  "in the middle (of)"
+                      },
+                      {
+                          "term":  "momentan",
+                          "def":  "currently, at the moment"
+                      },
+                      {
+                          "term":  "nicht so groß",
+                          "def":  "not so big"
+                      },
+                      {
+                          "term":  "nie mehr",
+                          "def":  "never again"
+                      },
+                      {
+                          "term":  "niemand",
+                          "def":  "nobody"
+                      },
+                      {
+                          "term":  "noch nicht",
+                          "def":  "not yet"
+                      },
+                      {
+                          "term":  "nur noch",
+                          "def":  "only (now), just"
+                      },
+                      {
+                          "term":  "pro",
+                          "def":  "per"
+                      },
+                      {
+                          "term":  "richtig schön",
+                          "def":  "really nice"
+                      },
+                      {
+                          "term":  "schließlich",
+                          "def":  "finally; after all"
+                      },
+                      {
+                          "term":  "sehr gern",
+                          "def":  "gladly, with pleasure"
+                      },
+                      {
+                          "term":  "so alle zehn Tage",
+                          "def":  "about every ten days"
+                      },
+                      {
+                          "term":  "sonntags",
+                          "def":  "on Sundays"
+                      },
+                      {
+                          "term":  "trotzdem",
+                          "def":  "nevertheless, anyway"
+                      },
+                      {
+                          "term":  "ungefähr",
+                          "def":  "about, approximately"
+                      },
+                      {
+                          "term":  "über zwei Stunden",
+                          "def":  "over two hours"
+                      },
+                      {
+                          "term":  "überhaupt nicht",
+                          "def":  "not at all"
+                      },
+                      {
+                          "term":  "überhaupt nichts",
+                          "def":  "nothing at all"
+                      },
+                      {
+                          "term":  "um die Ecke",
+                          "def":  "around the corner"
+                      },
+                      {
+                          "term":  "viel Geld",
+                          "def":  "a lot of money"
+                      },
+                      {
+                          "term":  "viel Platz haben",
+                          "def":  "to have a lot of space"
+                      },
+                      {
+                          "term":  "viel zu groß",
+                          "def":  "far too big"
+                      },
+                      {
+                          "term":  "von … her",
+                          "def":  "in terms of, from the point of view of"
+                      },
+                      {
+                          "term":  "vom Land",
+                          "def":  "from the countryside"
+                      },
+                      {
+                          "term":  "von zu Hause",
+                          "def":  "from home"
+                      },
+                      {
+                          "term":  "Was soll das?",
+                          "def":  "What\u0027s that supposed to mean? / What\u0027s the point?"
+                      },
+                      {
+                          "term":  "wenigstens",
+                          "def":  "at least"
+                      },
+                      {
+                          "term":  "wirklich nicht",
+                          "def":  "really not"
+                      },
+                      {
+                          "term":  "zu Besuch kommen",
+                          "def":  "to come for a visit"
+                      },
+                      {
+                          "term":  "zu wenig",
+                          "def":  "too little"
+                      },
+                      {
+                          "term":  "zum Beispiel",
+                          "def":  "for example"
+                      },
+                      {
+                          "term":  "zweimal die Woche",
+                          "def":  "twice a week"
+                      }
+                  ]
+    }
+]

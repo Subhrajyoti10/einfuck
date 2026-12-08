@@ -1,0 +1,696 @@
+[
+    {
+        "title":  "A2 Lesson 2 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Abfahrt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ankunft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ausflug",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Autobahn",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Bar",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Berg",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Bewegung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Boot",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Camping",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Dichter",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Einwohner",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Fahrt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Fabrik",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Fluss",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gebäude",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Gebirge",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Gelegenheit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Geschichte",
+                          "def":  "die (here singular only)"
+                      },
+                      {
+                          "term":  "Gepäck",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Grenze",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Gruß",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Hafen",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Hauptstadt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "König",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kontinent",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kostüm",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Kultur",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Lage",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Mechaniker",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Meer",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Prospekt",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Qualität",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Recht",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Region",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Rückfahrt",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Sitz",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Sonne",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Spaziergang",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Streit",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Strand",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Teil",
+                          "def":  "der/das"
+                      },
+                      {
+                          "term":  "Unfall",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Verspätung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Wald",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wirtschaft",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Zahn",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Zeichen",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Zeitschrift",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Zentrum",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Zeug",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Ziel",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Zug",
+                          "def":  "der"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 2 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "die Abfahrt",
+                          "def":  "departure"
+                      },
+                      {
+                          "term":  "die Ankunft",
+                          "def":  "arrival"
+                      },
+                      {
+                          "term":  "der Ausflug",
+                          "def":  "trip, excursion"
+                      },
+                      {
+                          "term":  "die Autobahn",
+                          "def":  "motorway, highway"
+                      },
+                      {
+                          "term":  "die Bar",
+                          "def":  "bar"
+                      },
+                      {
+                          "term":  "der Berg",
+                          "def":  "mountain"
+                      },
+                      {
+                          "term":  "die Bewegung",
+                          "def":  "movement, exercise"
+                      },
+                      {
+                          "term":  "das Boot",
+                          "def":  "boat"
+                      },
+                      {
+                          "term":  "das Camping",
+                          "def":  "camping"
+                      },
+                      {
+                          "term":  "der Dichter",
+                          "def":  "poet"
+                      },
+                      {
+                          "term":  "der Einwohner",
+                          "def":  "resident, inhabitant"
+                      },
+                      {
+                          "term":  "die Fahrt",
+                          "def":  "trip, ride, journey"
+                      },
+                      {
+                          "term":  "die Fabrik",
+                          "def":  "factory"
+                      },
+                      {
+                          "term":  "der Fluss",
+                          "def":  "river"
+                      },
+                      {
+                          "term":  "das Gebäude",
+                          "def":  "building"
+                      },
+                      {
+                          "term":  "das Gebirge",
+                          "def":  "mountain range, mountains"
+                      },
+                      {
+                          "term":  "die Gelegenheit",
+                          "def":  "opportunity, occasion"
+                      },
+                      {
+                          "term":  "die Geschichte",
+                          "def":  "history; story"
+                      },
+                      {
+                          "term":  "das Gepäck",
+                          "def":  "luggage, baggage"
+                      },
+                      {
+                          "term":  "die Grenze",
+                          "def":  "border, boundary"
+                      },
+                      {
+                          "term":  "der Gruß",
+                          "def":  "greeting"
+                      },
+                      {
+                          "term":  "der Hafen",
+                          "def":  "port, harbour"
+                      },
+                      {
+                          "term":  "die Hauptstadt",
+                          "def":  "capital city"
+                      },
+                      {
+                          "term":  "der König",
+                          "def":  "king"
+                      },
+                      {
+                          "term":  "der Kontinent",
+                          "def":  "continent"
+                      },
+                      {
+                          "term":  "das Kostüm",
+                          "def":  "costume"
+                      },
+                      {
+                          "term":  "die Kultur",
+                          "def":  "culture"
+                      },
+                      {
+                          "term":  "die Lage",
+                          "def":  "location, position; situation"
+                      },
+                      {
+                          "term":  "der Mechaniker",
+                          "def":  "mechanic"
+                      },
+                      {
+                          "term":  "das Meer",
+                          "def":  "sea, ocean"
+                      },
+                      {
+                          "term":  "der Prospekt",
+                          "def":  "leaflet, brochure"
+                      },
+                      {
+                          "term":  "die Qualität",
+                          "def":  "quality"
+                      },
+                      {
+                          "term":  "das Recht",
+                          "def":  "right; law"
+                      },
+                      {
+                          "term":  "die Region",
+                          "def":  "region"
+                      },
+                      {
+                          "term":  "die Rückfahrt",
+                          "def":  "return trip"
+                      },
+                      {
+                          "term":  "der Sitz",
+                          "def":  "seat"
+                      },
+                      {
+                          "term":  "die Sonne",
+                          "def":  "sun"
+                      },
+                      {
+                          "term":  "der Spaziergang",
+                          "def":  "walk, stroll"
+                      },
+                      {
+                          "term":  "der Streit",
+                          "def":  "argument, quarrel"
+                      },
+                      {
+                          "term":  "der Strand",
+                          "def":  "beach"
+                      },
+                      {
+                          "term":  "der/das Teil",
+                          "def":  "part, piece"
+                      },
+                      {
+                          "term":  "der Unfall",
+                          "def":  "accident, crash"
+                      },
+                      {
+                          "term":  "die Verspätung",
+                          "def":  "delay"
+                      },
+                      {
+                          "term":  "der Wald",
+                          "def":  "forest"
+                      },
+                      {
+                          "term":  "die Wirtschaft",
+                          "def":  "economy"
+                      },
+                      {
+                          "term":  "der Zahn",
+                          "def":  "tooth"
+                      },
+                      {
+                          "term":  "das Zeichen",
+                          "def":  "sign, mark"
+                      },
+                      {
+                          "term":  "die Zeitschrift",
+                          "def":  "magazine, journal"
+                      },
+                      {
+                          "term":  "das Zentrum",
+                          "def":  "centre"
+                      },
+                      {
+                          "term":  "das Zeug",
+                          "def":  "stuff, things"
+                      },
+                      {
+                          "term":  "das Ziel",
+                          "def":  "destination, goal"
+                      },
+                      {
+                          "term":  "der Zug",
+                          "def":  "train"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 2 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "abfliegen, ist abgeflogen",
+                          "def":  "to take off, to depart (by plane)"
+                      },
+                      {
+                          "term":  "ankommen, ist angekommen",
+                          "def":  "to arrive"
+                      },
+                      {
+                          "term":  "ansehen + Akk., hat angesehen",
+                          "def":  "to look at"
+                      },
+                      {
+                          "term":  "aussprechen + Akk., hat ausgesprochen",
+                          "def":  "to pronounce"
+                      },
+                      {
+                          "term":  "beginnen, hat begonnen",
+                          "def":  "to begin"
+                      },
+                      {
+                          "term":  "benutzen + Akk., hat benutzt",
+                          "def":  "to use"
+                      },
+                      {
+                          "term":  "beschreiben + Akk., hat beschrieben",
+                          "def":  "to describe"
+                      },
+                      {
+                          "term":  "bestehen + Akk., hat bestanden",
+                          "def":  "to pass (an exam)"
+                      },
+                      {
+                          "term":  "bestehen aus + Dat., hat bestanden",
+                          "def":  "to consist of"
+                      },
+                      {
+                          "term":  "bleiben, ist geblieben",
+                          "def":  "to stay"
+                      },
+                      {
+                          "term":  "einkaufen, hat eingekauft",
+                          "def":  "to shop"
+                      },
+                      {
+                          "term":  "einschlafen, ist eingeschlafen",
+                          "def":  "to fall asleep"
+                      },
+                      {
+                          "term":  "erleben + Akk., hat erlebt",
+                          "def":  "to experience"
+                      },
+                      {
+                          "term":  "fliegen, ist geflogen",
+                          "def":  "to fly"
+                      },
+                      {
+                          "term":  "fließen, ist geflossen",
+                          "def":  "to flow"
+                      },
+                      {
+                          "term":  "fotografieren + Akk., hat fotografiert",
+                          "def":  "to photograph, to take a photo"
+                      },
+                      {
+                          "term":  "gehen, ist gegangen",
+                          "def":  "to go"
+                      },
+                      {
+                          "term":  "mitbringen + Akk., hat mitgebracht",
+                          "def":  "to bring along"
+                      },
+                      {
+                          "term":  "mitmachen, hat mitgemacht",
+                          "def":  "to take part, to join in"
+                      },
+                      {
+                          "term":  "passieren, ist passiert",
+                          "def":  "to happen"
+                      },
+                      {
+                          "term":  "planen, hat geplant",
+                          "def":  "to plan"
+                      },
+                      {
+                          "term":  "sein, ist gewesen",
+                          "def":  "to be"
+                      },
+                      {
+                          "term":  "sitzen, hat gesessen",
+                          "def":  "to sit"
+                      },
+                      {
+                          "term":  "Sport treiben, hat Sport getrieben",
+                          "def":  "to do sports"
+                      },
+                      {
+                          "term":  "tun + Akk., hat getan",
+                          "def":  "to do"
+                      },
+                      {
+                          "term":  "verbessern + Akk., hat verbessert",
+                          "def":  "to improve"
+                      },
+                      {
+                          "term":  "vergessen, hat vergessen",
+                          "def":  "to forget"
+                      },
+                      {
+                          "term":  "verstehen + Akk., hat verstanden",
+                          "def":  "to understand"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 2 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "berühmt",
+                          "def":  "famous"
+                      },
+                      {
+                          "term":  "braun",
+                          "def":  "brown"
+                      },
+                      {
+                          "term":  "fit",
+                          "def":  "fit"
+                      },
+                      {
+                          "term":  "kühl",
+                          "def":  "cool"
+                      },
+                      {
+                          "term":  "lieb",
+                          "def":  "kind, nice; dear"
+                      },
+                      {
+                          "term":  "lustig",
+                          "def":  "funny"
+                      },
+                      {
+                          "term":  "perfekt",
+                          "def":  "perfect"
+                      },
+                      {
+                          "term":  "prima",
+                          "def":  "great, super"
+                      },
+                      {
+                          "term":  "regelmäßig",
+                          "def":  "regular(ly)"
+                      },
+                      {
+                          "term":  "spät",
+                          "def":  "late"
+                      },
+                      {
+                          "term":  "typisch",
+                          "def":  "typical"
+                      },
+                      {
+                          "term":  "unregelmäßig",
+                          "def":  "irregular(ly)"
+                      }
+                  ]
+    },
+    {
+        "title":  "A2 Lesson 2 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "alles",
+                          "def":  "everything, all"
+                      },
+                      {
+                          "term":  "aus aller Welt",
+                          "def":  "from all over the world"
+                      },
+                      {
+                          "term":  "bei Nacht",
+                          "def":  "at night"
+                      },
+                      {
+                          "term":  "es geht weiter",
+                          "def":  "it continues, it goes on"
+                      },
+                      {
+                          "term":  "Hallo, ihr Lieben!",
+                          "def":  "Hello, dear ones! (letter greeting)"
+                      },
+                      {
+                          "term":  "hoffentlich",
+                          "def":  "hopefully"
+                      },
+                      {
+                          "term":  "im Norden",
+                          "def":  "in the north"
+                      },
+                      {
+                          "term":  "im Osten",
+                          "def":  "in the east"
+                      },
+                      {
+                          "term":  "im Süden",
+                          "def":  "in the south"
+                      },
+                      {
+                          "term":  "im Westen",
+                          "def":  "in the west"
+                      },
+                      {
+                          "term":  "Klasse!",
+                          "def":  "Great! Awesome!"
+                      },
+                      {
+                          "term":  "Liebe Grüße",
+                          "def":  "best wishes, love (letter closing)"
+                      },
+                      {
+                          "term":  "Liebe Rosi, …",
+                          "def":  "Dear Rosi, … (letter opening)"
+                      },
+                      {
+                          "term":  "möglich",
+                          "def":  "possible"
+                      },
+                      {
+                          "term":  "neulich",
+                          "def":  "recently, the other day"
+                      },
+                      {
+                          "term":  "seit",
+                          "def":  "since; for (time)"
+                      },
+                      {
+                          "term":  "schon einmal",
+                          "def":  "ever, before (Warst du schon einmal …? = Have you ever been …?)"
+                      },
+                      {
+                          "term":  "Stell dir vor!",
+                          "def":  "Guess what! / Imagine that!"
+                      },
+                      {
+                          "term":  "täglich",
+                          "def":  "daily, every day"
+                      },
+                      {
+                          "term":  "vor drei Jahren",
+                          "def":  "three years ago"
+                      },
+                      {
+                          "term":  "völlig",
+                          "def":  "completely"
+                      },
+                      {
+                          "term":  "was",
+                          "def":  "what; something (colloquial)"
+                      }
+                  ]
+    }
+]

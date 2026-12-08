@@ -1,0 +1,580 @@
+[
+    {
+        "title":  "B1 Lesson 1 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Abschied",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Alltag",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Bescheid",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Doktor (Dr.)",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Ehe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ehepartner",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Einladung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Feier",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Figur",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Frühjahr",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Gedicht",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Gesellschaft",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Glückwunsch",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Größe (Gr.)",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Hochzeit",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Innere",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Interesse",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Job",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kissen",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Künstler",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Kultur",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Kuss",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Laune",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ingenieur",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Politik",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Post",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Postkarte",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Psychologie",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Rezept",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Ring",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Telefongespräch",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Überzeugung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Untersuchung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Verbindung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Witz",
+                          "def":  "der"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 1 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "der Abschied",
+                          "def":  "farewell, goodbye"
+                      },
+                      {
+                          "term":  "der Alltag",
+                          "def":  "everyday life, daily routine"
+                      },
+                      {
+                          "term":  "der Bescheid",
+                          "def":  "answer, notice (Bescheid sagen = to let so. know)"
+                      },
+                      {
+                          "term":  "der Doktor (Dr.)",
+                          "def":  "doctor (also the title Dr.)"
+                      },
+                      {
+                          "term":  "die Ehe",
+                          "def":  "marriage"
+                      },
+                      {
+                          "term":  "der Ehepartner",
+                          "def":  "spouse, partner"
+                      },
+                      {
+                          "term":  "die Einladung",
+                          "def":  "invitation"
+                      },
+                      {
+                          "term":  "die Feier",
+                          "def":  "celebration, party"
+                      },
+                      {
+                          "term":  "die Figur",
+                          "def":  "figure"
+                      },
+                      {
+                          "term":  "das Frühjahr",
+                          "def":  "spring"
+                      },
+                      {
+                          "term":  "das Gedicht",
+                          "def":  "poem"
+                      },
+                      {
+                          "term":  "die Gesellschaft",
+                          "def":  "society; company"
+                      },
+                      {
+                          "term":  "der Glückwunsch",
+                          "def":  "congratulations"
+                      },
+                      {
+                          "term":  "die Größe (Gr.)",
+                          "def":  "size, height"
+                      },
+                      {
+                          "term":  "die Hochzeit",
+                          "def":  "wedding"
+                      },
+                      {
+                          "term":  "das Innere",
+                          "def":  "inside, interior"
+                      },
+                      {
+                          "term":  "das Interesse",
+                          "def":  "interest"
+                      },
+                      {
+                          "term":  "der Job",
+                          "def":  "job"
+                      },
+                      {
+                          "term":  "das Kissen",
+                          "def":  "pillow, cushion"
+                      },
+                      {
+                          "term":  "der Künstler",
+                          "def":  "artist, performer"
+                      },
+                      {
+                          "term":  "die Kultur",
+                          "def":  "culture"
+                      },
+                      {
+                          "term":  "der Kuss",
+                          "def":  "kiss"
+                      },
+                      {
+                          "term":  "die Laune",
+                          "def":  "mood, temper"
+                      },
+                      {
+                          "term":  "der Ingenieur",
+                          "def":  "engineer"
+                      },
+                      {
+                          "term":  "die Politik",
+                          "def":  "politics"
+                      },
+                      {
+                          "term":  "die Post",
+                          "def":  "post, mail; post office"
+                      },
+                      {
+                          "term":  "die Postkarte",
+                          "def":  "postcard"
+                      },
+                      {
+                          "term":  "die Psychologie",
+                          "def":  "psychology"
+                      },
+                      {
+                          "term":  "das Rezept",
+                          "def":  "recipe; prescription"
+                      },
+                      {
+                          "term":  "der Ring",
+                          "def":  "ring"
+                      },
+                      {
+                          "term":  "das Telefongespräch",
+                          "def":  "phone call"
+                      },
+                      {
+                          "term":  "die Überzeugung",
+                          "def":  "belief, conviction"
+                      },
+                      {
+                          "term":  "die Untersuchung",
+                          "def":  "examination; investigation"
+                      },
+                      {
+                          "term":  "die Verbindung",
+                          "def":  "connection"
+                      },
+                      {
+                          "term":  "der Witz",
+                          "def":  "joke"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 1 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "ankommen",
+                          "def":  "to arrive"
+                      },
+                      {
+                          "term":  "ankommen auf + Akk.",
+                          "def":  "to depend on (Es kommt darauf an. = It depends.)"
+                      },
+                      {
+                          "term":  "ausdrücken + Akk.",
+                          "def":  "to express"
+                      },
+                      {
+                          "term":  "auf sich warten lassen",
+                          "def":  "to be a long time coming"
+                      },
+                      {
+                          "term":  "beweisen + Akk.",
+                          "def":  "to prove"
+                      },
+                      {
+                          "term":  "erscheinen + Dat.",
+                          "def":  "to appear (to so.)"
+                      },
+                      {
+                          "term":  "fallen",
+                          "def":  "to fall"
+                      },
+                      {
+                          "term":  "gehören zu + Dat.",
+                          "def":  "to belong to, to be part of"
+                      },
+                      {
+                          "term":  "halten + Akk. für + Akk.",
+                          "def":  "to consider so./sth. (to be) sth."
+                      },
+                      {
+                          "term":  "handeln",
+                          "def":  "to act; to trade"
+                      },
+                      {
+                          "term":  "hassen + Akk.",
+                          "def":  "to hate"
+                      },
+                      {
+                          "term":  "kennenlernen + Akk.",
+                          "def":  "to get to know so./sth."
+                      },
+                      {
+                          "term":  "küssen + Akk.",
+                          "def":  "to kiss"
+                      },
+                      {
+                          "term":  "laden + Akk. zu + Dat.",
+                          "def":  "to invite so. to sth."
+                      },
+                      {
+                          "term":  "laufen",
+                          "def":  "to run, to walk"
+                      },
+                      {
+                          "term":  "leihen + Dat. + Akk.",
+                          "def":  "to lend sth. to so."
+                      },
+                      {
+                          "term":  "mischen + Akk.",
+                          "def":  "to mix, to blend"
+                      },
+                      {
+                          "term":  "mitbringen + Akk.",
+                          "def":  "to bring so./sth. along"
+                      },
+                      {
+                          "term":  "sich ärgern über + Akk.",
+                          "def":  "to be annoyed about so./sth."
+                      },
+                      {
+                          "term":  "sich anziehen",
+                          "def":  "to get dressed"
+                      },
+                      {
+                          "term":  "sich bedanken für + Akk.",
+                          "def":  "to thank so. (for sth.)"
+                      },
+                      {
+                          "term":  "sich erholen von + Dat.",
+                          "def":  "to recover (from sth.)"
+                      },
+                      {
+                          "term":  "sich halten für + Akk.",
+                          "def":  "to consider oneself (to be) sth."
+                      },
+                      {
+                          "term":  "sich melden",
+                          "def":  "to get in touch; to come forward"
+                      },
+                      {
+                          "term":  "sich scheiden lassen von + Dat.",
+                          "def":  "to divorce so."
+                      },
+                      {
+                          "term":  "sich verabschieden von + Dat.",
+                          "def":  "to say goodbye (to so./sth.)"
+                      },
+                      {
+                          "term":  "sich verlieben in + Akk.",
+                          "def":  "to fall in love (with so.)"
+                      },
+                      {
+                          "term":  "sich wünschen + Akk.",
+                          "def":  "to wish for sth., to want sth."
+                      },
+                      {
+                          "term":  "sinken",
+                          "def":  "to sink, to drop"
+                      },
+                      {
+                          "term":  "stattfinden",
+                          "def":  "to take place"
+                      },
+                      {
+                          "term":  "vertrauen + Dat.",
+                          "def":  "to trust so."
+                      },
+                      {
+                          "term":  "wandern",
+                          "def":  "to hike; to wander"
+                      },
+                      {
+                          "term":  "widersprechen + Dat.",
+                          "def":  "to contradict so./sth."
+                      },
+                      {
+                          "term":  "winken + Dat.",
+                          "def":  "to wave (to so.)"
+                      },
+                      {
+                          "term":  "zurückbekommen + Akk.",
+                          "def":  "to get sth. back"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 1 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "aktiv",
+                          "def":  "active"
+                      },
+                      {
+                          "term":  "bereit",
+                          "def":  "ready"
+                      },
+                      {
+                          "term":  "ernst",
+                          "def":  "serious"
+                      },
+                      {
+                          "term":  "fern",
+                          "def":  "distant, far away"
+                      },
+                      {
+                          "term":  "finanziell",
+                          "def":  "financial"
+                      },
+                      {
+                          "term":  "gefühlvoll",
+                          "def":  "sensitive, emotional"
+                      },
+                      {
+                          "term":  "gemeinsam",
+                          "def":  "common, shared; together"
+                      },
+                      {
+                          "term":  "geschieden",
+                          "def":  "divorced"
+                      },
+                      {
+                          "term":  "gut aussehend",
+                          "def":  "good-looking, handsome"
+                      },
+                      {
+                          "term":  "hässlich",
+                          "def":  "ugly, hideous"
+                      },
+                      {
+                          "term":  "intelligent",
+                          "def":  "intelligent"
+                      },
+                      {
+                          "term":  "offiziell",
+                          "def":  "official"
+                      },
+                      {
+                          "term":  "realistisch",
+                          "def":  "realistic"
+                      },
+                      {
+                          "term":  "schlank",
+                          "def":  "slim"
+                      },
+                      {
+                          "term":  "sportlich",
+                          "def":  "sporty, athletic"
+                      },
+                      {
+                          "term":  "tolerant",
+                          "def":  "tolerant"
+                      },
+                      {
+                          "term":  "treu",
+                          "def":  "faithful, loyal"
+                      },
+                      {
+                          "term":  "verschieden",
+                          "def":  "different, various"
+                      },
+                      {
+                          "term":  "vorsichtig",
+                          "def":  "careful, cautious"
+                      },
+                      {
+                          "term":  "zufrieden",
+                          "def":  "satisfied, content"
+                      },
+                      {
+                          "term":  "zuverlässig",
+                          "def":  "reliable, dependable"
+                      }
+                  ]
+    },
+    {
+        "title":  "B1 Lesson 1 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "allgemein",
+                          "def":  "general, common"
+                      },
+                      {
+                          "term":  "bis über beide Ohren (verliebt)",
+                          "def":  "head over heels (in love)"
+                      },
+                      {
+                          "term":  "das Neu(e)ste",
+                          "def":  "the latest (news)"
+                      },
+                      {
+                          "term":  "echt gut",
+                          "def":  "really good"
+                      },
+                      {
+                          "term":  "Hand in Hand",
+                          "def":  "hand in hand"
+                      },
+                      {
+                          "term":  "mit Herz",
+                          "def":  "with heart"
+                      },
+                      {
+                          "term":  "neulich",
+                          "def":  "the other day, recently"
+                      },
+                      {
+                          "term":  "schon jetzt",
+                          "def":  "already (now)"
+                      },
+                      {
+                          "term":  "schwer zu sagen",
+                          "def":  "hard to say"
+                      },
+                      {
+                          "term":  "viel/wenig/nichts halten von + Dat.",
+                          "def":  "to think a lot/little/nothing of so./sth."
+                      },
+                      {
+                          "term":  "zufällig",
+                          "def":  "by chance; random"
+                      }
+                  ]
+    }
+]

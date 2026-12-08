@@ -1,0 +1,932 @@
+[
+    {
+        "title":  "A1 Lesson 6 - Articles (der/die/das)",
+        "desc":  "Which article does each noun take?",
+        "cards":  [
+                      {
+                          "term":  "Abitur",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Absender",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Ausland",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Baby",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Bad",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Brief",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Brötchen",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "CD",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ding",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Ecke",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ehefrau",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ehemann",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Einkauf",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Empfänger",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Enkel",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Enkelin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Erinnerung",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Ernst",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Erwachsene",
+                          "def":  "die/der"
+                      },
+                      {
+                          "term":  "Essen",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Fenster",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Feuerwehr",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Flur",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Frühstück",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Gast",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Geschwister",
+                          "def":  "die (plural only)"
+                      },
+                      {
+                          "term":  "Gesicht",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Glück",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Großmutter",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Großvater",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Gymnasium",
+                          "def":  "das, Gymnasien"
+                      },
+                      {
+                          "term":  "Handy",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Haushalt",
+                          "def":  "der (here singular only)"
+                      },
+                      {
+                          "term":  "Hausmann",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Hobby",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Hund",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Insel",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Junge",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Katastrophe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Klasse",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Leben",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Licht",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Mädchen",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Mülleimer",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Nacht",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Neffe",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Nichte",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Note",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Onkel",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Plan",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Praktikum",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Reisebüro",
+                          "def":  "das"
+                      },
+                      {
+                          "term":  "Rolle",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Sache",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schreibzeug",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Schüler",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schwager",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Schwägerin",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schwester",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schwiegereltern",
+                          "def":  "die (plural only)"
+                      },
+                      {
+                          "term":  "Schwiegermutter",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Schwiegervater",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Sonne",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Spaß",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Studium",
+                          "def":  "das (singular only)"
+                      },
+                      {
+                          "term":  "Suche",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Tante",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Tasche",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Teller",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Treppe",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Traum",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Unterricht",
+                          "def":  "der (singular only)"
+                      },
+                      {
+                          "term":  "Unterschrift",
+                          "def":  "die"
+                      },
+                      {
+                          "term":  "Vogel",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Wäsche",
+                          "def":  "die (singular only)"
+                      },
+                      {
+                          "term":  "Witz",
+                          "def":  "der"
+                      },
+                      {
+                          "term":  "Zukunft",
+                          "def":  "die (singular only)"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 6 - Nouns",
+        "desc":  "Nouns with article and English meaning",
+        "cards":  [
+                      {
+                          "term":  "das Abitur",
+                          "def":  "German school-leaving exam (A levels)"
+                      },
+                      {
+                          "term":  "der Absender",
+                          "def":  "sender"
+                      },
+                      {
+                          "term":  "das Ausland",
+                          "def":  "abroad, foreign countries"
+                      },
+                      {
+                          "term":  "das Baby",
+                          "def":  "baby"
+                      },
+                      {
+                          "term":  "das Bad",
+                          "def":  "bathroom; bath"
+                      },
+                      {
+                          "term":  "der Brief",
+                          "def":  "letter"
+                      },
+                      {
+                          "term":  "das Brötchen",
+                          "def":  "bread roll"
+                      },
+                      {
+                          "term":  "die CD",
+                          "def":  "CD"
+                      },
+                      {
+                          "term":  "das Ding",
+                          "def":  "thing"
+                      },
+                      {
+                          "term":  "die Ecke",
+                          "def":  "corner"
+                      },
+                      {
+                          "term":  "die Ehefrau",
+                          "def":  "wife"
+                      },
+                      {
+                          "term":  "der Ehemann",
+                          "def":  "husband"
+                      },
+                      {
+                          "term":  "der Einkauf",
+                          "def":  "shopping, purchase"
+                      },
+                      {
+                          "term":  "der Empfänger",
+                          "def":  "recipient"
+                      },
+                      {
+                          "term":  "der Enkel",
+                          "def":  "grandson"
+                      },
+                      {
+                          "term":  "die Enkelin",
+                          "def":  "granddaughter"
+                      },
+                      {
+                          "term":  "die Erinnerung",
+                          "def":  "memory; reminder"
+                      },
+                      {
+                          "term":  "der Ernst",
+                          "def":  "seriousness"
+                      },
+                      {
+                          "term":  "die/der Erwachsene",
+                          "def":  "adult"
+                      },
+                      {
+                          "term":  "das Essen",
+                          "def":  "food; meal"
+                      },
+                      {
+                          "term":  "das Fenster",
+                          "def":  "window"
+                      },
+                      {
+                          "term":  "die Feuerwehr",
+                          "def":  "fire brigade"
+                      },
+                      {
+                          "term":  "der Flur",
+                          "def":  "hallway"
+                      },
+                      {
+                          "term":  "das Frühstück",
+                          "def":  "breakfast"
+                      },
+                      {
+                          "term":  "der Gast",
+                          "def":  "guest"
+                      },
+                      {
+                          "term":  "die Geschwister",
+                          "def":  "siblings"
+                      },
+                      {
+                          "term":  "das Gesicht",
+                          "def":  "face"
+                      },
+                      {
+                          "term":  "das Glück",
+                          "def":  "luck; happiness"
+                      },
+                      {
+                          "term":  "die Großmutter",
+                          "def":  "grandmother"
+                      },
+                      {
+                          "term":  "der Großvater",
+                          "def":  "grandfather"
+                      },
+                      {
+                          "term":  "das Gymnasium",
+                          "def":  "academic secondary school, grammar school"
+                      },
+                      {
+                          "term":  "das Handy",
+                          "def":  "mobile phone"
+                      },
+                      {
+                          "term":  "der Haushalt",
+                          "def":  "household; housework"
+                      },
+                      {
+                          "term":  "der Hausmann",
+                          "def":  "house husband"
+                      },
+                      {
+                          "term":  "das Hobby",
+                          "def":  "hobby"
+                      },
+                      {
+                          "term":  "der Hund",
+                          "def":  "dog"
+                      },
+                      {
+                          "term":  "die Insel",
+                          "def":  "island"
+                      },
+                      {
+                          "term":  "der Junge",
+                          "def":  "boy"
+                      },
+                      {
+                          "term":  "die Katastrophe",
+                          "def":  "catastrophe, disaster"
+                      },
+                      {
+                          "term":  "die Klasse",
+                          "def":  "class"
+                      },
+                      {
+                          "term":  "das Leben",
+                          "def":  "life"
+                      },
+                      {
+                          "term":  "das Licht",
+                          "def":  "light"
+                      },
+                      {
+                          "term":  "das Mädchen",
+                          "def":  "girl"
+                      },
+                      {
+                          "term":  "der Mülleimer",
+                          "def":  "bin, trash can"
+                      },
+                      {
+                          "term":  "die Nacht",
+                          "def":  "night"
+                      },
+                      {
+                          "term":  "der Neffe",
+                          "def":  "nephew"
+                      },
+                      {
+                          "term":  "die Nichte",
+                          "def":  "niece"
+                      },
+                      {
+                          "term":  "die Note",
+                          "def":  "grade, mark"
+                      },
+                      {
+                          "term":  "der Onkel",
+                          "def":  "uncle"
+                      },
+                      {
+                          "term":  "der Plan",
+                          "def":  "plan"
+                      },
+                      {
+                          "term":  "das Praktikum",
+                          "def":  "internship"
+                      },
+                      {
+                          "term":  "das Reisebüro",
+                          "def":  "travel agency"
+                      },
+                      {
+                          "term":  "die Rolle",
+                          "def":  "role"
+                      },
+                      {
+                          "term":  "die Sache",
+                          "def":  "thing, matter"
+                      },
+                      {
+                          "term":  "das Schreibzeug",
+                          "def":  "writing materials"
+                      },
+                      {
+                          "term":  "der Schüler",
+                          "def":  "pupil, student (school)"
+                      },
+                      {
+                          "term":  "der Schwager",
+                          "def":  "brother-in-law"
+                      },
+                      {
+                          "term":  "die Schwägerin",
+                          "def":  "sister-in-law"
+                      },
+                      {
+                          "term":  "die Schwester",
+                          "def":  "sister"
+                      },
+                      {
+                          "term":  "die Schwiegereltern",
+                          "def":  "parents-in-law"
+                      },
+                      {
+                          "term":  "die Schwiegermutter",
+                          "def":  "mother-in-law"
+                      },
+                      {
+                          "term":  "der Schwiegervater",
+                          "def":  "father-in-law"
+                      },
+                      {
+                          "term":  "die Sonne",
+                          "def":  "sun"
+                      },
+                      {
+                          "term":  "der Spaß",
+                          "def":  "fun"
+                      },
+                      {
+                          "term":  "das Studium",
+                          "def":  "(university) studies"
+                      },
+                      {
+                          "term":  "die Suche",
+                          "def":  "search"
+                      },
+                      {
+                          "term":  "die Tante",
+                          "def":  "aunt"
+                      },
+                      {
+                          "term":  "die Tasche",
+                          "def":  "bag; pocket"
+                      },
+                      {
+                          "term":  "der Teller",
+                          "def":  "plate"
+                      },
+                      {
+                          "term":  "die Treppe",
+                          "def":  "stairs, staircase"
+                      },
+                      {
+                          "term":  "der Traum",
+                          "def":  "dream"
+                      },
+                      {
+                          "term":  "der Unterricht",
+                          "def":  "lessons, teaching"
+                      },
+                      {
+                          "term":  "die Unterschrift",
+                          "def":  "signature"
+                      },
+                      {
+                          "term":  "der Vogel",
+                          "def":  "bird"
+                      },
+                      {
+                          "term":  "die Wäsche",
+                          "def":  "laundry, washing"
+                      },
+                      {
+                          "term":  "der Witz",
+                          "def":  "joke"
+                      },
+                      {
+                          "term":  "die Zukunft",
+                          "def":  "future"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 6 - Verbs",
+        "desc":  "Verbs and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "abtrocknen",
+                          "def":  "to dry (the dishes)"
+                      },
+                      {
+                          "term":  "abwaschen",
+                          "def":  "to wash up"
+                      },
+                      {
+                          "term":  "anziehen",
+                          "def":  "to put on (clothes)"
+                      },
+                      {
+                          "term":  "aufpassen",
+                          "def":  "to pay attention, to look after"
+                      },
+                      {
+                          "term":  "aufräumen",
+                          "def":  "to tidy up"
+                      },
+                      {
+                          "term":  "aufstehen",
+                          "def":  "to get up, to stand up"
+                      },
+                      {
+                          "term":  "ausmachen",
+                          "def":  "to turn off"
+                      },
+                      {
+                          "term":  "auspacken",
+                          "def":  "to unpack"
+                      },
+                      {
+                          "term":  "aussehen",
+                          "def":  "to look (like), to appear"
+                      },
+                      {
+                          "term":  "sich beeilen",
+                          "def":  "to hurry"
+                      },
+                      {
+                          "term":  "duschen",
+                          "def":  "to take a shower"
+                      },
+                      {
+                          "term":  "einpacken",
+                          "def":  "to pack; to wrap"
+                      },
+                      {
+                          "term":  "entscheiden",
+                          "def":  "to decide"
+                      },
+                      {
+                          "term":  "feiern",
+                          "def":  "to celebrate"
+                      },
+                      {
+                          "term":  "sich freuen (über)",
+                          "def":  "to be happy (about)"
+                      },
+                      {
+                          "term":  "hängen",
+                          "def":  "to hang"
+                      },
+                      {
+                          "term":  "hassen",
+                          "def":  "to hate"
+                      },
+                      {
+                          "term":  "kochen",
+                          "def":  "to cook"
+                      },
+                      {
+                          "term":  "korrigieren",
+                          "def":  "to correct"
+                      },
+                      {
+                          "term":  "laufen",
+                          "def":  "to run; to walk"
+                      },
+                      {
+                          "term":  "legen",
+                          "def":  "to lay, to put (lying flat)"
+                      },
+                      {
+                          "term":  "liegen",
+                          "def":  "to lie, to be lying"
+                      },
+                      {
+                          "term":  "mitgehen",
+                          "def":  "to go along"
+                      },
+                      {
+                          "term":  "mitnehmen",
+                          "def":  "to take along"
+                      },
+                      {
+                          "term":  "mögen",
+                          "def":  "to like"
+                      },
+                      {
+                          "term":  "putzen",
+                          "def":  "to clean"
+                      },
+                      {
+                          "term":  "riechen",
+                          "def":  "to smell"
+                      },
+                      {
+                          "term":  "scheinen",
+                          "def":  "to shine; to seem"
+                      },
+                      {
+                          "term":  "schlafen",
+                          "def":  "to sleep"
+                      },
+                      {
+                          "term":  "schlagen",
+                          "def":  "to hit, to strike"
+                      },
+                      {
+                          "term":  "sich setzen",
+                          "def":  "to sit down"
+                      },
+                      {
+                          "term":  "sitzen",
+                          "def":  "to sit, to be sitting"
+                      },
+                      {
+                          "term":  "spülen",
+                          "def":  "to rinse; to do the dishes"
+                      },
+                      {
+                          "term":  "stehen",
+                          "def":  "to stand"
+                      },
+                      {
+                          "term":  "stellen",
+                          "def":  "to put (standing upright)"
+                      },
+                      {
+                          "term":  "stinken",
+                          "def":  "to stink"
+                      },
+                      {
+                          "term":  "streiten",
+                          "def":  "to argue, to fight"
+                      },
+                      {
+                          "term":  "tragen",
+                          "def":  "to wear, to carry"
+                      },
+                      {
+                          "term":  "unterstützen",
+                          "def":  "to support"
+                      },
+                      {
+                          "term":  "sich verabschieden",
+                          "def":  "to say goodbye"
+                      },
+                      {
+                          "term":  "vergessen",
+                          "def":  "to forget"
+                      },
+                      {
+                          "term":  "versuchen",
+                          "def":  "to try, to attempt"
+                      },
+                      {
+                          "term":  "sich etwas vorstellen",
+                          "def":  "to imagine something"
+                      },
+                      {
+                          "term":  "waschen",
+                          "def":  "to wash"
+                      },
+                      {
+                          "term":  "zuhören",
+                          "def":  "to listen"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 6 - Adjectives",
+        "desc":  "Adjectives and their English meaning",
+        "cards":  [
+                      {
+                          "term":  "aktiv",
+                          "def":  "active"
+                      },
+                      {
+                          "term":  "anstrengend",
+                          "def":  "exhausting, tiring"
+                      },
+                      {
+                          "term":  "blond",
+                          "def":  "blond"
+                      },
+                      {
+                          "term":  "ehrlich",
+                          "def":  "honest"
+                      },
+                      {
+                          "term":  "einsam",
+                          "def":  "lonely"
+                      },
+                      {
+                          "term":  "fertig",
+                          "def":  "finished, ready"
+                      },
+                      {
+                          "term":  "glücklich",
+                          "def":  "happy"
+                      },
+                      {
+                          "term":  "grün",
+                          "def":  "green"
+                      },
+                      {
+                          "term":  "müde",
+                          "def":  "tired, sleepy"
+                      },
+                      {
+                          "term":  "nass",
+                          "def":  "wet"
+                      },
+                      {
+                          "term":  "normal",
+                          "def":  "normal"
+                      },
+                      {
+                          "term":  "pünktlich",
+                          "def":  "punctual, on time"
+                      },
+                      {
+                          "term":  "schlimm",
+                          "def":  "bad, terrible"
+                      },
+                      {
+                          "term":  "wach",
+                          "def":  "awake"
+                      }
+                  ]
+    },
+    {
+        "title":  "A1 Lesson 6 - Other words",
+        "desc":  "Small everyday words, question words and phrases",
+        "cards":  [
+                      {
+                          "term":  "anders",
+                          "def":  "different; differently"
+                      },
+                      {
+                          "term":  "beide",
+                          "def":  "both"
+                      },
+                      {
+                          "term":  "besonders",
+                          "def":  "especially, particularly"
+                      },
+                      {
+                          "term":  "erst einmal",
+                          "def":  "first of all, for a start"
+                      },
+                      {
+                          "term":  "früher",
+                          "def":  "earlier; in the past, formerly"
+                      },
+                      {
+                          "term":  "gleichzeitig",
+                          "def":  "at the same time"
+                      },
+                      {
+                          "term":  "Hals- und Beinbruch!",
+                          "def":  "Good luck! (Break a leg!)"
+                      },
+                      {
+                          "term":  "hinter",
+                          "def":  "behind"
+                      },
+                      {
+                          "term":  "irgendwas",
+                          "def":  "something, anything"
+                      },
+                      {
+                          "term":  "(etwas) satthaben",
+                          "def":  "to be fed up (with something)"
+                      },
+                      {
+                          "term":  "trotzdem",
+                          "def":  "anyway, nevertheless"
+                      },
+                      {
+                          "term":  "unter",
+                          "def":  "under, below"
+                      }
+                  ]
+    }
+]

@@ -1,0 +1,15 @@
+# Build output
+android/bin/
+android/obj/
+*.user
+.vs/
+
+# Signing secrets: never commit these
+android/signing.props
+*.keystore
+*.jks
+
+# Locally built packages (the published APK lives in docs/downloads/)
+*.apk
+!docs/downloads/*.apk
+*.aab
