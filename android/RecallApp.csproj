@@ -8,8 +8,8 @@
     <RootNamespace>RecallApp</RootNamespace>
     <ApplicationId>com.recall.study</ApplicationId>
     <ApplicationTitle>Einfuck</ApplicationTitle>
-    <ApplicationVersion>8</ApplicationVersion>
-    <ApplicationDisplayVersion>1.7</ApplicationDisplayVersion>
+    <ApplicationVersion>9</ApplicationVersion>
+    <ApplicationDisplayVersion>1.8</ApplicationDisplayVersion>
     <!-- One installable .apk that runs on phones and tablets -->
     <AndroidPackageFormat>apk</AndroidPackageFormat>
     <TrimMode>full</TrimMode>
