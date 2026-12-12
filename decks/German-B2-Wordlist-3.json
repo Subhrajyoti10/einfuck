@@ -1,0 +1,950 @@
+[
+ {
+  "title": "B2 Wordlist 3 · Ke–Sa - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Keramik",
+    "def": "die, -en"
+   },
+   {
+    "term": "Kernzeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Kirchensteuer",
+    "def": "die, -n"
+   },
+   {
+    "term": "Komma",
+    "def": "das, -s"
+   },
+   {
+    "term": "Konfession",
+    "def": "die, -en"
+   },
+   {
+    "term": "Konsequenzen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Krankenschein",
+    "def": "der, -e"
+   },
+   {
+    "term": "Kündigungsfrist",
+    "def": "die, -en"
+   },
+   {
+    "term": "Labor",
+    "def": "das, -s"
+   },
+   {
+    "term": "Lebensgefahr",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Lebensmittelbranche",
+    "def": "die, -n"
+   },
+   {
+    "term": "Lehrgang",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Leinwand",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Leistungsschau",
+    "def": "die, -en"
+   },
+   {
+    "term": "Liefer- und Zahlungsbedingungen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Lieferkosten",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Logo",
+    "def": "das, -s"
+   },
+   {
+    "term": "Lohnfortzahlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Lohnsteuer",
+    "def": "die, -n"
+   },
+   {
+    "term": "Mädchenname",
+    "def": "der, -n"
+   },
+   {
+    "term": "Mailing",
+    "def": "das, -s"
+   },
+   {
+    "term": "Malerbetrieb",
+    "def": "der, -e"
+   },
+   {
+    "term": "Maßnahme",
+    "def": "die, -n"
+   },
+   {
+    "term": "Marketingabteilung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Master",
+    "def": "der, -"
+   },
+   {
+    "term": "Meeting",
+    "def": "das, -s"
+   },
+   {
+    "term": "Meisterprüfung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Mengenrabatt",
+    "def": "der, -e"
+   },
+   {
+    "term": "Metallindustrie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Metzgerei",
+    "def": "die, -en"
+   },
+   {
+    "term": "Mietauto",
+    "def": "das, -s"
+   },
+   {
+    "term": "Minijob",
+    "def": "der, -s"
+   },
+   {
+    "term": "MINT-Beruf",
+    "def": "der, -e"
+   },
+   {
+    "term": "Mitarbeiterbesprechung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Mittlere Reife",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Moderationskarten",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Moderationskoffer",
+    "def": "der, -"
+   },
+   {
+    "term": "Nachfolger",
+    "def": "der, -"
+   },
+   {
+    "term": "Nachfolgerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Näher",
+    "def": "der, -"
+   },
+   {
+    "term": "Näherin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Nebentätigkeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Nettopreis",
+    "def": "der, -e"
+   },
+   {
+    "term": "Nettoverdienst",
+    "def": "der, -e"
+   },
+   {
+    "term": "Netzwerkanschluss",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Neukunde",
+    "def": "der, -n"
+   },
+   {
+    "term": "Neukundengewinnung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Norm",
+    "def": "die, -en"
+   },
+   {
+    "term": "Not",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Online-Bezahldienst",
+    "def": "der, -e"
+   },
+   {
+    "term": "Päckchen",
+    "def": "das, -"
+   },
+   {
+    "term": "Parkmöglichkeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Parkuhr",
+    "def": "die, -en"
+   },
+   {
+    "term": "Personalchef",
+    "def": "der, -s"
+   },
+   {
+    "term": "Pflegeversicherung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Pharmaindustrie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Pinnwand",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Platzwunde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Postfach",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Preisangabe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Preisnachlass",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Projektvorstellung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Prospektständer",
+    "def": "der, -"
+   },
+   {
+    "term": "Putzlappen",
+    "def": "der, -"
+   },
+   {
+    "term": "QR-Code",
+    "def": "der, -s"
+   },
+   {
+    "term": "Qualitätsmanagementsystem",
+    "def": "das, -e"
+   },
+   {
+    "term": "Qualitätssicherung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Quartal",
+    "def": "das, -e"
+   },
+   {
+    "term": "Quartalsaufstellung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Querstraße",
+    "def": "die, -n"
+   },
+   {
+    "term": "Quote",
+    "def": "die, -n"
+   },
+   {
+    "term": "Ratenzahlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Rechtsanwalt",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Rentenversicherung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Rettungsweg",
+    "def": "der, -e"
+   },
+   {
+    "term": "Rhythmus",
+    "def": "der, Rhythmen"
+   },
+   {
+    "term": "Richtlinien",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Rückblick",
+    "def": "der, -e"
+   },
+   {
+    "term": "Rutschgefahr",
+    "def": "die (singular only)"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 3 · Ke–Sa - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "die Keramik",
+    "def": "ceramics"
+   },
+   {
+    "term": "die Kernzeit",
+    "def": "core time"
+   },
+   {
+    "term": "die Kirchensteuer",
+    "def": "church tax"
+   },
+   {
+    "term": "das Komma",
+    "def": "comma"
+   },
+   {
+    "term": "die Konfession",
+    "def": "religious denomination"
+   },
+   {
+    "term": "die Konsequenzen",
+    "def": "consequences"
+   },
+   {
+    "term": "der Krankenschein",
+    "def": "health insurance certificate"
+   },
+   {
+    "term": "die Kündigungsfrist",
+    "def": "period of notice"
+   },
+   {
+    "term": "das Labor",
+    "def": "laboratory"
+   },
+   {
+    "term": "die Lebensgefahr",
+    "def": "mortal danger"
+   },
+   {
+    "term": "die Lebensmittelbranche",
+    "def": "food industry"
+   },
+   {
+    "term": "der Lehrgang",
+    "def": "course"
+   },
+   {
+    "term": "die Leinwand",
+    "def": "screen, canvas"
+   },
+   {
+    "term": "die Leistungsschau",
+    "def": "trade show"
+   },
+   {
+    "term": "die Liefer- und Zahlungsbedingungen",
+    "def": "terms of delivery and payment"
+   },
+   {
+    "term": "die Lieferkosten",
+    "def": "delivery costs"
+   },
+   {
+    "term": "das Logo",
+    "def": "logo"
+   },
+   {
+    "term": "die Lohnfortzahlung",
+    "def": "continued payment of wages (sick pay)"
+   },
+   {
+    "term": "die Lohnsteuer",
+    "def": "income tax"
+   },
+   {
+    "term": "der Mädchenname",
+    "def": "maiden name"
+   },
+   {
+    "term": "das Mailing",
+    "def": "mailing"
+   },
+   {
+    "term": "der Malerbetrieb",
+    "def": "painting and decorating firm"
+   },
+   {
+    "term": "die Maßnahme",
+    "def": "measure"
+   },
+   {
+    "term": "die Marketingabteilung",
+    "def": "marketing department"
+   },
+   {
+    "term": "der Master",
+    "def": "master's degree"
+   },
+   {
+    "term": "das Meeting",
+    "def": "meeting"
+   },
+   {
+    "term": "die Meisterprüfung",
+    "def": "master craftsman's examination"
+   },
+   {
+    "term": "der Mengenrabatt",
+    "def": "bulk discount"
+   },
+   {
+    "term": "die Metallindustrie",
+    "def": "metal industry"
+   },
+   {
+    "term": "die Metzgerei",
+    "def": "butcher's shop"
+   },
+   {
+    "term": "das Mietauto",
+    "def": "hire car"
+   },
+   {
+    "term": "der Minijob",
+    "def": "mini-job"
+   },
+   {
+    "term": "der MINT-Beruf",
+    "def": "STEM profession"
+   },
+   {
+    "term": "die Mitarbeiterbesprechung",
+    "def": "staff meeting"
+   },
+   {
+    "term": "die Mittlere Reife",
+    "def": "secondary school leaving certificate"
+   },
+   {
+    "term": "die Moderationskarten",
+    "def": "presentation cards"
+   },
+   {
+    "term": "der Moderationskoffer",
+    "def": "presentation kit"
+   },
+   {
+    "term": "der Nachfolger",
+    "def": "successor"
+   },
+   {
+    "term": "die Nachfolgerin",
+    "def": "successor (female)"
+   },
+   {
+    "term": "der Näher",
+    "def": "tailor"
+   },
+   {
+    "term": "die Näherin",
+    "def": "seamstress"
+   },
+   {
+    "term": "die Nebentätigkeit",
+    "def": "second job"
+   },
+   {
+    "term": "der Nettopreis",
+    "def": "net price"
+   },
+   {
+    "term": "der Nettoverdienst",
+    "def": "net earnings"
+   },
+   {
+    "term": "der Netzwerkanschluss",
+    "def": "network connection"
+   },
+   {
+    "term": "der Neukunde",
+    "def": "new customer"
+   },
+   {
+    "term": "die Neukundengewinnung",
+    "def": "new customer acquisition"
+   },
+   {
+    "term": "die Norm",
+    "def": "standard, norm"
+   },
+   {
+    "term": "die Not",
+    "def": "need, hardship"
+   },
+   {
+    "term": "der Online-Bezahldienst",
+    "def": "online payment service"
+   },
+   {
+    "term": "das Päckchen",
+    "def": "small parcel"
+   },
+   {
+    "term": "die Parkmöglichkeit",
+    "def": "parking facility"
+   },
+   {
+    "term": "die Parkuhr",
+    "def": "parking meter"
+   },
+   {
+    "term": "der Personalchef",
+    "def": "head of personnel"
+   },
+   {
+    "term": "die Pflegeversicherung",
+    "def": "long-term care insurance"
+   },
+   {
+    "term": "die Pharmaindustrie",
+    "def": "pharmaceutical industry"
+   },
+   {
+    "term": "die Pinnwand",
+    "def": "pinboard"
+   },
+   {
+    "term": "die Platzwunde",
+    "def": "laceration, cut"
+   },
+   {
+    "term": "das Postfach",
+    "def": "PO box, mailbox"
+   },
+   {
+    "term": "die Preisangabe",
+    "def": "price quotation"
+   },
+   {
+    "term": "der Preisnachlass",
+    "def": "price reduction"
+   },
+   {
+    "term": "die Projektvorstellung",
+    "def": "project presentation"
+   },
+   {
+    "term": "der Prospektständer",
+    "def": "brochure stand"
+   },
+   {
+    "term": "der Putzlappen",
+    "def": "cleaning cloth"
+   },
+   {
+    "term": "der QR-Code",
+    "def": "QR code"
+   },
+   {
+    "term": "das Qualitätsmanagementsystem",
+    "def": "quality management system"
+   },
+   {
+    "term": "die Qualitätssicherung",
+    "def": "quality assurance"
+   },
+   {
+    "term": "das Quartal",
+    "def": "quarter (of a year)"
+   },
+   {
+    "term": "die Quartalsaufstellung",
+    "def": "quarterly statement"
+   },
+   {
+    "term": "die Querstraße",
+    "def": "side street"
+   },
+   {
+    "term": "die Quote",
+    "def": "quota, rate"
+   },
+   {
+    "term": "die Ratenzahlung",
+    "def": "payment by instalments"
+   },
+   {
+    "term": "der Rechtsanwalt",
+    "def": "lawyer"
+   },
+   {
+    "term": "die Rentenversicherung",
+    "def": "pension insurance"
+   },
+   {
+    "term": "der Rettungsweg",
+    "def": "emergency route"
+   },
+   {
+    "term": "der Rhythmus",
+    "def": "rhythm"
+   },
+   {
+    "term": "die Richtlinien",
+    "def": "guidelines"
+   },
+   {
+    "term": "der Rückblick",
+    "def": "review, look back"
+   },
+   {
+    "term": "die Rutschgefahr",
+    "def": "danger of slipping"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 3 · Ke–Sa - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "sich krankmelden",
+    "def": "to call in sick"
+   },
+   {
+    "term": "krankschreiben",
+    "def": "to sign someone off sick"
+   },
+   {
+    "term": "missverstehen",
+    "def": "to misunderstand"
+   },
+   {
+    "term": "nachholen",
+    "def": "to make up for, to catch up on"
+   },
+   {
+    "term": "nachvollziehen",
+    "def": "to understand, to follow"
+   },
+   {
+    "term": "navigieren",
+    "def": "to navigate"
+   },
+   {
+    "term": "nützen",
+    "def": "to be of use"
+   },
+   {
+    "term": "protokollieren",
+    "def": "to record, to take minutes"
+   },
+   {
+    "term": "richten",
+    "def": "to direct, to prepare"
+   },
+   {
+    "term": "rühren",
+    "def": "to stir"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 3 · Ke–Sa - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "lernbereit",
+    "def": "willing to learn"
+   },
+   {
+    "term": "organisiert",
+    "def": "organised"
+   },
+   {
+    "term": "örtlich",
+    "def": "local"
+   },
+   {
+    "term": "pensioniert",
+    "def": "retired"
+   },
+   {
+    "term": "reibungslos",
+    "def": "smooth"
+   },
+   {
+    "term": "reif",
+    "def": "ripe, mature"
+   },
+   {
+    "term": "respektlos",
+    "def": "disrespectful"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 3 · Ke–Sa - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "mehr als",
+    "def": "more than"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 3 · Ke–Sa - Phrases",
+  "desc": "Useful expressions",
+  "cards": [
+   {
+    "term": "einen Konflikt lösen",
+    "def": "to resolve a conflict"
+   },
+   {
+    "term": "das konstruktive Streitgespräch",
+    "def": "constructive debate"
+   },
+   {
+    "term": "den Kunden zur Kasse begleiten",
+    "def": "to accompany the customer to the till"
+   },
+   {
+    "term": "eine kurze Rückmeldung geben",
+    "def": "to give brief feedback"
+   },
+   {
+    "term": "den Laptop herunterfahren",
+    "def": "to shut down the laptop"
+   },
+   {
+    "term": "einen Liefertermin abklären",
+    "def": "to clarify a delivery date"
+   },
+   {
+    "term": "eine Lösung finden",
+    "def": "to find a solution"
+   },
+   {
+    "term": "ein Meeting abhalten",
+    "def": "to hold a meeting"
+   },
+   {
+    "term": "die Meisterprüfung machen",
+    "def": "to take the master craftsman's exam"
+   },
+   {
+    "term": "das mittelständische Unternehmen",
+    "def": "medium-sized company"
+   },
+   {
+    "term": "die monotone Aufgabe",
+    "def": "monotonous task"
+   },
+   {
+    "term": "die Motivation steigern",
+    "def": "to increase motivation"
+   },
+   {
+    "term": "nach dem aktuellen Stand fragen",
+    "def": "to ask about the current status"
+   },
+   {
+    "term": "sich nach dem Stand der Dinge erkundigen",
+    "def": "to ask how things stand"
+   },
+   {
+    "term": "sich nach den Bedürfnissen der Kunden richten",
+    "def": "to meet customers' needs"
+   },
+   {
+    "term": "eine Nachricht hinterlassen",
+    "def": "to leave a message"
+   },
+   {
+    "term": "der Nachweis über Deutschkenntnisse",
+    "def": "proof of German language skills"
+   },
+   {
+    "term": "nicht den Angaben entsprechen",
+    "def": "not to match the information given"
+   },
+   {
+    "term": "jemanden nicht weiterempfehlen",
+    "def": "not to recommend someone"
+   },
+   {
+    "term": "nichts Unüberlegtes tun",
+    "def": "to do nothing rash"
+   },
+   {
+    "term": "nichts zu verschenken haben",
+    "def": "to have nothing to spare"
+   },
+   {
+    "term": "Notizen machen",
+    "def": "to take notes"
+   },
+   {
+    "term": "eine offene Frage klären",
+    "def": "to clarify an open question"
+   },
+   {
+    "term": "der öffentliche Dienst",
+    "def": "the public service"
+   },
+   {
+    "term": "ohne Voranmeldung",
+    "def": "without an appointment"
+   },
+   {
+    "term": "die Papiere dabeihaben",
+    "def": "to have one's papers with one"
+   },
+   {
+    "term": "per Du / Sie sein",
+    "def": "to be on first-name / formal terms"
+   },
+   {
+    "term": "per Lastschrift",
+    "def": "by direct debit"
+   },
+   {
+    "term": "per Überweisung",
+    "def": "by bank transfer"
+   },
+   {
+    "term": "persönlich vorbeikommen",
+    "def": "to come by in person"
+   },
+   {
+    "term": "die persönlichen Daten",
+    "def": "personal data"
+   },
+   {
+    "term": "Pflicht sein",
+    "def": "to be compulsory"
+   },
+   {
+    "term": "sich eine praktische Lösung ausdenken",
+    "def": "to come up with a practical solution"
+   },
+   {
+    "term": "Präsenz zeigen",
+    "def": "to make one's presence felt"
+   },
+   {
+    "term": "eine Preisliste beilegen",
+    "def": "to enclose a price list"
+   },
+   {
+    "term": "Priorität haben",
+    "def": "to have priority"
+   },
+   {
+    "term": "einen Probedurchlauf machen",
+    "def": "to do a test run"
+   },
+   {
+    "term": "die Produkte kontinuierlich verbessern",
+    "def": "to continuously improve products"
+   },
+   {
+    "term": "Produkte präsentieren",
+    "def": "to present products"
+   },
+   {
+    "term": "die provisorische Füllung",
+    "def": "temporary filling"
+   },
+   {
+    "term": "Prozesse definieren",
+    "def": "to define processes"
+   },
+   {
+    "term": "Prozesse schriftlich festhalten",
+    "def": "to record processes in writing"
+   },
+   {
+    "term": "die Qualität sicherstellen",
+    "def": "to ensure quality"
+   },
+   {
+    "term": "Quittungen aufheben",
+    "def": "to keep receipts"
+   },
+   {
+    "term": "eine Rechnung begleichen",
+    "def": "to pay an invoice"
+   },
+   {
+    "term": "recht bekommen",
+    "def": "to be proved right"
+   },
+   {
+    "term": "rechtzeitig Bescheid geben",
+    "def": "to let someone know in good time"
+   },
+   {
+    "term": "die regelmäßige wöchentliche Arbeitszeit",
+    "def": "regular weekly working hours"
+   },
+   {
+    "term": "den Rettungsdienst anrufen",
+    "def": "to call the emergency services"
+   },
+   {
+    "term": "Rückfragen stellen",
+    "def": "to ask questions"
+   },
+   {
+    "term": "Sachen abarbeiten",
+    "def": "to work through tasks"
+   },
+   {
+    "term": "sachlich bleiben",
+    "def": "to stay objective"
+   }
+  ]
+ }
+]

@@ -1,0 +1,930 @@
+[
+ {
+  "title": "B2 Wordlist 4 · Sa–Zu - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Sanitäter",
+    "def": "der, -"
+   },
+   {
+    "term": "Schichtdienst",
+    "def": "der, -e"
+   },
+   {
+    "term": "Schreibtisch",
+    "def": "der, -e"
+   },
+   {
+    "term": "Schulbildung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Schutzausrüstung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Schutzbrille",
+    "def": "die, -n"
+   },
+   {
+    "term": "Schutzhelm",
+    "def": "der, -e"
+   },
+   {
+    "term": "Schwäche",
+    "def": "die, -n"
+   },
+   {
+    "term": "Schwerbehinderte",
+    "def": "der/die, -n"
+   },
+   {
+    "term": "Schwindel",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Servicekraft",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Sicherheitsbedenken",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Sitzung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Skonto",
+    "def": "das, -s"
+   },
+   {
+    "term": "Solidaritätszuschlag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Sonderwunsch",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Sozialamt",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Sozialhilfe",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Sozialleistungen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Sperrzeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Spezialisierung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Sprachkenntnisse",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Standort",
+    "def": "der, -e"
+   },
+   {
+    "term": "Stärke",
+    "def": "die, -n"
+   },
+   {
+    "term": "Start-up-Unternehmen",
+    "def": "das, -"
+   },
+   {
+    "term": "Steuerklasse",
+    "def": "die, -n"
+   },
+   {
+    "term": "Streitgespräch",
+    "def": "das, -e"
+   },
+   {
+    "term": "Stromschlag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "40-Stunden-Woche",
+    "def": "die, -n"
+   },
+   {
+    "term": "Sturzgefahr",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Tagesmutter",
+    "def": "die, ¨"
+   },
+   {
+    "term": "Tagesordnungspunkt (TOP)",
+    "def": "der, -e"
+   },
+   {
+    "term": "Tagungshotel",
+    "def": "das, -s"
+   },
+   {
+    "term": "Tagungsraum",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Tarif",
+    "def": "der, -e"
+   },
+   {
+    "term": "Teambesprechung",
+    "def": "die, -en"
+   },
+   {
+    "term": "To-do-Liste",
+    "def": "die, -n"
+   },
+   {
+    "term": "Top",
+    "def": "das, -s"
+   },
+   {
+    "term": "Touchscreen",
+    "def": "der, -s"
+   },
+   {
+    "term": "Trauung",
+    "def": "die, -en"
+   },
+   {
+    "term": "USB-Anschluss",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Veranstalter",
+    "def": "der, -"
+   },
+   {
+    "term": "Verbesserungsvorschlag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Verdienst",
+    "def": "der, -e"
+   },
+   {
+    "term": "Verfallsdatum",
+    "def": "das, Verfallsdaten"
+   },
+   {
+    "term": "Verhandlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Verlaufsprotokoll",
+    "def": "das, -e"
+   },
+   {
+    "term": "Vermittler",
+    "def": "der, -"
+   },
+   {
+    "term": "Versandhandel",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Verschwiegenheitspflicht",
+    "def": "die, -en"
+   },
+   {
+    "term": "Vertriebskenntnisse",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Vorarbeiter",
+    "def": "der, -"
+   },
+   {
+    "term": "Vorauszahlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Vorbesprechung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Vorfall",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Vorgehen",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Vorspeise",
+    "def": "die, -n"
+   },
+   {
+    "term": "Wartung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Waschbecken",
+    "def": "das, -"
+   },
+   {
+    "term": "Wechselschicht",
+    "def": "die, -en"
+   },
+   {
+    "term": "Weltmeister",
+    "def": "der, -"
+   },
+   {
+    "term": "Werbegeschenk",
+    "def": "das, -e"
+   },
+   {
+    "term": "Werkvertrag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Wettbewerber",
+    "def": "der, -"
+   },
+   {
+    "term": "Whiteboard",
+    "def": "das, -s"
+   },
+   {
+    "term": "Wohngeld",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Wohnungsamt",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Wunschberuf",
+    "def": "der, -e"
+   },
+   {
+    "term": "Zahlungserinnerung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Zeitarbeit",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Zimmerkategorie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Zimmerservice",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Zugangsvoraussetzung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Zulassung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Zusage",
+    "def": "die, -n"
+   },
+   {
+    "term": "Zuwanderer",
+    "def": "der, -"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 4 · Sa–Zu - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "der Sanitäter",
+    "def": "paramedic"
+   },
+   {
+    "term": "der Schichtdienst",
+    "def": "shift work"
+   },
+   {
+    "term": "der Schreibtisch",
+    "def": "desk"
+   },
+   {
+    "term": "die Schulbildung",
+    "def": "school education"
+   },
+   {
+    "term": "die Schutzausrüstung",
+    "def": "protective equipment"
+   },
+   {
+    "term": "die Schutzbrille",
+    "def": "safety goggles"
+   },
+   {
+    "term": "der Schutzhelm",
+    "def": "hard hat"
+   },
+   {
+    "term": "die Schwäche",
+    "def": "weakness"
+   },
+   {
+    "term": "der/die Schwerbehinderte",
+    "def": "severely disabled person"
+   },
+   {
+    "term": "der Schwindel",
+    "def": "dizziness"
+   },
+   {
+    "term": "die Servicekraft",
+    "def": "service employee"
+   },
+   {
+    "term": "die Sicherheitsbedenken",
+    "def": "security concerns"
+   },
+   {
+    "term": "die Sitzung",
+    "def": "meeting"
+   },
+   {
+    "term": "das Skonto",
+    "def": "early payment discount"
+   },
+   {
+    "term": "der Solidaritätszuschlag",
+    "def": "solidarity surcharge"
+   },
+   {
+    "term": "der Sonderwunsch",
+    "def": "special request"
+   },
+   {
+    "term": "das Sozialamt",
+    "def": "social security office"
+   },
+   {
+    "term": "die Sozialhilfe",
+    "def": "social welfare"
+   },
+   {
+    "term": "die Sozialleistungen",
+    "def": "social benefits"
+   },
+   {
+    "term": "die Sperrzeit",
+    "def": "blocking period"
+   },
+   {
+    "term": "die Spezialisierung",
+    "def": "specialisation"
+   },
+   {
+    "term": "die Sprachkenntnisse",
+    "def": "language skills"
+   },
+   {
+    "term": "der Standort",
+    "def": "location"
+   },
+   {
+    "term": "die Stärke",
+    "def": "strength"
+   },
+   {
+    "term": "das Start-up-Unternehmen",
+    "def": "start-up company"
+   },
+   {
+    "term": "die Steuerklasse",
+    "def": "tax bracket"
+   },
+   {
+    "term": "das Streitgespräch",
+    "def": "debate"
+   },
+   {
+    "term": "der Stromschlag",
+    "def": "electric shock"
+   },
+   {
+    "term": "die 40-Stunden-Woche",
+    "def": "40-hour week"
+   },
+   {
+    "term": "die Sturzgefahr",
+    "def": "risk of falling"
+   },
+   {
+    "term": "die Tagesmutter",
+    "def": "childminder"
+   },
+   {
+    "term": "der Tagesordnungspunkt (TOP)",
+    "def": "agenda item"
+   },
+   {
+    "term": "das Tagungshotel",
+    "def": "conference hotel"
+   },
+   {
+    "term": "der Tagungsraum",
+    "def": "conference room"
+   },
+   {
+    "term": "der Tarif",
+    "def": "rate, tariff"
+   },
+   {
+    "term": "die Teambesprechung",
+    "def": "team meeting"
+   },
+   {
+    "term": "die To-do-Liste",
+    "def": "to-do list"
+   },
+   {
+    "term": "das Top",
+    "def": "top"
+   },
+   {
+    "term": "der Touchscreen",
+    "def": "touchscreen"
+   },
+   {
+    "term": "die Trauung",
+    "def": "wedding ceremony"
+   },
+   {
+    "term": "der USB-Anschluss",
+    "def": "USB port"
+   },
+   {
+    "term": "der Veranstalter",
+    "def": "organiser"
+   },
+   {
+    "term": "der Verbesserungsvorschlag",
+    "def": "suggestion for improvement"
+   },
+   {
+    "term": "der Verdienst",
+    "def": "earnings"
+   },
+   {
+    "term": "das Verfallsdatum",
+    "def": "expiry date"
+   },
+   {
+    "term": "die Verhandlung",
+    "def": "negotiation"
+   },
+   {
+    "term": "das Verlaufsprotokoll",
+    "def": "progress log"
+   },
+   {
+    "term": "der Vermittler",
+    "def": "agent, mediator"
+   },
+   {
+    "term": "der Versandhandel",
+    "def": "mail-order business"
+   },
+   {
+    "term": "die Verschwiegenheitspflicht",
+    "def": "duty of confidentiality"
+   },
+   {
+    "term": "die Vertriebskenntnisse",
+    "def": "sales knowledge"
+   },
+   {
+    "term": "der Vorarbeiter",
+    "def": "foreman"
+   },
+   {
+    "term": "die Vorauszahlung",
+    "def": "advance payment"
+   },
+   {
+    "term": "die Vorbesprechung",
+    "def": "preliminary meeting"
+   },
+   {
+    "term": "der Vorfall",
+    "def": "incident"
+   },
+   {
+    "term": "das Vorgehen",
+    "def": "procedure"
+   },
+   {
+    "term": "die Vorspeise",
+    "def": "starter"
+   },
+   {
+    "term": "die Wartung",
+    "def": "maintenance"
+   },
+   {
+    "term": "das Waschbecken",
+    "def": "washbasin"
+   },
+   {
+    "term": "die Wechselschicht",
+    "def": "rotating shift"
+   },
+   {
+    "term": "der Weltmeister",
+    "def": "world champion"
+   },
+   {
+    "term": "das Werbegeschenk",
+    "def": "promotional gift"
+   },
+   {
+    "term": "der Werkvertrag",
+    "def": "contract for work"
+   },
+   {
+    "term": "der Wettbewerber",
+    "def": "competitor"
+   },
+   {
+    "term": "das Whiteboard",
+    "def": "whiteboard"
+   },
+   {
+    "term": "das Wohngeld",
+    "def": "housing benefit"
+   },
+   {
+    "term": "das Wohnungsamt",
+    "def": "housing office"
+   },
+   {
+    "term": "der Wunschberuf",
+    "def": "dream profession"
+   },
+   {
+    "term": "die Zahlungserinnerung",
+    "def": "payment reminder"
+   },
+   {
+    "term": "die Zeitarbeit",
+    "def": "temporary work"
+   },
+   {
+    "term": "die Zimmerkategorie",
+    "def": "room category"
+   },
+   {
+    "term": "der Zimmerservice",
+    "def": "room service"
+   },
+   {
+    "term": "die Zugangsvoraussetzung",
+    "def": "admission requirement"
+   },
+   {
+    "term": "die Zulassung",
+    "def": "admission, registration"
+   },
+   {
+    "term": "die Zusage",
+    "def": "acceptance, commitment"
+   },
+   {
+    "term": "der Zuwanderer",
+    "def": "immigrant"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 4 · Sa–Zu - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "sich selbstständig machen",
+    "def": "to become self-employed"
+   },
+   {
+    "term": "verallgemeinern",
+    "def": "to generalise"
+   },
+   {
+    "term": "sich verlassen auf",
+    "def": "to rely on"
+   },
+   {
+    "term": "verleihen",
+    "def": "to lend, to award"
+   },
+   {
+    "term": "sich vornehmen",
+    "def": "to plan, to resolve"
+   },
+   {
+    "term": "sich weiterbilden",
+    "def": "to undergo further training"
+   },
+   {
+    "term": "weitergeben",
+    "def": "to pass on"
+   },
+   {
+    "term": "wiedergutmachen",
+    "def": "to make up for"
+   },
+   {
+    "term": "zoomen",
+    "def": "to zoom"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 4 · Sa–Zu - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "selbstbewusst",
+    "def": "self-confident"
+   },
+   {
+    "term": "sonstig",
+    "def": "other"
+   },
+   {
+    "term": "staatlich",
+    "def": "state, public"
+   },
+   {
+    "term": "still",
+    "def": "quiet, still"
+   },
+   {
+    "term": "teamfähig",
+    "def": "able to work in a team"
+   },
+   {
+    "term": "ungerecht",
+    "def": "unfair"
+   },
+   {
+    "term": "verantwortungsbewusst",
+    "def": "responsible"
+   },
+   {
+    "term": "verfügbar",
+    "def": "available"
+   },
+   {
+    "term": "verhandlungssicher",
+    "def": "business fluent"
+   },
+   {
+    "term": "vorige",
+    "def": "previous"
+   },
+   {
+    "term": "wettbewerbsfähig",
+    "def": "competitive"
+   },
+   {
+    "term": "zukunftsorientiert",
+    "def": "future-oriented"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 4 · Sa–Zu - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "teilweise",
+    "def": "partly"
+   },
+   {
+    "term": "weniger als",
+    "def": "less than, fewer than"
+   },
+   {
+    "term": "wie viel / wie viele",
+    "def": "how much / how many"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 4 · Sa–Zu - Phrases",
+  "desc": "Useful expressions",
+  "cards": [
+   {
+    "term": "schlecht gelaunt sein",
+    "def": "to be in a bad mood"
+   },
+   {
+    "term": "Schmerzen aushalten",
+    "def": "to endure pain"
+   },
+   {
+    "term": "eine schwierige Situation meistern",
+    "def": "to master a difficult situation"
+   },
+   {
+    "term": "seine Meinung ausdrücken",
+    "def": "to express one's opinion"
+   },
+   {
+    "term": "Sicherheitsvorschriften befolgen",
+    "def": "to follow safety regulations"
+   },
+   {
+    "term": "eine Sicherungskopie machen",
+    "def": "to make a backup copy"
+   },
+   {
+    "term": "der soziale Bereich",
+    "def": "the social sector"
+   },
+   {
+    "term": "die staatliche Ausbildung",
+    "def": "state-regulated training"
+   },
+   {
+    "term": "eine Stelle antreten",
+    "def": "to take up a position"
+   },
+   {
+    "term": "die Stromquelle abschalten",
+    "def": "to switch off the power source"
+   },
+   {
+    "term": "tabu sein",
+    "def": "to be taboo"
+   },
+   {
+    "term": "eine Tätigkeit schriftlich dokumentieren",
+    "def": "to document an activity in writing"
+   },
+   {
+    "term": "einen Termin absagen",
+    "def": "to cancel an appointment"
+   },
+   {
+    "term": "einen Termin übernehmen",
+    "def": "to take over an appointment"
+   },
+   {
+    "term": "einen Termin verlegen",
+    "def": "to reschedule an appointment"
+   },
+   {
+    "term": "einen Termin vorziehen",
+    "def": "to bring an appointment forward"
+   },
+   {
+    "term": "Transport und Logistik",
+    "def": "transport and logistics"
+   },
+   {
+    "term": "sich über Trends informieren",
+    "def": "to find out about trends"
+   },
+   {
+    "term": "sich über- / unterfordert fühlen",
+    "def": "to feel over- / underchallenged"
+   },
+   {
+    "term": "Überstunden berechnen",
+    "def": "to calculate overtime"
+   },
+   {
+    "term": "Überstunden machen",
+    "def": "to work overtime"
+   },
+   {
+    "term": "übrig sein",
+    "def": "to be left over"
+   },
+   {
+    "term": "sich um eine Stelle bewerben",
+    "def": "to apply for a job"
+   },
+   {
+    "term": "um etwas bitten",
+    "def": "to ask for something"
+   },
+   {
+    "term": "um Verständnis bitten",
+    "def": "to ask for understanding"
+   },
+   {
+    "term": "der Umgang mit Kunden",
+    "def": "dealing with customers"
+   },
+   {
+    "term": "Umsatz machen",
+    "def": "to make sales"
+   },
+   {
+    "term": "den Unfallbericht schreiben",
+    "def": "to write the accident report"
+   },
+   {
+    "term": "Unterlagen zusammenstellen",
+    "def": "to compile documents"
+   },
+   {
+    "term": "ein Unternehmen gründen",
+    "def": "to start a company"
+   },
+   {
+    "term": "das unverbindliche Angebot",
+    "def": "non-binding offer"
+   },
+   {
+    "term": "der vereinbarte Termin",
+    "def": "the agreed appointment"
+   },
+   {
+    "term": "Verständnis zeigen",
+    "def": "to show understanding"
+   },
+   {
+    "term": "den Vertrag verlängern",
+    "def": "to extend the contract"
+   },
+   {
+    "term": "vertraglich vereinbaren",
+    "def": "to agree by contract"
+   },
+   {
+    "term": "die Vertretung organisieren",
+    "def": "to organise a stand-in"
+   },
+   {
+    "term": "Vorbereitungen treffen",
+    "def": "to make preparations"
+   },
+   {
+    "term": "die Ware umtauschen",
+    "def": "to exchange the goods"
+   },
+   {
+    "term": "die weiterführende Schule",
+    "def": "secondary school"
+   },
+   {
+    "term": "sich wenden an",
+    "def": "to turn to, to contact"
+   },
+   {
+    "term": "Das wird nicht wieder vorkommen.",
+    "def": "It won't happen again."
+   },
+   {
+    "term": "die wirtschaftliche Situation verbessern",
+    "def": "to improve the economic situation"
+   },
+   {
+    "term": "zahlbar innerhalb von ... Tagen",
+    "def": "payable within ... days"
+   },
+   {
+    "term": "Die Zahlung ist eingegangen.",
+    "def": "The payment has been received."
+   },
+   {
+    "term": "sich zu Tode langweilen",
+    "def": "to be bored to death"
+   },
+   {
+    "term": "zufrieden sein mit",
+    "def": "to be satisfied with"
+   },
+   {
+    "term": "zuzüglich der gesetzlich geltenden Mehrwertsteuer",
+    "def": "plus statutory VAT"
+   }
+  ]
+ }
+]

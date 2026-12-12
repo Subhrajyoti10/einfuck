@@ -1,0 +1,996 @@
+[
+ {
+  "title": "A2 Wordlist 2 · Bi–Ge - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Biomüll",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Biotonne",
+    "def": "die, -n"
+   },
+   {
+    "term": "Blog",
+    "def": "der/das, -s"
+   },
+   {
+    "term": "Boden",
+    "def": "der, ¨"
+   },
+   {
+    "term": "Brand",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Brandmelder",
+    "def": "der, -"
+   },
+   {
+    "term": "Brandschutz",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Brett",
+    "def": "das, -er"
+   },
+   {
+    "term": "Buchhaltung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Bundesland",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Cafeteria",
+    "def": "die, -s"
+   },
+   {
+    "term": "Champignon",
+    "def": "der, -s"
+   },
+   {
+    "term": "Chaos",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Chemie",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Chor",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Club",
+    "def": "der, -s"
+   },
+   {
+    "term": "Comic",
+    "def": "der/das, -s"
+   },
+   {
+    "term": "Cousin",
+    "def": "der, -s"
+   },
+   {
+    "term": "Cousine",
+    "def": "die, -n"
+   },
+   {
+    "term": "Currywurst",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Dauer",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Daumen",
+    "def": "der, -"
+   },
+   {
+    "term": "Decke",
+    "def": "die, -n"
+   },
+   {
+    "term": "Dieb",
+    "def": "der, -e"
+   },
+   {
+    "term": "Diplom",
+    "def": "das, -e"
+   },
+   {
+    "term": "Direktor",
+    "def": "der, -en"
+   },
+   {
+    "term": "Disko",
+    "def": "die, -s"
+   },
+   {
+    "term": "Dokument",
+    "def": "das, -e"
+   },
+   {
+    "term": "Duft",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Duschgel",
+    "def": "das, -s"
+   },
+   {
+    "term": "E-Book",
+    "def": "das, -s"
+   },
+   {
+    "term": "Ehepaar",
+    "def": "das, -e"
+   },
+   {
+    "term": "Eheschließung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Einbauküche",
+    "def": "die, -n"
+   },
+   {
+    "term": "Einfahrt",
+    "def": "die, -en"
+   },
+   {
+    "term": "Eingabe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Einlass",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Einweihungsparty",
+    "def": "die, -s"
+   },
+   {
+    "term": "Einweisung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Einwohnermeldeamt",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Einwurfzeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Einzug",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Eiswürfel",
+    "def": "der, -"
+   },
+   {
+    "term": "Elektrik",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Elektronik",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Elternabend",
+    "def": "der, -e"
+   },
+   {
+    "term": "Elternsprechtag",
+    "def": "der, -e"
+   },
+   {
+    "term": "Empfehlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Energie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Englischlehrer",
+    "def": "der, -"
+   },
+   {
+    "term": "Enkelkind",
+    "def": "das, -er"
+   },
+   {
+    "term": "Entspannung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Entwurf",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Erdkunde",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Event",
+    "def": "das, -s"
+   },
+   {
+    "term": "Fach",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Fachhochschule",
+    "def": "die, -n"
+   },
+   {
+    "term": "Fachhochschulreife",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Fahrkartenschalter",
+    "def": "der, -"
+   },
+   {
+    "term": "Fahrplan",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Fahrradhelm",
+    "def": "der, -e"
+   },
+   {
+    "term": "Fahrradständer",
+    "def": "der, -"
+   },
+   {
+    "term": "Familienbuch",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Familienkasse",
+    "def": "die, -n"
+   },
+   {
+    "term": "Familienmitglied",
+    "def": "das, -er"
+   },
+   {
+    "term": "Fan",
+    "def": "der, -s"
+   },
+   {
+    "term": "Fast Food",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Fernbus",
+    "def": "der, -se"
+   },
+   {
+    "term": "Fernwärme",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Festival",
+    "def": "das, -s"
+   },
+   {
+    "term": "Feuerlöscher",
+    "def": "der, -"
+   },
+   {
+    "term": "Feuerzeug",
+    "def": "das, -e"
+   },
+   {
+    "term": "Filiale",
+    "def": "die, -n"
+   },
+   {
+    "term": "Finanzamt",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Fitness",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Flamme",
+    "def": "die, -n"
+   },
+   {
+    "term": "Flipflops",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Flohmarkt",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Forum",
+    "def": "das, Foren"
+   },
+   {
+    "term": "Fotograf",
+    "def": "der, -en"
+   },
+   {
+    "term": "Fotografin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Franken",
+    "def": "der, -"
+   },
+   {
+    "term": "Französisch",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Freizeitaktivität",
+    "def": "die, -en"
+   },
+   {
+    "term": "Freizeitangebot",
+    "def": "das, -e"
+   },
+   {
+    "term": "Führer",
+    "def": "der, -"
+   },
+   {
+    "term": "Fundsachen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Gastronomie",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Gebühr",
+    "def": "die, -en"
+   },
+   {
+    "term": "Geburtsland",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Geburtsname",
+    "def": "der, -n"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 2 · Bi–Ge - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "der Biomüll",
+    "def": "organic waste"
+   },
+   {
+    "term": "die Biotonne",
+    "def": "organic waste bin"
+   },
+   {
+    "term": "der/das Blog",
+    "def": "blog"
+   },
+   {
+    "term": "der Boden",
+    "def": "floor, ground"
+   },
+   {
+    "term": "der Brand",
+    "def": "fire"
+   },
+   {
+    "term": "der Brandmelder",
+    "def": "smoke alarm"
+   },
+   {
+    "term": "der Brandschutz",
+    "def": "fire protection"
+   },
+   {
+    "term": "das Brett",
+    "def": "board, shelf"
+   },
+   {
+    "term": "die Buchhaltung",
+    "def": "accounting"
+   },
+   {
+    "term": "das Bundesland",
+    "def": "federal state"
+   },
+   {
+    "term": "die Cafeteria",
+    "def": "cafeteria"
+   },
+   {
+    "term": "der Champignon",
+    "def": "mushroom"
+   },
+   {
+    "term": "das Chaos",
+    "def": "chaos"
+   },
+   {
+    "term": "die Chemie",
+    "def": "chemistry"
+   },
+   {
+    "term": "der Chor",
+    "def": "choir"
+   },
+   {
+    "term": "der Club",
+    "def": "club"
+   },
+   {
+    "term": "der/das Comic",
+    "def": "comic"
+   },
+   {
+    "term": "der Cousin",
+    "def": "cousin (male)"
+   },
+   {
+    "term": "die Cousine",
+    "def": "cousin (female)"
+   },
+   {
+    "term": "die Currywurst",
+    "def": "curry sausage"
+   },
+   {
+    "term": "die Dauer",
+    "def": "duration"
+   },
+   {
+    "term": "der Daumen",
+    "def": "thumb"
+   },
+   {
+    "term": "die Decke",
+    "def": "blanket, ceiling"
+   },
+   {
+    "term": "der Dieb",
+    "def": "thief"
+   },
+   {
+    "term": "das Diplom",
+    "def": "diploma"
+   },
+   {
+    "term": "der Direktor",
+    "def": "director"
+   },
+   {
+    "term": "die Disko",
+    "def": "disco"
+   },
+   {
+    "term": "das Dokument",
+    "def": "document"
+   },
+   {
+    "term": "der Duft",
+    "def": "scent"
+   },
+   {
+    "term": "das Duschgel",
+    "def": "shower gel"
+   },
+   {
+    "term": "das E-Book",
+    "def": "e-book"
+   },
+   {
+    "term": "das Ehepaar",
+    "def": "married couple"
+   },
+   {
+    "term": "die Eheschließung",
+    "def": "marriage ceremony"
+   },
+   {
+    "term": "die Einbauküche",
+    "def": "fitted kitchen"
+   },
+   {
+    "term": "die Einfahrt",
+    "def": "entrance, driveway"
+   },
+   {
+    "term": "die Eingabe",
+    "def": "input, entry"
+   },
+   {
+    "term": "der Einlass",
+    "def": "admission"
+   },
+   {
+    "term": "die Einweihungsparty",
+    "def": "housewarming party"
+   },
+   {
+    "term": "die Einweisung",
+    "def": "instruction, briefing"
+   },
+   {
+    "term": "das Einwohnermeldeamt",
+    "def": "residents' registration office"
+   },
+   {
+    "term": "die Einwurfzeit",
+    "def": "collection time"
+   },
+   {
+    "term": "der Einzug",
+    "def": "moving in"
+   },
+   {
+    "term": "der Eiswürfel",
+    "def": "ice cube"
+   },
+   {
+    "term": "die Elektrik",
+    "def": "electrics"
+   },
+   {
+    "term": "die Elektronik",
+    "def": "electronics"
+   },
+   {
+    "term": "der Elternabend",
+    "def": "parents' evening"
+   },
+   {
+    "term": "der Elternsprechtag",
+    "def": "parent-teacher day"
+   },
+   {
+    "term": "die Empfehlung",
+    "def": "recommendation"
+   },
+   {
+    "term": "die Energie",
+    "def": "energy"
+   },
+   {
+    "term": "der Englischlehrer",
+    "def": "English teacher"
+   },
+   {
+    "term": "das Enkelkind",
+    "def": "grandchild"
+   },
+   {
+    "term": "die Entspannung",
+    "def": "relaxation"
+   },
+   {
+    "term": "der Entwurf",
+    "def": "draft"
+   },
+   {
+    "term": "die Erdkunde",
+    "def": "geography (school subject)"
+   },
+   {
+    "term": "das Event",
+    "def": "event"
+   },
+   {
+    "term": "das Fach",
+    "def": "subject, compartment"
+   },
+   {
+    "term": "die Fachhochschule",
+    "def": "university of applied sciences"
+   },
+   {
+    "term": "die Fachhochschulreife",
+    "def": "entrance qualification for a university of applied sciences"
+   },
+   {
+    "term": "der Fahrkartenschalter",
+    "def": "ticket office"
+   },
+   {
+    "term": "der Fahrplan",
+    "def": "timetable"
+   },
+   {
+    "term": "der Fahrradhelm",
+    "def": "bicycle helmet"
+   },
+   {
+    "term": "der Fahrradständer",
+    "def": "bicycle stand"
+   },
+   {
+    "term": "das Familienbuch",
+    "def": "family register"
+   },
+   {
+    "term": "die Familienkasse",
+    "def": "child benefit office"
+   },
+   {
+    "term": "das Familienmitglied",
+    "def": "family member"
+   },
+   {
+    "term": "der Fan",
+    "def": "fan"
+   },
+   {
+    "term": "das Fast Food",
+    "def": "fast food"
+   },
+   {
+    "term": "der Fernbus",
+    "def": "long-distance bus"
+   },
+   {
+    "term": "die Fernwärme",
+    "def": "district heating"
+   },
+   {
+    "term": "das Festival",
+    "def": "festival"
+   },
+   {
+    "term": "der Feuerlöscher",
+    "def": "fire extinguisher"
+   },
+   {
+    "term": "das Feuerzeug",
+    "def": "lighter"
+   },
+   {
+    "term": "die Filiale",
+    "def": "branch"
+   },
+   {
+    "term": "das Finanzamt",
+    "def": "tax office"
+   },
+   {
+    "term": "die Fitness",
+    "def": "fitness"
+   },
+   {
+    "term": "die Flamme",
+    "def": "flame"
+   },
+   {
+    "term": "die Flipflops",
+    "def": "flip-flops"
+   },
+   {
+    "term": "der Flohmarkt",
+    "def": "flea market"
+   },
+   {
+    "term": "das Forum",
+    "def": "forum"
+   },
+   {
+    "term": "der Fotograf",
+    "def": "photographer"
+   },
+   {
+    "term": "die Fotografin",
+    "def": "photographer (female)"
+   },
+   {
+    "term": "der Franken",
+    "def": "franc (Swiss)"
+   },
+   {
+    "term": "das Französisch",
+    "def": "French (language)"
+   },
+   {
+    "term": "die Freizeitaktivität",
+    "def": "leisure activity"
+   },
+   {
+    "term": "das Freizeitangebot",
+    "def": "leisure offer"
+   },
+   {
+    "term": "der Führer",
+    "def": "guide, leader"
+   },
+   {
+    "term": "die Fundsachen",
+    "def": "lost property"
+   },
+   {
+    "term": "die Gastronomie",
+    "def": "catering, restaurant trade"
+   },
+   {
+    "term": "die Gebühr",
+    "def": "fee"
+   },
+   {
+    "term": "das Geburtsland",
+    "def": "country of birth"
+   },
+   {
+    "term": "der Geburtsname",
+    "def": "maiden name, birth name"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 2 · Bi–Ge - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "braten",
+    "def": "to fry, to roast"
+   },
+   {
+    "term": "bummeln",
+    "def": "to stroll"
+   },
+   {
+    "term": "chatten",
+    "def": "to chat (online)"
+   },
+   {
+    "term": "dabei sein",
+    "def": "to take part, to be there"
+   },
+   {
+    "term": "dafür sein",
+    "def": "to be in favour"
+   },
+   {
+    "term": "dagegen sein",
+    "def": "to be against"
+   },
+   {
+    "term": "diskutieren",
+    "def": "to discuss"
+   },
+   {
+    "term": "drehen",
+    "def": "to turn, to film"
+   },
+   {
+    "term": "eindecken",
+    "def": "to lay (the table)"
+   },
+   {
+    "term": "eingeben",
+    "def": "to enter (data)"
+   },
+   {
+    "term": "einrichten",
+    "def": "to furnish, to set up"
+   },
+   {
+    "term": "sich eintragen",
+    "def": "to register, to enter"
+   },
+   {
+    "term": "einzahlen",
+    "def": "to pay in"
+   },
+   {
+    "term": "empfehlen",
+    "def": "to recommend"
+   },
+   {
+    "term": "sich engagieren",
+    "def": "to get involved"
+   },
+   {
+    "term": "enthalten",
+    "def": "to contain"
+   },
+   {
+    "term": "entsorgen",
+    "def": "to dispose of"
+   },
+   {
+    "term": "sich entspannen",
+    "def": "to relax"
+   },
+   {
+    "term": "erfahren",
+    "def": "to find out"
+   },
+   {
+    "term": "erfolgen",
+    "def": "to take place"
+   },
+   {
+    "term": "erhalten",
+    "def": "to receive"
+   },
+   {
+    "term": "sich erinnern",
+    "def": "to remember"
+   },
+   {
+    "term": "erledigen",
+    "def": "to deal with, to get done"
+   },
+   {
+    "term": "eröffnen",
+    "def": "to open"
+   },
+   {
+    "term": "erreichen",
+    "def": "to reach"
+   },
+   {
+    "term": "erstatten",
+    "def": "to refund"
+   },
+   {
+    "term": "erwarten",
+    "def": "to expect"
+   },
+   {
+    "term": "erwischen",
+    "def": "to catch"
+   },
+   {
+    "term": "fliehen",
+    "def": "to flee"
+   },
+   {
+    "term": "flirten",
+    "def": "to flirt"
+   },
+   {
+    "term": "formulieren",
+    "def": "to formulate"
+   },
+   {
+    "term": "frittieren",
+    "def": "to deep-fry"
+   },
+   {
+    "term": "Gassi gehen",
+    "def": "to walk the dog"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 2 · Bi–Ge - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "divers",
+    "def": "various, diverse"
+   },
+   {
+    "term": "echt",
+    "def": "real, genuine"
+   },
+   {
+    "term": "einfarbig",
+    "def": "plain, one-coloured"
+   },
+   {
+    "term": "erforderlich",
+    "def": "required"
+   },
+   {
+    "term": "erkältet",
+    "def": "having a cold"
+   },
+   {
+    "term": "erlaubt",
+    "def": "allowed"
+   },
+   {
+    "term": "faul",
+    "def": "lazy, rotten"
+   },
+   {
+    "term": "fett",
+    "def": "fatty"
+   },
+   {
+    "term": "folgend",
+    "def": "following"
+   },
+   {
+    "term": "formell",
+    "def": "formal"
+   },
+   {
+    "term": "fortgeschritten",
+    "def": "advanced"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 2 · Bi–Ge - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "d. h. (das heißt)",
+    "def": "i.e. (that means)"
+   },
+   {
+    "term": "dagegen",
+    "def": "against it"
+   },
+   {
+    "term": "daheim",
+    "def": "at home"
+   },
+   {
+    "term": "darin",
+    "def": "in it"
+   },
+   {
+    "term": "darum",
+    "def": "that's why"
+   },
+   {
+    "term": "dass",
+    "def": "that (conjunction)"
+   },
+   {
+    "term": "derselbe / dieselbe / dasselbe",
+    "def": "the same"
+   },
+   {
+    "term": "deshalb",
+    "def": "therefore"
+   },
+   {
+    "term": "dienstags",
+    "def": "on Tuesdays"
+   },
+   {
+    "term": "drinnen",
+    "def": "inside"
+   },
+   {
+    "term": "drittens",
+    "def": "thirdly"
+   },
+   {
+    "term": "drüben",
+    "def": "over there"
+   },
+   {
+    "term": "entlang",
+    "def": "along"
+   },
+   {
+    "term": "erstens",
+    "def": "firstly"
+   },
+   {
+    "term": "freitags",
+    "def": "on Fridays"
+   }
+  ]
+ }
+]

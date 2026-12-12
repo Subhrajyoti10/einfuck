@@ -1,0 +1,906 @@
+[
+ {
+  "title": "B2 Wordlist 1 · Ab–Da - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Abdeckung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Abdruck",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Abmahnung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Abreise",
+    "def": "die, -n"
+   },
+   {
+    "term": "Achtel",
+    "def": "das, -"
+   },
+   {
+    "term": "Agenda",
+    "def": "die, Agenden"
+   },
+   {
+    "term": "Agentur",
+    "def": "die, -en"
+   },
+   {
+    "term": "Altersbegrenzung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Anforderung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Anfrage",
+    "def": "die, -n"
+   },
+   {
+    "term": "Ankündigung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Anlagenmechaniker",
+    "def": "der, -"
+   },
+   {
+    "term": "Anliegen",
+    "def": "das, -"
+   },
+   {
+    "term": "Anredeform",
+    "def": "die, -en"
+   },
+   {
+    "term": "Anreise",
+    "def": "die, -n"
+   },
+   {
+    "term": "Anschlusskontakt",
+    "def": "der, -e"
+   },
+   {
+    "term": "Arbeitsablauf",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Arbeitslosenversicherung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Arbeitsplatzbeschreibung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Arbeitsschutzschuhe",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Arbeitssuchende",
+    "def": "der/die, -n"
+   },
+   {
+    "term": "Arbeitsunfähigkeit",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Arbeitsverhältnis",
+    "def": "das, -se"
+   },
+   {
+    "term": "Artikelbezeichnung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Außentermin",
+    "def": "der, -e"
+   },
+   {
+    "term": "Aufkleber",
+    "def": "der, -"
+   },
+   {
+    "term": "Aufstiegschancen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Ausbildungsberuf",
+    "def": "der, -e"
+   },
+   {
+    "term": "Ausblick",
+    "def": "der, -e"
+   },
+   {
+    "term": "Ausnahmegenehmigung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Ausschreibung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Aussteller",
+    "def": "der, -"
+   },
+   {
+    "term": "Autoproduzent",
+    "def": "der, -en"
+   },
+   {
+    "term": "Barzahlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Beamer",
+    "def": "der, -"
+   },
+   {
+    "term": "Beförderung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Belegschaft",
+    "def": "die, -en"
+   },
+   {
+    "term": "Beratungsstelle",
+    "def": "die, -n"
+   },
+   {
+    "term": "Berechtigung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Berufsabschluss",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Berufschancen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Berufsfachschule",
+    "def": "die, -n"
+   },
+   {
+    "term": "Berufsgruppe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Berufspraktikum",
+    "def": "das, Berufspraktika"
+   },
+   {
+    "term": "Berufsvorbereitungsjahr",
+    "def": "das, -e"
+   },
+   {
+    "term": "Besprechungsprotokoll",
+    "def": "das, -e"
+   },
+   {
+    "term": "Besprechungsraum",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Besprechungsunterlagen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Bestandskunde",
+    "def": "der, -n"
+   },
+   {
+    "term": "Bestimmungen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Betäubungsspritze",
+    "def": "die, -n"
+   },
+   {
+    "term": "Betreuungsangebot",
+    "def": "das, -e"
+   },
+   {
+    "term": "Betriebsgeheimnis",
+    "def": "das, -se"
+   },
+   {
+    "term": "Bewerbungstraining",
+    "def": "das, -s"
+   },
+   {
+    "term": "Bewerbungsunterlagen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Bewertung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Blutung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Branche",
+    "def": "die, -n"
+   },
+   {
+    "term": "Bruttopreis",
+    "def": "der, -e"
+   },
+   {
+    "term": "Bruttovergütung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Bücherei",
+    "def": "die, -en"
+   },
+   {
+    "term": "Buchungsbestätigung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Budget",
+    "def": "das, -s"
+   },
+   {
+    "term": "Bürgersteig",
+    "def": "der, -e"
+   },
+   {
+    "term": "Bürokommunikation",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "CD-ROM",
+    "def": "die, -s"
+   },
+   {
+    "term": "Controlling",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Datenblatt",
+    "def": "das, ¨er"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 1 · Ab–Da - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "die Abdeckung",
+    "def": "cover"
+   },
+   {
+    "term": "der Abdruck",
+    "def": "impression, print"
+   },
+   {
+    "term": "die Abmahnung",
+    "def": "formal warning"
+   },
+   {
+    "term": "die Abreise",
+    "def": "departure"
+   },
+   {
+    "term": "das Achtel",
+    "def": "eighth"
+   },
+   {
+    "term": "die Agenda",
+    "def": "agenda"
+   },
+   {
+    "term": "die Agentur",
+    "def": "agency"
+   },
+   {
+    "term": "die Altersbegrenzung",
+    "def": "age limit"
+   },
+   {
+    "term": "die Anforderung",
+    "def": "requirement"
+   },
+   {
+    "term": "die Anfrage",
+    "def": "enquiry"
+   },
+   {
+    "term": "die Ankündigung",
+    "def": "announcement"
+   },
+   {
+    "term": "der Anlagenmechaniker",
+    "def": "plant mechanic"
+   },
+   {
+    "term": "das Anliegen",
+    "def": "concern, request"
+   },
+   {
+    "term": "die Anredeform",
+    "def": "form of address"
+   },
+   {
+    "term": "die Anreise",
+    "def": "arrival (journey)"
+   },
+   {
+    "term": "der Anschlusskontakt",
+    "def": "contact (connection)"
+   },
+   {
+    "term": "der Arbeitsablauf",
+    "def": "workflow"
+   },
+   {
+    "term": "die Arbeitslosenversicherung",
+    "def": "unemployment insurance"
+   },
+   {
+    "term": "die Arbeitsplatzbeschreibung",
+    "def": "job description"
+   },
+   {
+    "term": "die Arbeitsschutzschuhe",
+    "def": "safety shoes"
+   },
+   {
+    "term": "der/die Arbeitssuchende",
+    "def": "jobseeker"
+   },
+   {
+    "term": "die Arbeitsunfähigkeit",
+    "def": "incapacity to work"
+   },
+   {
+    "term": "das Arbeitsverhältnis",
+    "def": "employment relationship"
+   },
+   {
+    "term": "die Artikelbezeichnung",
+    "def": "item description"
+   },
+   {
+    "term": "der Außentermin",
+    "def": "external appointment"
+   },
+   {
+    "term": "der Aufkleber",
+    "def": "sticker"
+   },
+   {
+    "term": "die Aufstiegschancen",
+    "def": "promotion prospects"
+   },
+   {
+    "term": "der Ausbildungsberuf",
+    "def": "occupation requiring formal training"
+   },
+   {
+    "term": "der Ausblick",
+    "def": "view, outlook"
+   },
+   {
+    "term": "die Ausnahmegenehmigung",
+    "def": "special permit"
+   },
+   {
+    "term": "die Ausschreibung",
+    "def": "job advertisement, tender"
+   },
+   {
+    "term": "der Aussteller",
+    "def": "exhibitor"
+   },
+   {
+    "term": "der Autoproduzent",
+    "def": "car manufacturer"
+   },
+   {
+    "term": "die Barzahlung",
+    "def": "cash payment"
+   },
+   {
+    "term": "der Beamer",
+    "def": "projector"
+   },
+   {
+    "term": "die Beförderung",
+    "def": "promotion, transport"
+   },
+   {
+    "term": "die Belegschaft",
+    "def": "workforce"
+   },
+   {
+    "term": "die Beratungsstelle",
+    "def": "advice centre"
+   },
+   {
+    "term": "die Berechtigung",
+    "def": "authorisation"
+   },
+   {
+    "term": "der Berufsabschluss",
+    "def": "vocational qualification"
+   },
+   {
+    "term": "die Berufschancen",
+    "def": "career opportunities"
+   },
+   {
+    "term": "die Berufsfachschule",
+    "def": "vocational school"
+   },
+   {
+    "term": "die Berufsgruppe",
+    "def": "occupational group"
+   },
+   {
+    "term": "das Berufspraktikum",
+    "def": "internship"
+   },
+   {
+    "term": "das Berufsvorbereitungsjahr",
+    "def": "vocational preparation year"
+   },
+   {
+    "term": "das Besprechungsprotokoll",
+    "def": "minutes of the meeting"
+   },
+   {
+    "term": "der Besprechungsraum",
+    "def": "meeting room"
+   },
+   {
+    "term": "die Besprechungsunterlagen",
+    "def": "meeting documents"
+   },
+   {
+    "term": "der Bestandskunde",
+    "def": "existing customer"
+   },
+   {
+    "term": "die Bestimmungen",
+    "def": "regulations"
+   },
+   {
+    "term": "die Betäubungsspritze",
+    "def": "anaesthetic injection"
+   },
+   {
+    "term": "das Betreuungsangebot",
+    "def": "childcare services"
+   },
+   {
+    "term": "das Betriebsgeheimnis",
+    "def": "trade secret"
+   },
+   {
+    "term": "das Bewerbungstraining",
+    "def": "application training"
+   },
+   {
+    "term": "die Bewerbungsunterlagen",
+    "def": "application documents"
+   },
+   {
+    "term": "die Bewertung",
+    "def": "review, assessment"
+   },
+   {
+    "term": "die Blutung",
+    "def": "bleeding"
+   },
+   {
+    "term": "die Branche",
+    "def": "industry, sector"
+   },
+   {
+    "term": "der Bruttopreis",
+    "def": "gross price"
+   },
+   {
+    "term": "die Bruttovergütung",
+    "def": "gross pay"
+   },
+   {
+    "term": "die Bücherei",
+    "def": "library"
+   },
+   {
+    "term": "die Buchungsbestätigung",
+    "def": "booking confirmation"
+   },
+   {
+    "term": "das Budget",
+    "def": "budget"
+   },
+   {
+    "term": "der Bürgersteig",
+    "def": "pavement"
+   },
+   {
+    "term": "die Bürokommunikation",
+    "def": "office communication"
+   },
+   {
+    "term": "die CD-ROM",
+    "def": "CD-ROM"
+   },
+   {
+    "term": "das Controlling",
+    "def": "controlling"
+   },
+   {
+    "term": "das Datenblatt",
+    "def": "data sheet"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 1 · Ab–Da - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "abziehen",
+    "def": "to subtract, to deduct"
+   },
+   {
+    "term": "aktualisieren",
+    "def": "to update"
+   },
+   {
+    "term": "sich an jemanden wenden",
+    "def": "to contact someone"
+   },
+   {
+    "term": "sich arbeitssuchend melden",
+    "def": "to register as a jobseeker"
+   },
+   {
+    "term": "bedauern",
+    "def": "to regret"
+   },
+   {
+    "term": "beeindrucken",
+    "def": "to impress"
+   },
+   {
+    "term": "sich beruflich neu orientieren",
+    "def": "to change career direction"
+   },
+   {
+    "term": "da sein",
+    "def": "to be there"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 1 · Ab–Da - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "alleinerziehend",
+    "def": "single (parent)"
+   },
+   {
+    "term": "angemessen",
+    "def": "appropriate"
+   },
+   {
+    "term": "angewiesen sein auf",
+    "def": "to be dependent on"
+   },
+   {
+    "term": "bankrott",
+    "def": "bankrupt"
+   },
+   {
+    "term": "befristet",
+    "def": "temporary, fixed-term"
+   },
+   {
+    "term": "belastbar",
+    "def": "resilient"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 1 · Ab–Da - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "ab und zu",
+    "def": "from time to time"
+   },
+   {
+    "term": "ab Werk",
+    "def": "ex works"
+   },
+   {
+    "term": "ach",
+    "def": "oh"
+   },
+   {
+    "term": "aha",
+    "def": "aha"
+   },
+   {
+    "term": "beiderseits",
+    "def": "on both sides, mutual"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 1 · Ab–Da - Phrases",
+  "desc": "Useful expressions",
+  "cards": [
+   {
+    "term": "der Ablauf der Kündigungsfrist",
+    "def": "expiry of the notice period"
+   },
+   {
+    "term": "die aktuelle Situation auf dem Markt",
+    "def": "current situation on the market"
+   },
+   {
+    "term": "die Alarmanlage einschalten",
+    "def": "to activate the alarm system"
+   },
+   {
+    "term": "etwas als gegenstandslos betrachten",
+    "def": "to consider something irrelevant"
+   },
+   {
+    "term": "am Apparat",
+    "def": "speaking (on the phone)"
+   },
+   {
+    "term": "Das Angebot ist gültig bis ...",
+    "def": "The offer is valid until ..."
+   },
+   {
+    "term": "ein Angebot unterbreiten",
+    "def": "to make an offer"
+   },
+   {
+    "term": "ein Angebot verhandeln",
+    "def": "to negotiate an offer"
+   },
+   {
+    "term": "Angebote vergleichen",
+    "def": "to compare offers"
+   },
+   {
+    "term": "angemessen bezahlt werden",
+    "def": "to be paid appropriately"
+   },
+   {
+    "term": "die Anrechnung des Resturlaubs",
+    "def": "crediting of remaining leave"
+   },
+   {
+    "term": "der Ansicht sein, dass ...",
+    "def": "to be of the opinion that ..."
+   },
+   {
+    "term": "die antibakterielle Seife",
+    "def": "antibacterial soap"
+   },
+   {
+    "term": "Anweisungen verstehen",
+    "def": "to understand instructions"
+   },
+   {
+    "term": "Arbeitsabläufe regeln",
+    "def": "to regulate workflows"
+   },
+   {
+    "term": "die Arbeitsweisen überprüfen",
+    "def": "to review working methods"
+   },
+   {
+    "term": "einen Arzt rufen",
+    "def": "to call a doctor"
+   },
+   {
+    "term": "die ärztliche Bescheinigung",
+    "def": "medical certificate"
+   },
+   {
+    "term": "die ätzende Säure",
+    "def": "corrosive acid"
+   },
+   {
+    "term": "außerhalb der Sprechzeit anrufen",
+    "def": "to call outside office hours"
+   },
+   {
+    "term": "auf Beschwerden reagieren",
+    "def": "to respond to complaints"
+   },
+   {
+    "term": "sich auf das Gespräch konzentrieren",
+    "def": "to focus on the conversation"
+   },
+   {
+    "term": "auf Dauer unzufrieden sein",
+    "def": "to be dissatisfied in the long run"
+   },
+   {
+    "term": "auf den Anrufbeantworter sprechen",
+    "def": "to leave a message on the answering machine"
+   },
+   {
+    "term": "sich auf eine Anzeige beziehen",
+    "def": "to refer to an advert"
+   },
+   {
+    "term": "auf einem Stick speichern",
+    "def": "to save to a USB stick"
+   },
+   {
+    "term": "auf Hygiene achten",
+    "def": "to pay attention to hygiene"
+   },
+   {
+    "term": "auf Montage fahren",
+    "def": "to go away for installation work"
+   },
+   {
+    "term": "auf Nachfrage",
+    "def": "on request"
+   },
+   {
+    "term": "aus betrieblichen Gründen",
+    "def": "for operational reasons"
+   },
+   {
+    "term": "die Ausbildung verkürzen",
+    "def": "to shorten the training"
+   },
+   {
+    "term": "die ausgeschriebene Stelle",
+    "def": "the advertised position"
+   },
+   {
+    "term": "Auskunft geben",
+    "def": "to give information"
+   },
+   {
+    "term": "jemandem etwas ausrichten",
+    "def": "to pass on a message to someone"
+   },
+   {
+    "term": "Etwas bedarf der Schriftform.",
+    "def": "Something must be in writing."
+   },
+   {
+    "term": "Bedenken äußern",
+    "def": "to express concerns"
+   },
+   {
+    "term": "die beglaubigte Kopie",
+    "def": "certified copy"
+   },
+   {
+    "term": "die beglaubigte Übersetzung",
+    "def": "certified translation"
+   },
+   {
+    "term": "bei Erhalt der Ware",
+    "def": "upon receipt of the goods"
+   },
+   {
+    "term": "einen Bericht vorlegen",
+    "def": "to submit a report"
+   },
+   {
+    "term": "das Berichtsheft führen",
+    "def": "to keep a training record book"
+   },
+   {
+    "term": "einen Beruf ausüben",
+    "def": "to practise a profession"
+   },
+   {
+    "term": "Beruf und Familie miteinander vereinbaren",
+    "def": "to balance work and family"
+   },
+   {
+    "term": "beruflich vorwärtskommen",
+    "def": "to advance professionally"
+   },
+   {
+    "term": "die berufliche Anerkennung beantragen",
+    "def": "to apply for professional recognition"
+   },
+   {
+    "term": "die berufliche Station",
+    "def": "career stage"
+   },
+   {
+    "term": "den Berufsabschluss anerkennen lassen",
+    "def": "to have a vocational qualification recognised"
+   },
+   {
+    "term": "Beschwerden beantworten",
+    "def": "to respond to complaints"
+   },
+   {
+    "term": "die besonderen Kenntnisse",
+    "def": "special knowledge"
+   },
+   {
+    "term": "eine Bestellung aufgeben",
+    "def": "to place an order"
+   },
+   {
+    "term": "eine Bestellung durchgeben",
+    "def": "to phone in an order"
+   },
+   {
+    "term": "Der Betrag ist fällig zum ...",
+    "def": "The amount is due on ..."
+   },
+   {
+    "term": "einen Betrag überweisen",
+    "def": "to transfer an amount"
+   },
+   {
+    "term": "einen Betrag vom Konto abbuchen",
+    "def": "to debit an amount from the account"
+   },
+   {
+    "term": "die betriebliche Notwendigkeit",
+    "def": "operational necessity"
+   },
+   {
+    "term": "die betriebsbedingte Kündigung",
+    "def": "redundancy"
+   },
+   {
+    "term": "ein Bewerbungsschreiben verfassen",
+    "def": "to write a letter of application"
+   },
+   {
+    "term": "Bezug nehmen auf",
+    "def": "to refer to"
+   },
+   {
+    "term": "bis an die Grenzen arbeiten",
+    "def": "to work to one's limits"
+   },
+   {
+    "term": "das brennende Material",
+    "def": "burning material"
+   },
+   {
+    "term": "die Buchung bestätigen",
+    "def": "to confirm the booking"
+   },
+   {
+    "term": "Die Chemie stimmt (nicht).",
+    "def": "The chemistry is (isn't) right."
+   }
+  ]
+ }
+]

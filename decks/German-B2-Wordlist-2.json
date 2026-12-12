@@ -1,0 +1,914 @@
+[
+ {
+  "title": "B2 Wordlist 2 · De–Ke - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Diesel",
+    "def": "der, -"
+   },
+   {
+    "term": "Display",
+    "def": "das, -s"
+   },
+   {
+    "term": "Ehegatte",
+    "def": "der, -n"
+   },
+   {
+    "term": "Ehegattin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Ehre",
+    "def": "die, -n"
+   },
+   {
+    "term": "Ehrenamt",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Eilzuschlag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Einsatzplan",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Einzelhandel",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Einzelunternehmer",
+    "def": "der, -"
+   },
+   {
+    "term": "Eisen",
+    "def": "das, -"
+   },
+   {
+    "term": "Elternbeirat",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Ergebnisprotokoll",
+    "def": "das, -e"
+   },
+   {
+    "term": "Ersatzteil",
+    "def": "das, -e"
+   },
+   {
+    "term": "Ersthelfer",
+    "def": "der, -"
+   },
+   {
+    "term": "Evakuierung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Fachdeutsch",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Fachkraft",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Fachschule",
+    "def": "die, -n"
+   },
+   {
+    "term": "Fachwortschatz",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Fahrgemeinschaft",
+    "def": "die, -en"
+   },
+   {
+    "term": "Fahrschule",
+    "def": "die, -n"
+   },
+   {
+    "term": "Familienbetrieb",
+    "def": "der, -e"
+   },
+   {
+    "term": "Festnetz",
+    "def": "das, -e"
+   },
+   {
+    "term": "Finanzabteilung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Firmenphilosophie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Flipchart",
+    "def": "das, -s"
+   },
+   {
+    "term": "Fluchtweg",
+    "def": "der, -e"
+   },
+   {
+    "term": "Flugverbindung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Flyer",
+    "def": "der, -"
+   },
+   {
+    "term": "Förderung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Fortbildungsakademie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Freistellung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Freizeitausgleich",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Führungsqualitäten",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Gärtner",
+    "def": "der, -"
+   },
+   {
+    "term": "Gärtnerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Gefahrenstelle",
+    "def": "die, -n"
+   },
+   {
+    "term": "Gehörschutz",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Genehmigung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Gesamtpreis",
+    "def": "der, -e"
+   },
+   {
+    "term": "Geschäftsleitung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Geschäftsleute",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Geschäftspartner",
+    "def": "der, -"
+   },
+   {
+    "term": "Gesundheits- und Krankenpfleger",
+    "def": "der, -"
+   },
+   {
+    "term": "Gewerbegebiet",
+    "def": "das, -e"
+   },
+   {
+    "term": "Give-away",
+    "def": "das, -s"
+   },
+   {
+    "term": "Gleichberechtigung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Gleitzeit",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Großhandel",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Großhändler",
+    "def": "der, -"
+   },
+   {
+    "term": "Großstadt",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Haltbarkeit",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Handelssprache",
+    "def": "die, -n"
+   },
+   {
+    "term": "Hilfsorganisation",
+    "def": "die, -en"
+   },
+   {
+    "term": "Hintergrund",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Honorartätigkeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Image",
+    "def": "das, -s"
+   },
+   {
+    "term": "Immobilienbranche",
+    "def": "die, -n"
+   },
+   {
+    "term": "Industriegebiet",
+    "def": "das, -e"
+   },
+   {
+    "term": "Inlay",
+    "def": "das, -s"
+   },
+   {
+    "term": "Internetanschluss",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Internetcafé",
+    "def": "das, -s"
+   },
+   {
+    "term": "IT-Branche",
+    "def": "die, -n"
+   },
+   {
+    "term": "Jahresbilanz",
+    "def": "die, -en"
+   },
+   {
+    "term": "Jahreskarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Jobbörse",
+    "def": "die, -n"
+   },
+   {
+    "term": "Jugendamt",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Kalenderjahr",
+    "def": "das, -e"
+   },
+   {
+    "term": "Karies",
+    "def": "die (singular only)"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 2 · De–Ke - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "der Diesel",
+    "def": "diesel"
+   },
+   {
+    "term": "das Display",
+    "def": "display"
+   },
+   {
+    "term": "der Ehegatte",
+    "def": "spouse"
+   },
+   {
+    "term": "die Ehegattin",
+    "def": "spouse (female)"
+   },
+   {
+    "term": "die Ehre",
+    "def": "honour"
+   },
+   {
+    "term": "das Ehrenamt",
+    "def": "voluntary work"
+   },
+   {
+    "term": "der Eilzuschlag",
+    "def": "express surcharge"
+   },
+   {
+    "term": "der Einsatzplan",
+    "def": "shift plan"
+   },
+   {
+    "term": "der Einzelhandel",
+    "def": "retail"
+   },
+   {
+    "term": "der Einzelunternehmer",
+    "def": "sole trader"
+   },
+   {
+    "term": "das Eisen",
+    "def": "iron"
+   },
+   {
+    "term": "der Elternbeirat",
+    "def": "parents' council"
+   },
+   {
+    "term": "das Ergebnisprotokoll",
+    "def": "record of results"
+   },
+   {
+    "term": "das Ersatzteil",
+    "def": "spare part"
+   },
+   {
+    "term": "der Ersthelfer",
+    "def": "first aider"
+   },
+   {
+    "term": "die Evakuierung",
+    "def": "evacuation"
+   },
+   {
+    "term": "das Fachdeutsch",
+    "def": "technical German"
+   },
+   {
+    "term": "die Fachkraft",
+    "def": "skilled worker"
+   },
+   {
+    "term": "die Fachschule",
+    "def": "technical college"
+   },
+   {
+    "term": "der Fachwortschatz",
+    "def": "specialist vocabulary"
+   },
+   {
+    "term": "die Fahrgemeinschaft",
+    "def": "car pool"
+   },
+   {
+    "term": "die Fahrschule",
+    "def": "driving school"
+   },
+   {
+    "term": "der Familienbetrieb",
+    "def": "family business"
+   },
+   {
+    "term": "das Festnetz",
+    "def": "landline"
+   },
+   {
+    "term": "die Finanzabteilung",
+    "def": "finance department"
+   },
+   {
+    "term": "die Firmenphilosophie",
+    "def": "company philosophy"
+   },
+   {
+    "term": "das Flipchart",
+    "def": "flip chart"
+   },
+   {
+    "term": "der Fluchtweg",
+    "def": "escape route"
+   },
+   {
+    "term": "die Flugverbindung",
+    "def": "flight connection"
+   },
+   {
+    "term": "der Flyer",
+    "def": "flyer"
+   },
+   {
+    "term": "die Förderung",
+    "def": "funding, support"
+   },
+   {
+    "term": "die Fortbildungsakademie",
+    "def": "training academy"
+   },
+   {
+    "term": "die Freistellung",
+    "def": "release from work"
+   },
+   {
+    "term": "der Freizeitausgleich",
+    "def": "time off in lieu"
+   },
+   {
+    "term": "die Führungsqualitäten",
+    "def": "leadership qualities"
+   },
+   {
+    "term": "der Gärtner",
+    "def": "gardener"
+   },
+   {
+    "term": "die Gärtnerin",
+    "def": "gardener (female)"
+   },
+   {
+    "term": "die Gefahrenstelle",
+    "def": "danger spot"
+   },
+   {
+    "term": "der Gehörschutz",
+    "def": "ear protection"
+   },
+   {
+    "term": "die Genehmigung",
+    "def": "permission, permit"
+   },
+   {
+    "term": "der Gesamtpreis",
+    "def": "total price"
+   },
+   {
+    "term": "die Geschäftsleitung",
+    "def": "management"
+   },
+   {
+    "term": "die Geschäftsleute",
+    "def": "business people"
+   },
+   {
+    "term": "der Geschäftspartner",
+    "def": "business partner"
+   },
+   {
+    "term": "der Gesundheits- und Krankenpfleger",
+    "def": "nurse"
+   },
+   {
+    "term": "das Gewerbegebiet",
+    "def": "industrial estate"
+   },
+   {
+    "term": "das Give-away",
+    "def": "giveaway"
+   },
+   {
+    "term": "die Gleichberechtigung",
+    "def": "equal rights"
+   },
+   {
+    "term": "die Gleitzeit",
+    "def": "flexitime"
+   },
+   {
+    "term": "der Großhandel",
+    "def": "wholesale"
+   },
+   {
+    "term": "der Großhändler",
+    "def": "wholesaler"
+   },
+   {
+    "term": "die Großstadt",
+    "def": "city"
+   },
+   {
+    "term": "die Haltbarkeit",
+    "def": "durability, shelf life"
+   },
+   {
+    "term": "die Handelssprache",
+    "def": "commercial language"
+   },
+   {
+    "term": "die Hilfsorganisation",
+    "def": "aid organisation"
+   },
+   {
+    "term": "der Hintergrund",
+    "def": "background"
+   },
+   {
+    "term": "die Honorartätigkeit",
+    "def": "fee-based work"
+   },
+   {
+    "term": "das Image",
+    "def": "image"
+   },
+   {
+    "term": "die Immobilienbranche",
+    "def": "real estate sector"
+   },
+   {
+    "term": "das Industriegebiet",
+    "def": "industrial area"
+   },
+   {
+    "term": "das Inlay",
+    "def": "inlay (tooth)"
+   },
+   {
+    "term": "der Internetanschluss",
+    "def": "internet connection"
+   },
+   {
+    "term": "das Internetcafé",
+    "def": "internet café"
+   },
+   {
+    "term": "die IT-Branche",
+    "def": "IT industry"
+   },
+   {
+    "term": "die Jahresbilanz",
+    "def": "annual accounts"
+   },
+   {
+    "term": "die Jahreskarte",
+    "def": "annual ticket"
+   },
+   {
+    "term": "die Jobbörse",
+    "def": "job board"
+   },
+   {
+    "term": "das Jugendamt",
+    "def": "youth welfare office"
+   },
+   {
+    "term": "das Kalenderjahr",
+    "def": "calendar year"
+   },
+   {
+    "term": "die Karies",
+    "def": "tooth decay"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 2 · De–Ke - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "einbehalten",
+    "def": "to retain, to withhold"
+   },
+   {
+    "term": "einrasten",
+    "def": "to click into place"
+   },
+   {
+    "term": "impfen",
+    "def": "to vaccinate"
+   },
+   {
+    "term": "isolieren",
+    "def": "to insulate, to isolate"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 2 · De–Ke - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "derzeitig",
+    "def": "current"
+   },
+   {
+    "term": "eigeninitiativ",
+    "def": "on one's own initiative"
+   },
+   {
+    "term": "einzigartig",
+    "def": "unique"
+   },
+   {
+    "term": "familienfreundlich",
+    "def": "family-friendly"
+   },
+   {
+    "term": "fehlerhaft",
+    "def": "faulty"
+   },
+   {
+    "term": "gängig",
+    "def": "common"
+   },
+   {
+    "term": "geistig",
+    "def": "mental, intellectual"
+   },
+   {
+    "term": "gelegentlich",
+    "def": "occasional"
+   },
+   {
+    "term": "gewissenhaft",
+    "def": "conscientious"
+   },
+   {
+    "term": "innovativ",
+    "def": "innovative"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 2 · De–Ke - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "frühestens",
+    "def": "at the earliest"
+   },
+   {
+    "term": "gar nicht",
+    "def": "not at all"
+   },
+   {
+    "term": "jeder Zehnte",
+    "def": "one in ten"
+   }
+  ]
+ },
+ {
+  "title": "B2 Wordlist 2 · De–Ke - Phrases",
+  "desc": "Useful expressions",
+  "cards": [
+   {
+    "term": "ein Dokument in der Firma auslegen",
+    "def": "to put a document on display in the company"
+   },
+   {
+    "term": "das Du anbieten",
+    "def": "to offer to use \"du\""
+   },
+   {
+    "term": "die duale Ausbildung",
+    "def": "dual vocational training"
+   },
+   {
+    "term": "einen einmaligen Vorfall beseitigen",
+    "def": "to resolve a one-off incident"
+   },
+   {
+    "term": "eine Einweisung in das Programm bekommen",
+    "def": "to be introduced to the programme"
+   },
+   {
+    "term": "Einzelheiten besprechen",
+    "def": "to discuss details"
+   },
+   {
+    "term": "die einzelnen Produktionsschritte planen",
+    "def": "to plan the individual production steps"
+   },
+   {
+    "term": "die elektrische Spannung",
+    "def": "voltage"
+   },
+   {
+    "term": "Erfahrungen sammeln",
+    "def": "to gain experience"
+   },
+   {
+    "term": "Ergebnisse präsentieren",
+    "def": "to present results"
+   },
+   {
+    "term": "der erlernte Beruf",
+    "def": "the profession one trained for"
+   },
+   {
+    "term": "Erste Hilfe leisten",
+    "def": "to give first aid"
+   },
+   {
+    "term": "den ersten Schritt machen",
+    "def": "to take the first step"
+   },
+   {
+    "term": "das explosive Material",
+    "def": "explosive material"
+   },
+   {
+    "term": "einen Fehler beheben",
+    "def": "to fix a mistake"
+   },
+   {
+    "term": "einen Fehler zugeben",
+    "def": "to admit a mistake"
+   },
+   {
+    "term": "die feste Arbeit",
+    "def": "a steady job"
+   },
+   {
+    "term": "finanzielle Unterstützung beantragen",
+    "def": "to apply for financial support"
+   },
+   {
+    "term": "fix und fertig sein",
+    "def": "to be worn out"
+   },
+   {
+    "term": "flexible Arbeitszeiten",
+    "def": "flexible working hours"
+   },
+   {
+    "term": "die Fortzahlung des Gehalts",
+    "def": "continued payment of salary"
+   },
+   {
+    "term": "frei Haus",
+    "def": "carriage paid, free delivery"
+   },
+   {
+    "term": "die freiberufliche Tätigkeit",
+    "def": "freelance work"
+   },
+   {
+    "term": "die fundierte Ausbildung",
+    "def": "sound training"
+   },
+   {
+    "term": "sich für einen Bewerber entscheiden",
+    "def": "to decide on an applicant"
+   },
+   {
+    "term": "für Fragen zur Verfügung stehen",
+    "def": "to be available for questions"
+   },
+   {
+    "term": "die Geduld bewahren",
+    "def": "to stay patient"
+   },
+   {
+    "term": "jemandem einen Gefallen tun",
+    "def": "to do someone a favour"
+   },
+   {
+    "term": "der gefragte Beruf",
+    "def": "a sought-after profession"
+   },
+   {
+    "term": "einen Gegenvorschlag machen",
+    "def": "to make a counter-proposal"
+   },
+   {
+    "term": "das Gehalt verhandeln",
+    "def": "to negotiate one's salary"
+   },
+   {
+    "term": "etwas gemeinsam durchgehen",
+    "def": "to go through something together"
+   },
+   {
+    "term": "gesellschaftlich anerkannt sein",
+    "def": "to be socially recognised"
+   },
+   {
+    "term": "sich gestört fühlen",
+    "def": "to feel disturbed"
+   },
+   {
+    "term": "gesundheitliche Probleme haben",
+    "def": "to have health problems"
+   },
+   {
+    "term": "gezielte Fragen stellen",
+    "def": "to ask specific questions"
+   },
+   {
+    "term": "gezwungen sein, etwas zu tun",
+    "def": "to be forced to do something"
+   },
+   {
+    "term": "das giftige Material",
+    "def": "toxic material"
+   },
+   {
+    "term": "das Gleichgewicht verlieren",
+    "def": "to lose one's balance"
+   },
+   {
+    "term": "eine Grafik einpflegen",
+    "def": "to insert a graphic"
+   },
+   {
+    "term": "gründlich Zähne putzen",
+    "def": "to brush one's teeth thoroughly"
+   },
+   {
+    "term": "gut / schlecht anlaufen",
+    "def": "to start well / badly"
+   },
+   {
+    "term": "gut / schlecht wirtschaften",
+    "def": "to manage money well / badly"
+   },
+   {
+    "term": "einen guten Eindruck machen",
+    "def": "to make a good impression"
+   },
+   {
+    "term": "einen Gutschein anbieten",
+    "def": "to offer a voucher"
+   },
+   {
+    "term": "die Haut kühlen",
+    "def": "to cool the skin"
+   },
+   {
+    "term": "ein hohes Arbeitspensum haben",
+    "def": "to have a heavy workload"
+   },
+   {
+    "term": "im Anhang",
+    "def": "attached, enclosed"
+   },
+   {
+    "term": "im Homeoffice arbeiten",
+    "def": "to work from home"
+   },
+   {
+    "term": "in bar bezahlen",
+    "def": "to pay in cash"
+   },
+   {
+    "term": "in der Verwaltung arbeiten",
+    "def": "to work in administration"
+   },
+   {
+    "term": "sich in die Situation des anderen versetzen",
+    "def": "to put oneself in the other person's position"
+   },
+   {
+    "term": "in dringenden Fällen",
+    "def": "in urgent cases"
+   },
+   {
+    "term": "in Gefahr bringen",
+    "def": "to put in danger"
+   },
+   {
+    "term": "inklusive der gesetzlich geltenden Mehrwertsteuer",
+    "def": "including statutory VAT"
+   },
+   {
+    "term": "den Interessen und Qualifikationen entsprechen",
+    "def": "to match the interests and qualifications"
+   },
+   {
+    "term": "das internationale Unternehmen",
+    "def": "international company"
+   },
+   {
+    "term": "die interne Angelegenheit",
+    "def": "internal matter"
+   },
+   {
+    "term": "Karriere machen",
+    "def": "to make a career"
+   },
+   {
+    "term": "keine Garantie übernehmen",
+    "def": "to give no guarantee"
+   },
+   {
+    "term": "keine Zeit verlieren",
+    "def": "to lose no time"
+   },
+   {
+    "term": "keine Zeit verschwenden",
+    "def": "to waste no time"
+   }
+  ]
+ }
+]

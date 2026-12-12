@@ -1,0 +1,952 @@
+[
+ {
+  "title": "A1 Wordlist 2 · Er–La - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Erdbeere",
+    "def": "die, -n"
+   },
+   {
+    "term": "Ergebnis",
+    "def": "das, -se"
+   },
+   {
+    "term": "Erkältung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Fahrgast",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Fahrkarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Familienfoto",
+    "def": "das, -s"
+   },
+   {
+    "term": "Ferienhaus",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Fußballspieler",
+    "def": "der, -"
+   },
+   {
+    "term": "Führung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Garage",
+    "def": "die, -n"
+   },
+   {
+    "term": "Gartenparty",
+    "def": "die, -s"
+   },
+   {
+    "term": "Geburtsdatum",
+    "def": "das, Geburtsdaten"
+   },
+   {
+    "term": "Geburtstagstorte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Gerät",
+    "def": "das, -e"
+   },
+   {
+    "term": "Geschäft",
+    "def": "das, -e"
+   },
+   {
+    "term": "Geschlecht",
+    "def": "das, -er"
+   },
+   {
+    "term": "Gesundheitskarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Getränk",
+    "def": "das, -e"
+   },
+   {
+    "term": "Gewicht",
+    "def": "das, -e"
+   },
+   {
+    "term": "Gewohnheit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Gleis",
+    "def": "das, -e"
+   },
+   {
+    "term": "Glückstag",
+    "def": "der, -e"
+   },
+   {
+    "term": "Grammatik",
+    "def": "die, -en"
+   },
+   {
+    "term": "Großeltern",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Gruppe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Hähnchen",
+    "def": "das, -"
+   },
+   {
+    "term": "Halbpension",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Halle",
+    "def": "die, -n"
+   },
+   {
+    "term": "Hals-Nasen-Ohren-Arzt",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Halsschmerzen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Halsweh",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Handschuh",
+    "def": "der, -e"
+   },
+   {
+    "term": "Handynummer",
+    "def": "die, -n"
+   },
+   {
+    "term": "Hase",
+    "def": "der, -n"
+   },
+   {
+    "term": "Hauptbahnhof",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Hauptsache",
+    "def": "die, -n"
+   },
+   {
+    "term": "Hausaufgabe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Hausflur",
+    "def": "der, -e"
+   },
+   {
+    "term": "Hausnummer",
+    "def": "die, -n"
+   },
+   {
+    "term": "Haustier",
+    "def": "das, -e"
+   },
+   {
+    "term": "Heimatland",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Herd",
+    "def": "der, -e"
+   },
+   {
+    "term": "Himbeere",
+    "def": "die, -n"
+   },
+   {
+    "term": "Himmelsrichtung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Hochhaus",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Hochzeitsfeier",
+    "def": "die, -n"
+   },
+   {
+    "term": "Hustensaft",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Idee",
+    "def": "die, -n"
+   },
+   {
+    "term": "Immobilie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Informationsschalter",
+    "def": "der, -"
+   },
+   {
+    "term": "Inselrundfahrt",
+    "def": "die, -en"
+   },
+   {
+    "term": "Intercity",
+    "def": "der, -s"
+   },
+   {
+    "term": "Interview",
+    "def": "das, -s"
+   },
+   {
+    "term": "Jahreszahl",
+    "def": "die, -en"
+   },
+   {
+    "term": "Jobcenter",
+    "def": "das, -"
+   },
+   {
+    "term": "Jogginganzug",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Joghurt",
+    "def": "der, -s"
+   },
+   {
+    "term": "Kantine",
+    "def": "die, -n"
+   },
+   {
+    "term": "Kassenbon",
+    "def": "der, -s"
+   },
+   {
+    "term": "Kassierer",
+    "def": "der, -"
+   },
+   {
+    "term": "Kassiererin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Kaufhaus",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Keks",
+    "def": "der, -e"
+   },
+   {
+    "term": "Kellner",
+    "def": "der, -"
+   },
+   {
+    "term": "Kichererbse",
+    "def": "die, -n"
+   },
+   {
+    "term": "Kinderbetreuung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Kinderzimmer",
+    "def": "das, -"
+   },
+   {
+    "term": "Kirsche",
+    "def": "die, -n"
+   },
+   {
+    "term": "Kiwi",
+    "def": "die, -s"
+   },
+   {
+    "term": "Klamotten",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Kleid",
+    "def": "das, -er"
+   },
+   {
+    "term": "Kleiderschrank",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Kleidungsstück",
+    "def": "das, -e"
+   },
+   {
+    "term": "Koch",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Köchin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Kopfschmerzen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Körperteil",
+    "def": "der, -e"
+   },
+   {
+    "term": "Krankenpfleger",
+    "def": "der, -"
+   },
+   {
+    "term": "Krankmeldung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Kreditkarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Kundin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Kursbuch",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Kursraum",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Kursteilnehmer",
+    "def": "der, -"
+   },
+   {
+    "term": "Kurzstrecke",
+    "def": "die, -n"
+   },
+   {
+    "term": "Lammfleisch",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Landkarte",
+    "def": "die, -n"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 2 · Er–La - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "die Erdbeere",
+    "def": "strawberry"
+   },
+   {
+    "term": "das Ergebnis",
+    "def": "result"
+   },
+   {
+    "term": "die Erkältung",
+    "def": "cold (illness)"
+   },
+   {
+    "term": "der Fahrgast",
+    "def": "passenger"
+   },
+   {
+    "term": "die Fahrkarte",
+    "def": "ticket"
+   },
+   {
+    "term": "das Familienfoto",
+    "def": "family photo"
+   },
+   {
+    "term": "das Ferienhaus",
+    "def": "holiday home"
+   },
+   {
+    "term": "der Fußballspieler",
+    "def": "football player"
+   },
+   {
+    "term": "die Führung",
+    "def": "guided tour"
+   },
+   {
+    "term": "die Garage",
+    "def": "garage"
+   },
+   {
+    "term": "die Gartenparty",
+    "def": "garden party"
+   },
+   {
+    "term": "das Geburtsdatum",
+    "def": "date of birth"
+   },
+   {
+    "term": "die Geburtstagstorte",
+    "def": "birthday cake"
+   },
+   {
+    "term": "das Gerät",
+    "def": "device, appliance"
+   },
+   {
+    "term": "das Geschäft",
+    "def": "shop, business"
+   },
+   {
+    "term": "das Geschlecht",
+    "def": "sex, gender"
+   },
+   {
+    "term": "die Gesundheitskarte",
+    "def": "health insurance card"
+   },
+   {
+    "term": "das Getränk",
+    "def": "drink"
+   },
+   {
+    "term": "das Gewicht",
+    "def": "weight"
+   },
+   {
+    "term": "die Gewohnheit",
+    "def": "habit"
+   },
+   {
+    "term": "das Gleis",
+    "def": "track, platform"
+   },
+   {
+    "term": "der Glückstag",
+    "def": "lucky day"
+   },
+   {
+    "term": "die Grammatik",
+    "def": "grammar"
+   },
+   {
+    "term": "die Großeltern",
+    "def": "grandparents"
+   },
+   {
+    "term": "die Gruppe",
+    "def": "group"
+   },
+   {
+    "term": "das Hähnchen",
+    "def": "chicken"
+   },
+   {
+    "term": "die Halbpension",
+    "def": "half board"
+   },
+   {
+    "term": "die Halle",
+    "def": "hall"
+   },
+   {
+    "term": "der Hals-Nasen-Ohren-Arzt",
+    "def": "ear, nose and throat doctor"
+   },
+   {
+    "term": "die Halsschmerzen",
+    "def": "sore throat"
+   },
+   {
+    "term": "das Halsweh",
+    "def": "sore throat"
+   },
+   {
+    "term": "der Handschuh",
+    "def": "glove"
+   },
+   {
+    "term": "die Handynummer",
+    "def": "mobile number"
+   },
+   {
+    "term": "der Hase",
+    "def": "hare, rabbit"
+   },
+   {
+    "term": "der Hauptbahnhof",
+    "def": "main station"
+   },
+   {
+    "term": "die Hauptsache",
+    "def": "main thing"
+   },
+   {
+    "term": "die Hausaufgabe",
+    "def": "homework"
+   },
+   {
+    "term": "der Hausflur",
+    "def": "hallway (of a building)"
+   },
+   {
+    "term": "die Hausnummer",
+    "def": "house number"
+   },
+   {
+    "term": "das Haustier",
+    "def": "pet"
+   },
+   {
+    "term": "das Heimatland",
+    "def": "home country"
+   },
+   {
+    "term": "der Herd",
+    "def": "stove, cooker"
+   },
+   {
+    "term": "die Himbeere",
+    "def": "raspberry"
+   },
+   {
+    "term": "die Himmelsrichtung",
+    "def": "point of the compass"
+   },
+   {
+    "term": "das Hochhaus",
+    "def": "high-rise building"
+   },
+   {
+    "term": "die Hochzeitsfeier",
+    "def": "wedding party"
+   },
+   {
+    "term": "der Hustensaft",
+    "def": "cough syrup"
+   },
+   {
+    "term": "die Idee",
+    "def": "idea"
+   },
+   {
+    "term": "die Immobilie",
+    "def": "property, real estate"
+   },
+   {
+    "term": "der Informationsschalter",
+    "def": "information desk"
+   },
+   {
+    "term": "die Inselrundfahrt",
+    "def": "island tour"
+   },
+   {
+    "term": "der Intercity",
+    "def": "intercity train"
+   },
+   {
+    "term": "das Interview",
+    "def": "interview"
+   },
+   {
+    "term": "die Jahreszahl",
+    "def": "year (number)"
+   },
+   {
+    "term": "das Jobcenter",
+    "def": "job centre"
+   },
+   {
+    "term": "der Jogginganzug",
+    "def": "tracksuit"
+   },
+   {
+    "term": "der Joghurt",
+    "def": "yoghurt"
+   },
+   {
+    "term": "die Kantine",
+    "def": "canteen"
+   },
+   {
+    "term": "der Kassenbon",
+    "def": "receipt"
+   },
+   {
+    "term": "der Kassierer",
+    "def": "cashier"
+   },
+   {
+    "term": "die Kassiererin",
+    "def": "cashier (female)"
+   },
+   {
+    "term": "das Kaufhaus",
+    "def": "department store"
+   },
+   {
+    "term": "der Keks",
+    "def": "biscuit, cookie"
+   },
+   {
+    "term": "der Kellner",
+    "def": "waiter"
+   },
+   {
+    "term": "die Kichererbse",
+    "def": "chickpea"
+   },
+   {
+    "term": "die Kinderbetreuung",
+    "def": "childcare"
+   },
+   {
+    "term": "das Kinderzimmer",
+    "def": "children's room"
+   },
+   {
+    "term": "die Kirsche",
+    "def": "cherry"
+   },
+   {
+    "term": "die Kiwi",
+    "def": "kiwi"
+   },
+   {
+    "term": "die Klamotten",
+    "def": "clothes (casual)"
+   },
+   {
+    "term": "das Kleid",
+    "def": "dress"
+   },
+   {
+    "term": "der Kleiderschrank",
+    "def": "wardrobe"
+   },
+   {
+    "term": "das Kleidungsstück",
+    "def": "item of clothing"
+   },
+   {
+    "term": "der Koch",
+    "def": "cook"
+   },
+   {
+    "term": "die Köchin",
+    "def": "cook (female)"
+   },
+   {
+    "term": "die Kopfschmerzen",
+    "def": "headache"
+   },
+   {
+    "term": "der Körperteil",
+    "def": "body part"
+   },
+   {
+    "term": "der Krankenpfleger",
+    "def": "nurse (male)"
+   },
+   {
+    "term": "die Krankmeldung",
+    "def": "sick note"
+   },
+   {
+    "term": "die Kreditkarte",
+    "def": "credit card"
+   },
+   {
+    "term": "die Kundin",
+    "def": "customer (female)"
+   },
+   {
+    "term": "das Kursbuch",
+    "def": "coursebook"
+   },
+   {
+    "term": "der Kursraum",
+    "def": "classroom"
+   },
+   {
+    "term": "der Kursteilnehmer",
+    "def": "course participant"
+   },
+   {
+    "term": "die Kurzstrecke",
+    "def": "short distance"
+   },
+   {
+    "term": "das Lammfleisch",
+    "def": "lamb (meat)"
+   },
+   {
+    "term": "die Landkarte",
+    "def": "map"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 2 · Er–La - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "sich erkälten",
+    "def": "to catch a cold"
+   },
+   {
+    "term": "erklären",
+    "def": "to explain"
+   },
+   {
+    "term": "erlauben",
+    "def": "to allow"
+   },
+   {
+    "term": "ersetzen",
+    "def": "to replace"
+   },
+   {
+    "term": "fangen",
+    "def": "to catch"
+   },
+   {
+    "term": "fotografieren",
+    "def": "to take photos"
+   },
+   {
+    "term": "fühlen",
+    "def": "to feel"
+   },
+   {
+    "term": "geben",
+    "def": "to give"
+   },
+   {
+    "term": "gehören",
+    "def": "to belong to"
+   },
+   {
+    "term": "gewinnen",
+    "def": "to win"
+   },
+   {
+    "term": "grillen",
+    "def": "to barbecue"
+   },
+   {
+    "term": "gucken",
+    "def": "to look, to watch"
+   },
+   {
+    "term": "hageln",
+    "def": "to hail"
+   },
+   {
+    "term": "halten",
+    "def": "to hold, to stop"
+   },
+   {
+    "term": "helfen",
+    "def": "to help"
+   },
+   {
+    "term": "installieren",
+    "def": "to install"
+   },
+   {
+    "term": "kriegen",
+    "def": "to get"
+   },
+   {
+    "term": "sich kümmern",
+    "def": "to take care of"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 2 · Er–La - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "falsch",
+    "def": "wrong"
+   },
+   {
+    "term": "flexibel",
+    "def": "flexible"
+   },
+   {
+    "term": "früh",
+    "def": "early"
+   },
+   {
+    "term": "furchtbar",
+    "def": "terrible"
+   },
+   {
+    "term": "gegenseitig",
+    "def": "mutual"
+   },
+   {
+    "term": "genau",
+    "def": "exact, exactly"
+   },
+   {
+    "term": "geöffnet",
+    "def": "open"
+   },
+   {
+    "term": "geschlossen",
+    "def": "closed"
+   },
+   {
+    "term": "gestorben",
+    "def": "dead, died"
+   },
+   {
+    "term": "klar",
+    "def": "clear"
+   },
+   {
+    "term": "knifflig",
+    "def": "tricky"
+   },
+   {
+    "term": "kreativ",
+    "def": "creative"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 2 · Er–La - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "erste",
+    "def": "first"
+   },
+   {
+    "term": "etwas",
+    "def": "something"
+   },
+   {
+    "term": "euch",
+    "def": "you (plural, accusative/dative)"
+   },
+   {
+    "term": "euer / eure",
+    "def": "your (plural)"
+   },
+   {
+    "term": "extra",
+    "def": "extra, especially"
+   },
+   {
+    "term": "fünf",
+    "def": "five"
+   },
+   {
+    "term": "fünfzehn",
+    "def": "fifteen"
+   },
+   {
+    "term": "fünfzig",
+    "def": "fifty"
+   },
+   {
+    "term": "gegen",
+    "def": "against, around (time)"
+   },
+   {
+    "term": "gerade",
+    "def": "just, straight"
+   },
+   {
+    "term": "gern(e)",
+    "def": "gladly, with pleasure"
+   },
+   {
+    "term": "gestern",
+    "def": "yesterday"
+   },
+   {
+    "term": "halb drei",
+    "def": "half past two"
+   },
+   {
+    "term": "halbtags",
+    "def": "part-time (half day)"
+   },
+   {
+    "term": "hinten",
+    "def": "at the back"
+   },
+   {
+    "term": "hundert",
+    "def": "hundred"
+   },
+   {
+    "term": "hunderteins",
+    "def": "one hundred and one"
+   },
+   {
+    "term": "ich",
+    "def": "I"
+   },
+   {
+    "term": "ihm",
+    "def": "to him"
+   },
+   {
+    "term": "Ihnen",
+    "def": "to you (formal)"
+   },
+   {
+    "term": "ihr",
+    "def": "you (plural), her"
+   },
+   {
+    "term": "Ihr / Ihre",
+    "def": "your (formal)"
+   },
+   {
+    "term": "insgesamt",
+    "def": "altogether"
+   },
+   {
+    "term": "jeder / jede / jedes",
+    "def": "every, each"
+   },
+   {
+    "term": "kein / keine",
+    "def": "no, not a"
+   },
+   {
+    "term": "lange",
+    "def": "for a long time"
+   }
+  ]
+ }
+]

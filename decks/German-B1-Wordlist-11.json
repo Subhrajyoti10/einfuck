@@ -1,0 +1,916 @@
+[
+ {
+  "title": "B1 Wordlist 11 · Vi–Zw - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Virus",
+    "def": "das, Viren"
+   },
+   {
+    "term": "Visitenkarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Visum",
+    "def": "das, Visa"
+   },
+   {
+    "term": "Vitamin",
+    "def": "das, -e"
+   },
+   {
+    "term": "Volksschule",
+    "def": "die, -n"
+   },
+   {
+    "term": "Vollkaskoversicherung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Vorfahrt",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Vorort",
+    "def": "der, -e"
+   },
+   {
+    "term": "Vorwurf",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Wanderer",
+    "def": "der, -"
+   },
+   {
+    "term": "Wandertour",
+    "def": "die, -en"
+   },
+   {
+    "term": "Wanderung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Ware",
+    "def": "die, -n"
+   },
+   {
+    "term": "Warenkorb",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Waschraum",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Wasserhahn",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Weise",
+    "def": "die, -n"
+   },
+   {
+    "term": "Weiterleitung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Weltall",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Weltmeisterschaft (WM)",
+    "def": "die, -en"
+   },
+   {
+    "term": "Wertstoff",
+    "def": "der, -e"
+   },
+   {
+    "term": "Wettbewerb",
+    "def": "der, -e"
+   },
+   {
+    "term": "Widerrufsrecht",
+    "def": "das, -e"
+   },
+   {
+    "term": "Widerspruch",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Wiederholung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Wiedervereinigung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Windel",
+    "def": "die, -n"
+   },
+   {
+    "term": "Windschutzscheibe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Wirbelsturm",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Wirtin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Wissenschaftler",
+    "def": "der, -"
+   },
+   {
+    "term": "Wissenschaftlerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Wohnsitz",
+    "def": "der, -e"
+   },
+   {
+    "term": "Wohnwagen",
+    "def": "der, -"
+   },
+   {
+    "term": "Wunde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Wunder",
+    "def": "das, -"
+   },
+   {
+    "term": "Zahlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Zahnbürste",
+    "def": "die, -n"
+   },
+   {
+    "term": "Zahnpasta",
+    "def": "die, Zahnpasten"
+   },
+   {
+    "term": "Zange",
+    "def": "die, -n"
+   },
+   {
+    "term": "Zeichentrickfilm",
+    "def": "der, -e"
+   },
+   {
+    "term": "Zeile",
+    "def": "die, -n"
+   },
+   {
+    "term": "Zeitmangel",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Zeitpunkt",
+    "def": "der, -e"
+   },
+   {
+    "term": "Zeitraum",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Zeitungsbericht",
+    "def": "der, -e"
+   },
+   {
+    "term": "Zeitverschwendung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Zerstörung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Zigarettenkippe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Zimmerlautstärke",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Zinsen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Zone",
+    "def": "die, -n"
+   },
+   {
+    "term": "Zuhörer",
+    "def": "der, -"
+   },
+   {
+    "term": "Zuhörerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Zündholz",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Zusammenarbeit",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Zusammenhang",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Zusammenleben",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Zusatzqualifikation",
+    "def": "die, -en"
+   },
+   {
+    "term": "Zusatzstoff",
+    "def": "der, -e"
+   },
+   {
+    "term": "Zusatzversicherung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Zuschlag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Zustimmung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Zutaten",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Zutritt",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Zuverlässigkeit",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Zweck",
+    "def": "der, -e"
+   },
+   {
+    "term": "Zweifel",
+    "def": "der, -"
+   },
+   {
+    "term": "Zweitsprache",
+    "def": "die, -n"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 11 · Vi–Zw - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "das Virus",
+    "def": "virus"
+   },
+   {
+    "term": "die Visitenkarte",
+    "def": "business card"
+   },
+   {
+    "term": "das Visum",
+    "def": "visa"
+   },
+   {
+    "term": "das Vitamin",
+    "def": "vitamin"
+   },
+   {
+    "term": "die Volksschule",
+    "def": "primary school (Austria)"
+   },
+   {
+    "term": "die Vollkaskoversicherung",
+    "def": "comprehensive insurance"
+   },
+   {
+    "term": "die Vorfahrt",
+    "def": "right of way"
+   },
+   {
+    "term": "der Vorort",
+    "def": "suburb"
+   },
+   {
+    "term": "der Vorwurf",
+    "def": "reproach"
+   },
+   {
+    "term": "der Wanderer",
+    "def": "hiker"
+   },
+   {
+    "term": "die Wandertour",
+    "def": "hiking tour"
+   },
+   {
+    "term": "die Wanderung",
+    "def": "hike"
+   },
+   {
+    "term": "die Ware",
+    "def": "goods"
+   },
+   {
+    "term": "der Warenkorb",
+    "def": "shopping basket"
+   },
+   {
+    "term": "der Waschraum",
+    "def": "washroom"
+   },
+   {
+    "term": "der Wasserhahn",
+    "def": "tap"
+   },
+   {
+    "term": "die Weise",
+    "def": "way, manner"
+   },
+   {
+    "term": "die Weiterleitung",
+    "def": "forwarding"
+   },
+   {
+    "term": "das Weltall",
+    "def": "space, universe"
+   },
+   {
+    "term": "die Weltmeisterschaft (WM)",
+    "def": "world championship"
+   },
+   {
+    "term": "der Wertstoff",
+    "def": "recyclable material"
+   },
+   {
+    "term": "der Wettbewerb",
+    "def": "competition"
+   },
+   {
+    "term": "das Widerrufsrecht",
+    "def": "right of withdrawal"
+   },
+   {
+    "term": "der Widerspruch",
+    "def": "contradiction, objection"
+   },
+   {
+    "term": "die Wiederholung",
+    "def": "repetition"
+   },
+   {
+    "term": "die Wiedervereinigung",
+    "def": "reunification"
+   },
+   {
+    "term": "die Windel",
+    "def": "nappy"
+   },
+   {
+    "term": "die Windschutzscheibe",
+    "def": "windscreen"
+   },
+   {
+    "term": "der Wirbelsturm",
+    "def": "hurricane"
+   },
+   {
+    "term": "die Wirtin",
+    "def": "landlady"
+   },
+   {
+    "term": "der Wissenschaftler",
+    "def": "scientist"
+   },
+   {
+    "term": "die Wissenschaftlerin",
+    "def": "scientist (female)"
+   },
+   {
+    "term": "der Wohnsitz",
+    "def": "place of residence"
+   },
+   {
+    "term": "der Wohnwagen",
+    "def": "caravan"
+   },
+   {
+    "term": "die Wunde",
+    "def": "wound"
+   },
+   {
+    "term": "das Wunder",
+    "def": "miracle"
+   },
+   {
+    "term": "die Zahlung",
+    "def": "payment"
+   },
+   {
+    "term": "die Zahnbürste",
+    "def": "toothbrush"
+   },
+   {
+    "term": "die Zahnpasta",
+    "def": "toothpaste"
+   },
+   {
+    "term": "die Zange",
+    "def": "pliers"
+   },
+   {
+    "term": "der Zeichentrickfilm",
+    "def": "cartoon"
+   },
+   {
+    "term": "die Zeile",
+    "def": "line"
+   },
+   {
+    "term": "der Zeitmangel",
+    "def": "lack of time"
+   },
+   {
+    "term": "der Zeitpunkt",
+    "def": "point in time"
+   },
+   {
+    "term": "der Zeitraum",
+    "def": "period"
+   },
+   {
+    "term": "der Zeitungsbericht",
+    "def": "newspaper report"
+   },
+   {
+    "term": "die Zeitverschwendung",
+    "def": "waste of time"
+   },
+   {
+    "term": "die Zerstörung",
+    "def": "destruction"
+   },
+   {
+    "term": "die Zigarettenkippe",
+    "def": "cigarette end"
+   },
+   {
+    "term": "die Zimmerlautstärke",
+    "def": "low volume"
+   },
+   {
+    "term": "die Zinsen",
+    "def": "interest (money)"
+   },
+   {
+    "term": "die Zone",
+    "def": "zone"
+   },
+   {
+    "term": "der Zuhörer",
+    "def": "listener"
+   },
+   {
+    "term": "die Zuhörerin",
+    "def": "listener (female)"
+   },
+   {
+    "term": "das Zündholz",
+    "def": "match"
+   },
+   {
+    "term": "die Zusammenarbeit",
+    "def": "cooperation"
+   },
+   {
+    "term": "der Zusammenhang",
+    "def": "connection, context"
+   },
+   {
+    "term": "das Zusammenleben",
+    "def": "living together"
+   },
+   {
+    "term": "die Zusatzqualifikation",
+    "def": "additional qualification"
+   },
+   {
+    "term": "der Zusatzstoff",
+    "def": "additive"
+   },
+   {
+    "term": "die Zusatzversicherung",
+    "def": "supplementary insurance"
+   },
+   {
+    "term": "der Zuschlag",
+    "def": "surcharge"
+   },
+   {
+    "term": "die Zustimmung",
+    "def": "agreement"
+   },
+   {
+    "term": "die Zutaten",
+    "def": "ingredients"
+   },
+   {
+    "term": "der Zutritt",
+    "def": "access, admission"
+   },
+   {
+    "term": "die Zuverlässigkeit",
+    "def": "reliability"
+   },
+   {
+    "term": "der Zweck",
+    "def": "purpose"
+   },
+   {
+    "term": "der Zweifel",
+    "def": "doubt"
+   },
+   {
+    "term": "die Zweitsprache",
+    "def": "second language"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 11 · Vi–Zw - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "vorbeigehen",
+    "def": "to go past"
+   },
+   {
+    "term": "vorhaben",
+    "def": "to plan, to intend"
+   },
+   {
+    "term": "vorhersagen",
+    "def": "to predict"
+   },
+   {
+    "term": "vorkommen",
+    "def": "to happen, to occur"
+   },
+   {
+    "term": "vorlesen",
+    "def": "to read aloud"
+   },
+   {
+    "term": "vorschlagen",
+    "def": "to suggest"
+   },
+   {
+    "term": "vorschreiben",
+    "def": "to prescribe, to dictate"
+   },
+   {
+    "term": "warnen",
+    "def": "to warn"
+   },
+   {
+    "term": "wegfahren",
+    "def": "to drive away"
+   },
+   {
+    "term": "wegräumen",
+    "def": "to clear away"
+   },
+   {
+    "term": "wegschmeißen",
+    "def": "to throw away"
+   },
+   {
+    "term": "wegwerfen",
+    "def": "to throw away"
+   },
+   {
+    "term": "weitergehen",
+    "def": "to go on"
+   },
+   {
+    "term": "weiterhelfen",
+    "def": "to help further"
+   },
+   {
+    "term": "wenden",
+    "def": "to turn"
+   },
+   {
+    "term": "wetten",
+    "def": "to bet"
+   },
+   {
+    "term": "widerrufen",
+    "def": "to revoke, to cancel"
+   },
+   {
+    "term": "widersprechen",
+    "def": "to contradict"
+   },
+   {
+    "term": "wiedervereinigen",
+    "def": "to reunify"
+   },
+   {
+    "term": "wiegen",
+    "def": "to weigh"
+   },
+   {
+    "term": "winken",
+    "def": "to wave"
+   },
+   {
+    "term": "wirken",
+    "def": "to have an effect, to seem"
+   },
+   {
+    "term": "zählen",
+    "def": "to count"
+   },
+   {
+    "term": "zappen",
+    "def": "to channel-hop"
+   },
+   {
+    "term": "zaubern",
+    "def": "to do magic"
+   },
+   {
+    "term": "zelten",
+    "def": "to camp"
+   },
+   {
+    "term": "zerschlagen",
+    "def": "to smash"
+   },
+   {
+    "term": "zerstören",
+    "def": "to destroy"
+   },
+   {
+    "term": "ziehen",
+    "def": "to pull, to move"
+   },
+   {
+    "term": "zudrehen",
+    "def": "to turn off"
+   },
+   {
+    "term": "zugeben",
+    "def": "to admit"
+   },
+   {
+    "term": "zugehen",
+    "def": "to go towards"
+   },
+   {
+    "term": "zulassen",
+    "def": "to allow, to register"
+   },
+   {
+    "term": "zunehmen",
+    "def": "to increase, to put on weight"
+   },
+   {
+    "term": "zuordnen",
+    "def": "to assign, to match"
+   },
+   {
+    "term": "zurechtkommen",
+    "def": "to cope"
+   },
+   {
+    "term": "zurückfahren",
+    "def": "to drive back"
+   },
+   {
+    "term": "zurückkehren",
+    "def": "to return"
+   },
+   {
+    "term": "zurücklassen",
+    "def": "to leave behind"
+   },
+   {
+    "term": "zurückschicken",
+    "def": "to send back"
+   },
+   {
+    "term": "zurücksenden",
+    "def": "to send back"
+   },
+   {
+    "term": "zurücktreten",
+    "def": "to resign, to step back"
+   },
+   {
+    "term": "zusagen",
+    "def": "to accept, to promise"
+   },
+   {
+    "term": "zusammenarbeiten",
+    "def": "to work together"
+   },
+   {
+    "term": "zusammenfassen",
+    "def": "to summarise"
+   },
+   {
+    "term": "zusammenstellen",
+    "def": "to put together"
+   },
+   {
+    "term": "zusammenstoßen",
+    "def": "to collide"
+   },
+   {
+    "term": "zustellen",
+    "def": "to deliver"
+   },
+   {
+    "term": "zustimmen",
+    "def": "to agree"
+   },
+   {
+    "term": "zweifeln",
+    "def": "to doubt"
+   },
+   {
+    "term": "zwingen",
+    "def": "to force"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 11 · Vi–Zw - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "virtuell",
+    "def": "virtual"
+   },
+   {
+    "term": "vordere",
+    "def": "front"
+   },
+   {
+    "term": "vorläufig",
+    "def": "provisional"
+   },
+   {
+    "term": "waagerecht",
+    "def": "horizontal"
+   },
+   {
+    "term": "wahnsinnig",
+    "def": "crazy, incredibly"
+   },
+   {
+    "term": "wasserdicht",
+    "def": "waterproof"
+   },
+   {
+    "term": "weltweit",
+    "def": "worldwide"
+   },
+   {
+    "term": "wertlos",
+    "def": "worthless"
+   },
+   {
+    "term": "wertvoll",
+    "def": "valuable"
+   },
+   {
+    "term": "westlich",
+    "def": "western"
+   },
+   {
+    "term": "wetterfest",
+    "def": "weatherproof"
+   },
+   {
+    "term": "wild",
+    "def": "wild"
+   },
+   {
+    "term": "wöchentlich",
+    "def": "weekly"
+   },
+   {
+    "term": "zahlreich",
+    "def": "numerous"
+   },
+   {
+    "term": "zeitlich",
+    "def": "temporal, in terms of time"
+   },
+   {
+    "term": "zugänglich",
+    "def": "accessible"
+   },
+   {
+    "term": "zügig",
+    "def": "swift"
+   },
+   {
+    "term": "zukünftig",
+    "def": "future"
+   },
+   {
+    "term": "zusätzlich",
+    "def": "additional"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 11 · Vi–Zw - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "voneinander",
+    "def": "from each other"
+   },
+   {
+    "term": "vor allem",
+    "def": "above all"
+   },
+   {
+    "term": "voraus",
+    "def": "ahead"
+   },
+   {
+    "term": "voraussichtlich",
+    "def": "probably, expected"
+   },
+   {
+    "term": "vorhin",
+    "def": "a moment ago"
+   },
+   {
+    "term": "weder ... noch",
+    "def": "neither ... nor"
+   },
+   {
+    "term": "weshalb",
+    "def": "why"
+   },
+   {
+    "term": "wochentags",
+    "def": "on weekdays"
+   },
+   {
+    "term": "worüber",
+    "def": "about what"
+   },
+   {
+    "term": "worum",
+    "def": "about what"
+   },
+   {
+    "term": "zumindest",
+    "def": "at least"
+   },
+   {
+    "term": "zunächst",
+    "def": "first, at first"
+   },
+   {
+    "term": "zwar",
+    "def": "admittedly, indeed"
+   }
+  ]
+ }
+]
