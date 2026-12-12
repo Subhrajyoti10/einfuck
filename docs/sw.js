@@ -1,6 +1,6 @@
 // Offline support: keep a copy of the app's files, serve them from that copy, and refresh it in the background.
 // Bump VERSION whenever the files change so phones pick up the new copy.
-const VERSION = "einfuck-1.8";
+const VERSION = "einfuck-1.9";
 const FILES = ["./", "index.html", "library.js", "translations.js", "manifest.webmanifest",
   "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png"];
 

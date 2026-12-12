@@ -83,6 +83,7 @@
   .list{display:flex;flex-direction:column;gap:8px}
   .item{display:grid;grid-template-columns:1fr 2fr auto;gap:16px;padding:14px 16px;align-items:center}
   .item .term{font-weight:600;border-right:1px solid var(--line);padding-right:16px;white-space:pre-wrap} .item .def{white-space:pre-wrap}
+  .note{display:block;margin-top:6px;font-size:.85rem;color:var(--muted);font-weight:400;white-space:normal} .face .note{font-size:1rem;margin-top:14px}
   .star{background:none;border:none;font-size:1.3rem;color:var(--line);cursor:pointer;padding:4px} .star.on{color:var(--gold)}
   .input{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;resize:vertical}
   .input:focus{outline:2px solid var(--accent-text);outline-offset:-1px} .input.big{font-size:1.15rem}
@@ -182,7 +183,7 @@ function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.ad
 const KEY = "recall.v1";
 // Built-in course (library.js): [{ lesson, decks: [{title, desc, cards:[{term, def}]}] }]
 const LIBRARY = Array.isArray(window.RECALL_LIBRARY) ? window.RECALL_LIBRARY : [];
-const fromLibrary = x => ({ id: uid(), title: x.title, desc: x.desc || "", cards: x.cards.map(c => ({ id: uid(), term: c.term, def: c.def, starred: false, m: 0 })) });
+const fromLibrary = x => ({ id: uid(), title: x.title, desc: x.desc || "", cards: x.cards.map(c => ({ id: uid(), term: c.term, def: c.def, ...(c.note && { note: c.note }), starred: false, m: 0 })) });
 function missingLibraryDecks() {
   const have = new Set(db.decks.map(d => d.title));
   return LIBRARY.flatMap(l => l.decks).filter(x => !have.has(x.title));
@@ -244,6 +245,9 @@ const trRow = def => { if (!def) return null; const d = def.trim(); if (TR.data[
   if (!TRL) { TRL = {}; for (const key in TR.data) TRL[key.toLowerCase()] = TR.data[key]; } return TRL[d.toLowerCase()] || null; };
 const trOf = c => { const k = meaning(); if (k === "en") return null; const row = trRow(c.def); return (row && row[TR.langs.indexOf(k)]) || null; };
 const M = c => trOf(c) || c.def;   // a card's definition as shown, in the chosen language
+// Optional explanation on a card (Bonus words), shown in the chosen language when translated
+const noteOf = c => { if (!c.note) return ""; const k = meaning(); const row = k === "en" ? null : trRow(c.note); return (row && row[TR.langs.indexOf(k)]) || c.note; };
+const noteHtml = c => c.note ? `<span class="note">💡 ${esc(noteOf(c))}</span>` : "";
 // Article decks: each answer is a German article, maybe with a plural ending ("der, ¨e" for "Anfang").
 // They have nothing to translate, and they are read out in German as the whole noun: "der Anfang, die Anfänge".
 const ART = /^(der|die|das)(\/(der|die|das))?(?![\wäöüß])/;
@@ -352,14 +356,14 @@ function homeView(app) {
   // Decks titled "A1 Lesson 3 - Verbs" or "A1 Wordlist 2 · Er–La - Verbs" are grouped by level, then lesson / word-list part
   const loose = [], byLevel = new Map();
   for (const d of db.decks) {
-    const m = d.title.match(/^(([ABC][12]) (?:Lesson|Wordlist) (\d+)(?: · [^-]+?)?)\s+-\s/);
+    const m = d.title.match(/^(([ABC][12]) (?:Lesson|Wordlist) (\d+)(?: · [^-]+?)?)\s+-\s/) || (/^Bonus words\s+-\s/.test(d.title) && [, "Bonus words", "Bonus words"]);
     if (!m) { loose.push(d); continue; }
     if (!byLevel.has(m[2])) byLevel.set(m[2], new Map());
     const lv = byLevel.get(m[2]); if (!lv.has(m[1])) lv.set(m[1], []); lv.get(m[1]).push(d);
   }
   // lessons first (by number), then the word-list parts (by number)
-  const lessonNo = n => { const m = n.match(/(Lesson|Wordlist) (\d+)/); return (m[1] === "Wordlist" ? 1000 : 0) + +m[2]; };
-  const levels = [...byLevel].sort((a, b) => a[0].localeCompare(b[0])).map(([lv, ls]) => [lv, [...ls].sort((a, b) => lessonNo(a[0]) - lessonNo(b[0]))]);
+  const lessonNo = n => { const m = n.match(/(Lesson|Wordlist) (\d+)/); return m ? (m[1] === "Wordlist" ? 1000 : 0) + +m[2] : 0; };
+  const levels = [...byLevel].sort((a, b) => (a[0] === "Bonus words") - (b[0] === "Bonus words") || a[0].localeCompare(b[0])).map(([lv, ls]) => [lv, [...ls].sort((a, b) => lessonNo(a[0]) - lessonNo(b[0]))]);
   const missing = missingLibraryDecks();
   const s = db.streak;
   const streakOn = s && (s.last === new Date().toDateString() || s.last === new Date(Date.now() - 864e5).toDateString());
@@ -386,7 +390,7 @@ function homeView(app) {
       const data = JSON.parse(await f.text()), list = Array.isArray(data) ? data : [data];
       const decks = list.map(x => { if (!x || !x.title || !Array.isArray(x.cards)) throw 0;
         return { id: uid(), title: String(x.title), desc: String(x.desc || ""), ...(x.termLang && { termLang: String(x.termLang) }), ...(x.defLang && { defLang: String(x.defLang) }),
-          cards: x.cards.filter(c => c && c.term && c.def).map(c => ({ id: uid(), term: String(c.term), def: String(c.def), starred: !!c.starred, m: 0 })) }; });
+          cards: x.cards.filter(c => c && c.term && c.def).map(c => ({ id: uid(), term: String(c.term), def: String(c.def), ...(c.note && { note: String(c.note) }), starred: !!c.starred, m: 0 })) }; });
       db.decks.unshift(...decks); save(); route(); toast(`Imported ${decks.length} deck${decks.length > 1 ? "s" : ""}`);
     } catch { toast("That file isn't a valid Einfuck deck export"); }
   };
@@ -405,7 +409,7 @@ function deckView(app, d) {
     <h2 class="section">Games</h2><p class="muted small" style="margin:-4px 0 0">Learn your words while you play.</p>${modeCards(games)}
     ${meaningBar(d)}<div class="top"><h2>${d.cards.length} cards · ${pct(d)}% mastered</h2><button class="btn ghost small" id="reset">Reset progress</button></div>
     <div class="list">${d.cards.map(c => `
-      <div class="card item"><div class="term">${sayBtn("", `data-say="t" data-id="${c.id}"`)}${esc(c.term)}</div><div class="def">${sayBtn("", `data-say="d" data-id="${c.id}"`)}${esc(M(c))}</div>
+      <div class="card item"><div class="term">${sayBtn("", `data-say="t" data-id="${c.id}"`)}${esc(c.term)}</div><div class="def">${sayBtn("", `data-say="d" data-id="${c.id}"`)}${esc(M(c))}${noteHtml(c)}</div>
         <button class="star ${c.starred ? "on" : ""}" data-id="${c.id}" title="Star this card">★</button></div>`).join("")}</div>`;
   app.onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
@@ -413,7 +417,7 @@ function deckView(app, d) {
     else if (b.classList.contains("star")) { const c = d.cards.find(x => x.id === b.dataset.id); c.starred = !c.starred; b.classList.toggle("on", c.starred); save(); }
     else if (b.id === "exp") {
       saveTextFile(d.title.replace(/[^\w-]+/g, "_") + ".json",
-        JSON.stringify({ title: d.title, desc: d.desc, termLang: termLang(d), defLang: defLang(d), cards: d.cards.map(({term, def, starred}) => ({term, def, starred})) }, null, 2));
+        JSON.stringify({ title: d.title, desc: d.desc, termLang: termLang(d), defLang: defLang(d), cards: d.cards.map(({term, def, note, starred}) => ({term, def, ...(note && { note }), starred})) }, null, 2));
     } else if (b.id === "del") { if (confirm(`Delete "${d.title}"? This can't be undone.`)) { db.decks = db.decks.filter(x => x !== d); save(); location.hash = "#/"; } }
     else if (b.id === "reset") { if (confirm("Reset learning progress for this deck?")) { d.cards.forEach(c => c.m = 0); save(); route(); } }
   };
@@ -459,7 +463,7 @@ function editView(app, d) {
   };
   $("#save").onclick = () => {
     const title = $("#title").value.trim();
-    const cards = rows.filter(r => r.term.trim() && r.def.trim()).map(r => ({ id: r.id, term: r.term.trim(), def: r.def.trim(), starred: !!r.starred, m: r.m || 0 }));
+    const cards = rows.filter(r => r.term.trim() && r.def.trim()).map(r => ({ id: r.id, term: r.term.trim(), def: r.def.trim(), ...(r.note && { note: r.note }), starred: !!r.starred, m: r.m || 0 }));
     if (!title) return toast("Give your deck a title");
     if (!cards.length) return toast("Add at least one card with a term and a definition");
     if (isNew) { d = { id: uid(), title, desc: "", cards: [] }; db.decks.unshift(d); }
@@ -489,7 +493,7 @@ function flashView(app, d) {
           <button class="btn ghost small" id="shuf">Shuffle</button><button class="btn ghost small ${starredOnly ? "active" : ""}" id="staronly">★ Starred only</button></div></div>
       <div class="bar"><span style="width:${(i / order.length) * 100}%"></span></div>
       <div class="flip ${flipped ? "flipped" : ""}" id="fc">
-        <div class="face term-side">${sayBtn("sayT")}${esc(c.term)}</div><div class="face def-side">${sayBtn("sayD")}${esc(M(c))}</div>
+        <div class="face term-side">${sayBtn("sayT")}${esc(c.term)}</div><div class="face def-side">${sayBtn("sayD")}<div>${esc(M(c))}${noteHtml(c)}</div></div>
         <button class="star ${c.starred ? "on" : ""}" id="star" title="Star">★</button></div>
       <div class="row center"><button class="btn ghost bad" id="no">✕ Still learning</button><button class="btn ghost" id="prev">←</button>
         <button class="btn ghost" id="next">→</button><button class="btn ghost good" id="yes">✓ Know it</button></div>
