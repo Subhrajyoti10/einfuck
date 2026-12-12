@@ -1,0 +1,988 @@
+[
+ {
+  "title": "B1 Wordlist 3 · Ca–Er - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Camper",
+    "def": "der, -"
+   },
+   {
+    "term": "Campingplatz",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Castingshow",
+    "def": "die, -s"
+   },
+   {
+    "term": "Catering",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "CD-Player",
+    "def": "der, -"
+   },
+   {
+    "term": "Chatroom",
+    "def": "der, -s"
+   },
+   {
+    "term": "Check-in-Schalter",
+    "def": "der, -"
+   },
+   {
+    "term": "Chemikalie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Chip",
+    "def": "der, -s"
+   },
+   {
+    "term": "Chipkarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Chips",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "City",
+    "def": "die, -s"
+   },
+   {
+    "term": "Container",
+    "def": "der, -"
+   },
+   {
+    "term": "Dach",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Darstellung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Datenschutz",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Datenträger",
+    "def": "der, -"
+   },
+   {
+    "term": "Deckel",
+    "def": "der, -"
+   },
+   {
+    "term": "Demokratie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Demonstration",
+    "def": "die, -en"
+   },
+   {
+    "term": "Denkmal",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Detail",
+    "def": "das, -s"
+   },
+   {
+    "term": "Detektivgeschichte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Deutsche Demokratische Republik (DDR)",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Diabetiker",
+    "def": "der, -"
+   },
+   {
+    "term": "Diagramm",
+    "def": "das, -e"
+   },
+   {
+    "term": "Dialekt",
+    "def": "der, -e"
+   },
+   {
+    "term": "Diebstahl",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Dienstreise",
+    "def": "die, -n"
+   },
+   {
+    "term": "Direktorin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Diskothek",
+    "def": "die, -en"
+   },
+   {
+    "term": "Distanz",
+    "def": "die, -en"
+   },
+   {
+    "term": "Doktorin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Dokumentation (Doku)",
+    "def": "die, -en"
+   },
+   {
+    "term": "Döner",
+    "def": "der, -"
+   },
+   {
+    "term": "Donner",
+    "def": "der, -"
+   },
+   {
+    "term": "Doppelbett",
+    "def": "das, -en"
+   },
+   {
+    "term": "Dreck",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Drittel",
+    "def": "das, -"
+   },
+   {
+    "term": "Droge",
+    "def": "die, -n"
+   },
+   {
+    "term": "Drogerie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Durchschnitt",
+    "def": "der, -e"
+   },
+   {
+    "term": "DVD",
+    "def": "die, -s"
+   },
+   {
+    "term": "E-Bike",
+    "def": "das, -s"
+   },
+   {
+    "term": "EC-Karte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Eierkarton",
+    "def": "der, -s"
+   },
+   {
+    "term": "Eierschale",
+    "def": "die, -n"
+   },
+   {
+    "term": "Eigentum",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Eile",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Einbahnstraße",
+    "def": "die, -n"
+   },
+   {
+    "term": "Einbrecher",
+    "def": "der, -"
+   },
+   {
+    "term": "Einbrecherin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Einbruch",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Einfall",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Einführung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Einleitung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Einnahme",
+    "def": "die, -n"
+   },
+   {
+    "term": "Einschreiben",
+    "def": "das, -"
+   },
+   {
+    "term": "Einsteigezeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Eintrittsdatum",
+    "def": "das, Eintrittsdaten"
+   },
+   {
+    "term": "Einwanderung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Einwohnerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Einzahlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Einzelheit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Eisenbahn",
+    "def": "die, -en"
+   },
+   {
+    "term": "Eishockey",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Eiskunstlauf",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Eiweiß",
+    "def": "das, -e"
+   },
+   {
+    "term": "Elefant",
+    "def": "der, -en"
+   },
+   {
+    "term": "Elektroauto",
+    "def": "das, -s"
+   },
+   {
+    "term": "Empfang",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Energiekosten",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Energiesparhaus",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Energiesparlampe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Energieverschwendung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Ente",
+    "def": "die, -n"
+   },
+   {
+    "term": "Entlassung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Entscheidung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Enttäuschung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Entwicklung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Erdbeben",
+    "def": "das, -"
+   },
+   {
+    "term": "Erderwärmung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Ereignis",
+    "def": "das, -se"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 3 · Ca–Er - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "der Camper",
+    "def": "camper"
+   },
+   {
+    "term": "der Campingplatz",
+    "def": "campsite"
+   },
+   {
+    "term": "die Castingshow",
+    "def": "talent show"
+   },
+   {
+    "term": "das Catering",
+    "def": "catering"
+   },
+   {
+    "term": "der CD-Player",
+    "def": "CD player"
+   },
+   {
+    "term": "der Chatroom",
+    "def": "chat room"
+   },
+   {
+    "term": "der Check-in-Schalter",
+    "def": "check-in desk"
+   },
+   {
+    "term": "die Chemikalie",
+    "def": "chemical"
+   },
+   {
+    "term": "der Chip",
+    "def": "chip"
+   },
+   {
+    "term": "die Chipkarte",
+    "def": "chip card"
+   },
+   {
+    "term": "die Chips",
+    "def": "crisps"
+   },
+   {
+    "term": "die City",
+    "def": "city centre"
+   },
+   {
+    "term": "der Container",
+    "def": "container"
+   },
+   {
+    "term": "das Dach",
+    "def": "roof"
+   },
+   {
+    "term": "die Darstellung",
+    "def": "representation"
+   },
+   {
+    "term": "der Datenschutz",
+    "def": "data protection"
+   },
+   {
+    "term": "der Datenträger",
+    "def": "storage medium"
+   },
+   {
+    "term": "der Deckel",
+    "def": "lid"
+   },
+   {
+    "term": "die Demokratie",
+    "def": "democracy"
+   },
+   {
+    "term": "die Demonstration",
+    "def": "demonstration"
+   },
+   {
+    "term": "das Denkmal",
+    "def": "monument"
+   },
+   {
+    "term": "das Detail",
+    "def": "detail"
+   },
+   {
+    "term": "die Detektivgeschichte",
+    "def": "detective story"
+   },
+   {
+    "term": "die Deutsche Demokratische Republik (DDR)",
+    "def": "German Democratic Republic (GDR)"
+   },
+   {
+    "term": "der Diabetiker",
+    "def": "diabetic"
+   },
+   {
+    "term": "das Diagramm",
+    "def": "diagram"
+   },
+   {
+    "term": "der Dialekt",
+    "def": "dialect"
+   },
+   {
+    "term": "der Diebstahl",
+    "def": "theft"
+   },
+   {
+    "term": "die Dienstreise",
+    "def": "business trip"
+   },
+   {
+    "term": "die Direktorin",
+    "def": "director (female)"
+   },
+   {
+    "term": "die Diskothek",
+    "def": "discotheque"
+   },
+   {
+    "term": "die Distanz",
+    "def": "distance"
+   },
+   {
+    "term": "die Doktorin",
+    "def": "doctor (female)"
+   },
+   {
+    "term": "die Dokumentation (Doku)",
+    "def": "documentary"
+   },
+   {
+    "term": "der Döner",
+    "def": "doner kebab"
+   },
+   {
+    "term": "der Donner",
+    "def": "thunder"
+   },
+   {
+    "term": "das Doppelbett",
+    "def": "double bed"
+   },
+   {
+    "term": "der Dreck",
+    "def": "dirt"
+   },
+   {
+    "term": "das Drittel",
+    "def": "third"
+   },
+   {
+    "term": "die Droge",
+    "def": "drug"
+   },
+   {
+    "term": "die Drogerie",
+    "def": "chemist's"
+   },
+   {
+    "term": "der Durchschnitt",
+    "def": "average"
+   },
+   {
+    "term": "die DVD",
+    "def": "DVD"
+   },
+   {
+    "term": "das E-Bike",
+    "def": "e-bike"
+   },
+   {
+    "term": "die EC-Karte",
+    "def": "debit card"
+   },
+   {
+    "term": "der Eierkarton",
+    "def": "egg box"
+   },
+   {
+    "term": "die Eierschale",
+    "def": "eggshell"
+   },
+   {
+    "term": "das Eigentum",
+    "def": "property"
+   },
+   {
+    "term": "die Eile",
+    "def": "hurry"
+   },
+   {
+    "term": "die Einbahnstraße",
+    "def": "one-way street"
+   },
+   {
+    "term": "der Einbrecher",
+    "def": "burglar"
+   },
+   {
+    "term": "die Einbrecherin",
+    "def": "burglar (female)"
+   },
+   {
+    "term": "der Einbruch",
+    "def": "burglary"
+   },
+   {
+    "term": "der Einfall",
+    "def": "idea"
+   },
+   {
+    "term": "die Einführung",
+    "def": "introduction"
+   },
+   {
+    "term": "die Einleitung",
+    "def": "introduction"
+   },
+   {
+    "term": "die Einnahme",
+    "def": "income, taking (of medicine)"
+   },
+   {
+    "term": "das Einschreiben",
+    "def": "registered letter"
+   },
+   {
+    "term": "die Einsteigezeit",
+    "def": "boarding time"
+   },
+   {
+    "term": "das Eintrittsdatum",
+    "def": "start date"
+   },
+   {
+    "term": "die Einwanderung",
+    "def": "immigration"
+   },
+   {
+    "term": "die Einwohnerin",
+    "def": "inhabitant (female)"
+   },
+   {
+    "term": "die Einzahlung",
+    "def": "deposit"
+   },
+   {
+    "term": "die Einzelheit",
+    "def": "detail"
+   },
+   {
+    "term": "die Eisenbahn",
+    "def": "railway"
+   },
+   {
+    "term": "das Eishockey",
+    "def": "ice hockey"
+   },
+   {
+    "term": "der Eiskunstlauf",
+    "def": "figure skating"
+   },
+   {
+    "term": "das Eiweiß",
+    "def": "egg white, protein"
+   },
+   {
+    "term": "der Elefant",
+    "def": "elephant"
+   },
+   {
+    "term": "das Elektroauto",
+    "def": "electric car"
+   },
+   {
+    "term": "der Empfang",
+    "def": "reception"
+   },
+   {
+    "term": "die Energiekosten",
+    "def": "energy costs"
+   },
+   {
+    "term": "das Energiesparhaus",
+    "def": "energy-efficient house"
+   },
+   {
+    "term": "die Energiesparlampe",
+    "def": "energy-saving lamp"
+   },
+   {
+    "term": "die Energieverschwendung",
+    "def": "waste of energy"
+   },
+   {
+    "term": "die Ente",
+    "def": "duck"
+   },
+   {
+    "term": "die Entlassung",
+    "def": "dismissal, discharge"
+   },
+   {
+    "term": "die Entscheidung",
+    "def": "decision"
+   },
+   {
+    "term": "die Enttäuschung",
+    "def": "disappointment"
+   },
+   {
+    "term": "die Entwicklung",
+    "def": "development"
+   },
+   {
+    "term": "das Erdbeben",
+    "def": "earthquake"
+   },
+   {
+    "term": "die Erderwärmung",
+    "def": "global warming"
+   },
+   {
+    "term": "das Ereignis",
+    "def": "event"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 3 · Ca–Er - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "campen",
+    "def": "to camp"
+   },
+   {
+    "term": "checken",
+    "def": "to check"
+   },
+   {
+    "term": "darstellen",
+    "def": "to represent, to portray"
+   },
+   {
+    "term": "dekorieren",
+    "def": "to decorate"
+   },
+   {
+    "term": "dienen",
+    "def": "to serve"
+   },
+   {
+    "term": "donnern",
+    "def": "to thunder"
+   },
+   {
+    "term": "dran sein",
+    "def": "to be next, to be someone's turn"
+   },
+   {
+    "term": "duzen",
+    "def": "to address as \"du\""
+   },
+   {
+    "term": "sich eignen",
+    "def": "to be suitable"
+   },
+   {
+    "term": "eilen",
+    "def": "to hurry"
+   },
+   {
+    "term": "einbrechen",
+    "def": "to break in"
+   },
+   {
+    "term": "einchecken",
+    "def": "to check in"
+   },
+   {
+    "term": "einfallen",
+    "def": "to occur to"
+   },
+   {
+    "term": "einfügen",
+    "def": "to insert"
+   },
+   {
+    "term": "einführen",
+    "def": "to introduce"
+   },
+   {
+    "term": "eingehen",
+    "def": "to arrive, to enter into"
+   },
+   {
+    "term": "einhalten",
+    "def": "to keep, to observe"
+   },
+   {
+    "term": "sich einigen",
+    "def": "to agree"
+   },
+   {
+    "term": "einlegen",
+    "def": "to put in"
+   },
+   {
+    "term": "einnehmen",
+    "def": "to take (medicine), to earn"
+   },
+   {
+    "term": "einparken",
+    "def": "to park"
+   },
+   {
+    "term": "einreichen",
+    "def": "to submit"
+   },
+   {
+    "term": "einschalten",
+    "def": "to switch on"
+   },
+   {
+    "term": "einsetzen",
+    "def": "to use, to insert"
+   },
+   {
+    "term": "einsperren",
+    "def": "to lock up"
+   },
+   {
+    "term": "eintreten",
+    "def": "to enter, to join"
+   },
+   {
+    "term": "empfangen",
+    "def": "to receive"
+   },
+   {
+    "term": "entdecken",
+    "def": "to discover"
+   },
+   {
+    "term": "entfernen",
+    "def": "to remove"
+   },
+   {
+    "term": "entgegenkommen",
+    "def": "to come towards, to accommodate"
+   },
+   {
+    "term": "entlassen",
+    "def": "to dismiss, to discharge"
+   },
+   {
+    "term": "entnehmen",
+    "def": "to take from, to gather"
+   },
+   {
+    "term": "sich entschließen",
+    "def": "to decide"
+   },
+   {
+    "term": "entsprechen",
+    "def": "to correspond to"
+   },
+   {
+    "term": "entstehen",
+    "def": "to arise"
+   },
+   {
+    "term": "enttäuschen",
+    "def": "to disappoint"
+   },
+   {
+    "term": "entwickeln",
+    "def": "to develop"
+   },
+   {
+    "term": "sich ereignen",
+    "def": "to happen"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 3 · Ca–Er - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "cool",
+    "def": "cool"
+   },
+   {
+    "term": "dankbar",
+    "def": "grateful"
+   },
+   {
+    "term": "demokratisch",
+    "def": "democratic"
+   },
+   {
+    "term": "dicht",
+    "def": "dense, tight"
+   },
+   {
+    "term": "digital",
+    "def": "digital"
+   },
+   {
+    "term": "doof",
+    "def": "stupid"
+   },
+   {
+    "term": "doppelt",
+    "def": "double"
+   },
+   {
+    "term": "dramatisch",
+    "def": "dramatic"
+   },
+   {
+    "term": "durchlässig",
+    "def": "permeable"
+   },
+   {
+    "term": "durstig",
+    "def": "thirsty"
+   },
+   {
+    "term": "ehemalig",
+    "def": "former"
+   },
+   {
+    "term": "eigenverantwortlich",
+    "def": "on one's own responsibility"
+   },
+   {
+    "term": "eindeutig",
+    "def": "clear, unambiguous"
+   },
+   {
+    "term": "einheitlich",
+    "def": "uniform"
+   },
+   {
+    "term": "einig",
+    "def": "agreed"
+   },
+   {
+    "term": "einseitig",
+    "def": "one-sided"
+   },
+   {
+    "term": "einzeln",
+    "def": "individual, single"
+   },
+   {
+    "term": "einzig",
+    "def": "only, single"
+   },
+   {
+    "term": "elegant",
+    "def": "elegant"
+   },
+   {
+    "term": "elektrisch",
+    "def": "electric"
+   },
+   {
+    "term": "elektronisch",
+    "def": "electronic"
+   },
+   {
+    "term": "emotional",
+    "def": "emotional"
+   },
+   {
+    "term": "endgültig",
+    "def": "final"
+   },
+   {
+    "term": "englischsprachig",
+    "def": "English-speaking"
+   },
+   {
+    "term": "entschlossen",
+    "def": "determined"
+   },
+   {
+    "term": "entspannend",
+    "def": "relaxing"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 3 · Ca–Er - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "daher",
+    "def": "therefore, from there"
+   },
+   {
+    "term": "dahin",
+    "def": "there (direction)"
+   },
+   {
+    "term": "demnächst",
+    "def": "soon"
+   },
+   {
+    "term": "diesmal",
+    "def": "this time"
+   },
+   {
+    "term": "dorthin",
+    "def": "there (to that place)"
+   },
+   {
+    "term": "drin",
+    "def": "inside"
+   },
+   {
+    "term": "eher",
+    "def": "rather, sooner"
+   },
+   {
+    "term": "einerseits",
+    "def": "on the one hand"
+   },
+   {
+    "term": "einschließlich",
+    "def": "including"
+   }
+  ]
+ }
+]

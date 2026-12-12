@@ -1,0 +1,936 @@
+[
+ {
+  "title": "A2 Wordlist 6 · Ti–Zw - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Tischdekoration",
+    "def": "die, -en"
+   },
+   {
+    "term": "Tischler",
+    "def": "der, -"
+   },
+   {
+    "term": "Toaster",
+    "def": "der, -"
+   },
+   {
+    "term": "Tonne",
+    "def": "die, -n"
+   },
+   {
+    "term": "Tour",
+    "def": "die, -en"
+   },
+   {
+    "term": "Trainer",
+    "def": "der, -"
+   },
+   {
+    "term": "Training",
+    "def": "das, -s"
+   },
+   {
+    "term": "Treffpunkt",
+    "def": "der, -e"
+   },
+   {
+    "term": "Treppenhaus",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Trick",
+    "def": "der, -s"
+   },
+   {
+    "term": "Übelkeit",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Überfall",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Überraschung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Überwachungskamera",
+    "def": "die, -s"
+   },
+   {
+    "term": "Überweisung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Überweisungsformular",
+    "def": "das, -e"
+   },
+   {
+    "term": "Umfrage",
+    "def": "die, -n"
+   },
+   {
+    "term": "Umkleide",
+    "def": "die, -n"
+   },
+   {
+    "term": "Umzug",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Umzugskarton",
+    "def": "der, -s"
+   },
+   {
+    "term": "Uniform",
+    "def": "die, -en"
+   },
+   {
+    "term": "Unterlagen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Unterschied",
+    "def": "der, -e"
+   },
+   {
+    "term": "Unterwäsche",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Urkunde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Vanilleeis",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Variante",
+    "def": "die, -n"
+   },
+   {
+    "term": "Vase",
+    "def": "die, -n"
+   },
+   {
+    "term": "Vegetarier",
+    "def": "der, -"
+   },
+   {
+    "term": "Verabredung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Verabschiedung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Veranstaltungshinweis",
+    "def": "der, -e"
+   },
+   {
+    "term": "Veranstaltungstipp",
+    "def": "der, -s"
+   },
+   {
+    "term": "Verbraucherzähler",
+    "def": "der, -"
+   },
+   {
+    "term": "Verhalten",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Verkehr",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Vermeidung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Verpackung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Versicherung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Versicherungsnehmer",
+    "def": "der, -"
+   },
+   {
+    "term": "Versicherungstarif",
+    "def": "der, -e"
+   },
+   {
+    "term": "Verspannung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Versuch",
+    "def": "der, -e"
+   },
+   {
+    "term": "Vertrag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Vertrieb",
+    "def": "der, -e"
+   },
+   {
+    "term": "Verwendungszweck",
+    "def": "der, -e"
+   },
+   {
+    "term": "Vokabeltest",
+    "def": "der, -s"
+   },
+   {
+    "term": "Volleyball",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Vollzeitstelle",
+    "def": "die, -n"
+   },
+   {
+    "term": "Vorbereitung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Vorkenntnisse",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Vorlage",
+    "def": "die, -n"
+   },
+   {
+    "term": "Vorlesung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Vortrag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Wanderschuh",
+    "def": "der, -e"
+   },
+   {
+    "term": "Wärmflasche",
+    "def": "die, -n"
+   },
+   {
+    "term": "Webseite",
+    "def": "die, -n"
+   },
+   {
+    "term": "Weiterbildung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Werbeagentur",
+    "def": "die, -en"
+   },
+   {
+    "term": "Werbeflyer",
+    "def": "der, -"
+   },
+   {
+    "term": "Werbetexter",
+    "def": "der, -"
+   },
+   {
+    "term": "Werktag",
+    "def": "der, -e"
+   },
+   {
+    "term": "Wohngemeinschaft",
+    "def": "die, -en"
+   },
+   {
+    "term": "Wohnungsbesichtigung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Workshop",
+    "def": "der, -s"
+   },
+   {
+    "term": "Yoga",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Zähler",
+    "def": "der, -"
+   },
+   {
+    "term": "Zahlungsempfänger",
+    "def": "der, -"
+   },
+   {
+    "term": "Zeitmanagement",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Zelt",
+    "def": "das, -e"
+   },
+   {
+    "term": "Zertifikat",
+    "def": "das, -e"
+   },
+   {
+    "term": "Zeuge",
+    "def": "der, -n"
+   },
+   {
+    "term": "Zeugin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Zirkus",
+    "def": "der, -se"
+   },
+   {
+    "term": "Zucchini",
+    "def": "die, -"
+   },
+   {
+    "term": "Zugang",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Zulassungsstelle",
+    "def": "die, -n"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 6 · Ti–Zw - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "die Tischdekoration",
+    "def": "table decoration"
+   },
+   {
+    "term": "der Tischler",
+    "def": "carpenter"
+   },
+   {
+    "term": "der Toaster",
+    "def": "toaster"
+   },
+   {
+    "term": "die Tonne",
+    "def": "bin, tonne"
+   },
+   {
+    "term": "die Tour",
+    "def": "tour"
+   },
+   {
+    "term": "der Trainer",
+    "def": "coach, trainer"
+   },
+   {
+    "term": "das Training",
+    "def": "training"
+   },
+   {
+    "term": "der Treffpunkt",
+    "def": "meeting point"
+   },
+   {
+    "term": "das Treppenhaus",
+    "def": "stairwell"
+   },
+   {
+    "term": "der Trick",
+    "def": "trick"
+   },
+   {
+    "term": "die Übelkeit",
+    "def": "nausea"
+   },
+   {
+    "term": "der Überfall",
+    "def": "robbery, attack"
+   },
+   {
+    "term": "die Überraschung",
+    "def": "surprise"
+   },
+   {
+    "term": "die Überwachungskamera",
+    "def": "surveillance camera"
+   },
+   {
+    "term": "die Überweisung",
+    "def": "transfer, referral"
+   },
+   {
+    "term": "das Überweisungsformular",
+    "def": "transfer form"
+   },
+   {
+    "term": "die Umfrage",
+    "def": "survey"
+   },
+   {
+    "term": "die Umkleide",
+    "def": "changing room"
+   },
+   {
+    "term": "der Umzug",
+    "def": "move (house)"
+   },
+   {
+    "term": "der Umzugskarton",
+    "def": "moving box"
+   },
+   {
+    "term": "die Uniform",
+    "def": "uniform"
+   },
+   {
+    "term": "die Unterlagen",
+    "def": "documents"
+   },
+   {
+    "term": "der Unterschied",
+    "def": "difference"
+   },
+   {
+    "term": "die Unterwäsche",
+    "def": "underwear"
+   },
+   {
+    "term": "die Urkunde",
+    "def": "certificate"
+   },
+   {
+    "term": "das Vanilleeis",
+    "def": "vanilla ice cream"
+   },
+   {
+    "term": "die Variante",
+    "def": "variant"
+   },
+   {
+    "term": "die Vase",
+    "def": "vase"
+   },
+   {
+    "term": "der Vegetarier",
+    "def": "vegetarian"
+   },
+   {
+    "term": "die Verabredung",
+    "def": "appointment, date"
+   },
+   {
+    "term": "die Verabschiedung",
+    "def": "farewell"
+   },
+   {
+    "term": "der Veranstaltungshinweis",
+    "def": "event notice"
+   },
+   {
+    "term": "der Veranstaltungstipp",
+    "def": "event tip"
+   },
+   {
+    "term": "der Verbraucherzähler",
+    "def": "consumption meter"
+   },
+   {
+    "term": "das Verhalten",
+    "def": "behaviour"
+   },
+   {
+    "term": "der Verkehr",
+    "def": "traffic"
+   },
+   {
+    "term": "die Vermeidung",
+    "def": "avoidance"
+   },
+   {
+    "term": "die Verpackung",
+    "def": "packaging"
+   },
+   {
+    "term": "die Versicherung",
+    "def": "insurance"
+   },
+   {
+    "term": "der Versicherungsnehmer",
+    "def": "policyholder"
+   },
+   {
+    "term": "der Versicherungstarif",
+    "def": "insurance rate"
+   },
+   {
+    "term": "die Verspannung",
+    "def": "tension (muscle)"
+   },
+   {
+    "term": "der Versuch",
+    "def": "attempt"
+   },
+   {
+    "term": "der Vertrag",
+    "def": "contract"
+   },
+   {
+    "term": "der Vertrieb",
+    "def": "sales, distribution"
+   },
+   {
+    "term": "der Verwendungszweck",
+    "def": "payment reference"
+   },
+   {
+    "term": "der Vokabeltest",
+    "def": "vocabulary test"
+   },
+   {
+    "term": "der Volleyball",
+    "def": "volleyball"
+   },
+   {
+    "term": "die Vollzeitstelle",
+    "def": "full-time job"
+   },
+   {
+    "term": "die Vorbereitung",
+    "def": "preparation"
+   },
+   {
+    "term": "die Vorkenntnisse",
+    "def": "previous knowledge"
+   },
+   {
+    "term": "die Vorlage",
+    "def": "template, submission"
+   },
+   {
+    "term": "die Vorlesung",
+    "def": "lecture"
+   },
+   {
+    "term": "der Vortrag",
+    "def": "talk, presentation"
+   },
+   {
+    "term": "der Wanderschuh",
+    "def": "hiking boot"
+   },
+   {
+    "term": "die Wärmflasche",
+    "def": "hot-water bottle"
+   },
+   {
+    "term": "die Webseite",
+    "def": "web page"
+   },
+   {
+    "term": "die Weiterbildung",
+    "def": "further training"
+   },
+   {
+    "term": "die Werbeagentur",
+    "def": "advertising agency"
+   },
+   {
+    "term": "der Werbeflyer",
+    "def": "advertising flyer"
+   },
+   {
+    "term": "der Werbetexter",
+    "def": "copywriter"
+   },
+   {
+    "term": "der Werktag",
+    "def": "working day"
+   },
+   {
+    "term": "die Wohngemeinschaft",
+    "def": "shared flat"
+   },
+   {
+    "term": "die Wohnungsbesichtigung",
+    "def": "flat viewing"
+   },
+   {
+    "term": "der Workshop",
+    "def": "workshop"
+   },
+   {
+    "term": "das Yoga",
+    "def": "yoga"
+   },
+   {
+    "term": "der Zähler",
+    "def": "meter"
+   },
+   {
+    "term": "der Zahlungsempfänger",
+    "def": "payee"
+   },
+   {
+    "term": "das Zeitmanagement",
+    "def": "time management"
+   },
+   {
+    "term": "das Zelt",
+    "def": "tent"
+   },
+   {
+    "term": "das Zertifikat",
+    "def": "certificate"
+   },
+   {
+    "term": "der Zeuge",
+    "def": "witness"
+   },
+   {
+    "term": "die Zeugin",
+    "def": "witness (female)"
+   },
+   {
+    "term": "der Zirkus",
+    "def": "circus"
+   },
+   {
+    "term": "die Zucchini",
+    "def": "courgette"
+   },
+   {
+    "term": "der Zugang",
+    "def": "access"
+   },
+   {
+    "term": "die Zulassungsstelle",
+    "def": "vehicle registration office"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 6 · Ti–Zw - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "trainieren",
+    "def": "to train"
+   },
+   {
+    "term": "träumen",
+    "def": "to dream"
+   },
+   {
+    "term": "trennen",
+    "def": "to separate"
+   },
+   {
+    "term": "turnen",
+    "def": "to do gymnastics"
+   },
+   {
+    "term": "üben",
+    "def": "to practise"
+   },
+   {
+    "term": "überfallen",
+    "def": "to attack, to rob"
+   },
+   {
+    "term": "überlasten",
+    "def": "to overload"
+   },
+   {
+    "term": "übernehmen",
+    "def": "to take over"
+   },
+   {
+    "term": "übersenden",
+    "def": "to send"
+   },
+   {
+    "term": "übersetzen",
+    "def": "to translate"
+   },
+   {
+    "term": "umknicken",
+    "def": "to twist (an ankle)"
+   },
+   {
+    "term": "umschreiben",
+    "def": "to rewrite, to paraphrase"
+   },
+   {
+    "term": "sich unterhalten",
+    "def": "to talk, to chat"
+   },
+   {
+    "term": "unternehmen",
+    "def": "to undertake, to do"
+   },
+   {
+    "term": "untersuchen",
+    "def": "to examine"
+   },
+   {
+    "term": "veranstalten",
+    "def": "to organise, to hold"
+   },
+   {
+    "term": "verbessern",
+    "def": "to improve"
+   },
+   {
+    "term": "verbieten",
+    "def": "to forbid"
+   },
+   {
+    "term": "verbringen",
+    "def": "to spend (time)"
+   },
+   {
+    "term": "verlegen",
+    "def": "to postpone, to lay"
+   },
+   {
+    "term": "sich verletzen",
+    "def": "to get hurt"
+   },
+   {
+    "term": "sich verlieben",
+    "def": "to fall in love"
+   },
+   {
+    "term": "verlieren",
+    "def": "to lose"
+   },
+   {
+    "term": "vermeiden",
+    "def": "to avoid"
+   },
+   {
+    "term": "vermitteln",
+    "def": "to arrange, to convey"
+   },
+   {
+    "term": "verpassen",
+    "def": "to miss"
+   },
+   {
+    "term": "verschieben",
+    "def": "to postpone"
+   },
+   {
+    "term": "verschlafen",
+    "def": "to oversleep"
+   },
+   {
+    "term": "verschreiben",
+    "def": "to prescribe"
+   },
+   {
+    "term": "verteilen",
+    "def": "to distribute"
+   },
+   {
+    "term": "verwenden",
+    "def": "to use"
+   },
+   {
+    "term": "vorbeikommen",
+    "def": "to drop by"
+   },
+   {
+    "term": "vorbereiten",
+    "def": "to prepare"
+   },
+   {
+    "term": "wecken",
+    "def": "to wake (someone)"
+   },
+   {
+    "term": "weggehen",
+    "def": "to go away"
+   },
+   {
+    "term": "weglaufen",
+    "def": "to run away"
+   },
+   {
+    "term": "werfen",
+    "def": "to throw"
+   },
+   {
+    "term": "zubereiten",
+    "def": "to prepare (food)"
+   },
+   {
+    "term": "zumachen",
+    "def": "to close"
+   },
+   {
+    "term": "zurückgeben",
+    "def": "to give back"
+   },
+   {
+    "term": "zuschauen",
+    "def": "to watch"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 6 · Ti–Zw - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "total",
+    "def": "total, totally"
+   },
+   {
+    "term": "umfangreich",
+    "def": "extensive"
+   },
+   {
+    "term": "unbürokratisch",
+    "def": "unbureaucratic"
+   },
+   {
+    "term": "unfair",
+    "def": "unfair"
+   },
+   {
+    "term": "ungarisch",
+    "def": "Hungarian"
+   },
+   {
+    "term": "ungenügend",
+    "def": "insufficient"
+   },
+   {
+    "term": "unprofessionell",
+    "def": "unprofessional"
+   },
+   {
+    "term": "unsympathisch",
+    "def": "unpleasant"
+   },
+   {
+    "term": "unzufrieden",
+    "def": "dissatisfied"
+   },
+   {
+    "term": "verabredet",
+    "def": "having an appointment"
+   },
+   {
+    "term": "verehrt",
+    "def": "dear, esteemed"
+   },
+   {
+    "term": "verspätet",
+    "def": "delayed"
+   },
+   {
+    "term": "vollständig",
+    "def": "complete"
+   },
+   {
+    "term": "vorhanden",
+    "def": "available, existing"
+   },
+   {
+    "term": "wahr",
+    "def": "true"
+   },
+   {
+    "term": "weich",
+    "def": "soft"
+   },
+   {
+    "term": "wundervoll",
+    "def": "wonderful"
+   },
+   {
+    "term": "zuständig",
+    "def": "responsible"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 6 · Ti–Zw - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "tschüs",
+    "def": "bye"
+   },
+   {
+    "term": "übrigens",
+    "def": "by the way"
+   },
+   {
+    "term": "um Mitternacht",
+    "def": "at midnight"
+   },
+   {
+    "term": "viermal",
+    "def": "four times"
+   },
+   {
+    "term": "viertens",
+    "def": "fourthly"
+   },
+   {
+    "term": "vorwärts",
+    "def": "forwards"
+   },
+   {
+    "term": "wahrscheinlich",
+    "def": "probably"
+   },
+   {
+    "term": "weil",
+    "def": "because"
+   },
+   {
+    "term": "weiterhin",
+    "def": "still, furthermore"
+   },
+   {
+    "term": "zeitweise",
+    "def": "at times"
+   },
+   {
+    "term": "zuzüglich",
+    "def": "plus"
+   },
+   {
+    "term": "zweitens",
+    "def": "secondly"
+   },
+   {
+    "term": "zwischendurch",
+    "def": "in between"
+   }
+  ]
+ }
+]

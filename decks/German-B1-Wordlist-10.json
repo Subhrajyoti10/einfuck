@@ -1,0 +1,912 @@
+[
+ {
+  "title": "B1 Wordlist 10 · Tu–Vi - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Tuch",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Türkei",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Türkisch",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Turm",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Übernachtung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Überschwemmung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Übersetzer",
+    "def": "der, -"
+   },
+   {
+    "term": "Übersetzerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Übersetzung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Übersetzungsbüro",
+    "def": "das, -s"
+   },
+   {
+    "term": "Überstunde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Übertragung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Ukraine",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Ukrainer",
+    "def": "der, -"
+   },
+   {
+    "term": "Ukrainerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Umgang",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Umgebung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Umleitung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Umschulung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Umtausch",
+    "def": "der, -e"
+   },
+   {
+    "term": "Umweltverschmutzung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Unfallgefahr",
+    "def": "die, -en"
+   },
+   {
+    "term": "Unglück",
+    "def": "das, -e"
+   },
+   {
+    "term": "Unrecht",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Untergeschoss",
+    "def": "das, -e"
+   },
+   {
+    "term": "Unternehmer",
+    "def": "der, -"
+   },
+   {
+    "term": "Unternehmerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Unterstützung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Unwetter",
+    "def": "das, -"
+   },
+   {
+    "term": "Urlaubstag",
+    "def": "der, -e"
+   },
+   {
+    "term": "Urteil",
+    "def": "das, -e"
+   },
+   {
+    "term": "User",
+    "def": "der, -"
+   },
+   {
+    "term": "Veganer",
+    "def": "der, -"
+   },
+   {
+    "term": "Verbrauch",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Verbraucher",
+    "def": "der, -"
+   },
+   {
+    "term": "Verbrecher",
+    "def": "der, -"
+   },
+   {
+    "term": "Verbrecherin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Verdacht",
+    "def": "der, -e"
+   },
+   {
+    "term": "Vergleich",
+    "def": "der, -e"
+   },
+   {
+    "term": "Vergütung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Verkäuferin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Verkehrszeichen",
+    "def": "das, -"
+   },
+   {
+    "term": "Verlag",
+    "def": "der, -e"
+   },
+   {
+    "term": "Verletzung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Verlierer",
+    "def": "der, -"
+   },
+   {
+    "term": "Vermietung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Vermittlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Versammlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Versand",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Versandkosten",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Versandkostenpauschale",
+    "def": "die, -n"
+   },
+   {
+    "term": "Verschmutzung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Verschwendung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Versichertenkarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Versicherungsberater",
+    "def": "der, -"
+   },
+   {
+    "term": "Versicherungsschutz",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Verstärkung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Verstoß",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Vertragsende",
+    "def": "das, -n"
+   },
+   {
+    "term": "Vertragsnummer",
+    "def": "die, -n"
+   },
+   {
+    "term": "Vertreterin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Vertretung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Verzehr",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Video",
+    "def": "das, -s"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 10 · Tu–Vi - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "das Tuch",
+    "def": "cloth"
+   },
+   {
+    "term": "die Türkei",
+    "def": "Turkey"
+   },
+   {
+    "term": "das Türkisch",
+    "def": "Turkish (language)"
+   },
+   {
+    "term": "der Turm",
+    "def": "tower"
+   },
+   {
+    "term": "die Übernachtung",
+    "def": "overnight stay"
+   },
+   {
+    "term": "die Überschwemmung",
+    "def": "flood"
+   },
+   {
+    "term": "der Übersetzer",
+    "def": "translator"
+   },
+   {
+    "term": "die Übersetzerin",
+    "def": "translator (female)"
+   },
+   {
+    "term": "die Übersetzung",
+    "def": "translation"
+   },
+   {
+    "term": "das Übersetzungsbüro",
+    "def": "translation agency"
+   },
+   {
+    "term": "die Überstunde",
+    "def": "overtime (hour)"
+   },
+   {
+    "term": "die Übertragung",
+    "def": "transmission, broadcast"
+   },
+   {
+    "term": "die Ukraine",
+    "def": "Ukraine"
+   },
+   {
+    "term": "der Ukrainer",
+    "def": "Ukrainian (man)"
+   },
+   {
+    "term": "die Ukrainerin",
+    "def": "Ukrainian (woman)"
+   },
+   {
+    "term": "der Umgang",
+    "def": "dealings, handling"
+   },
+   {
+    "term": "die Umgebung",
+    "def": "surroundings"
+   },
+   {
+    "term": "die Umleitung",
+    "def": "diversion"
+   },
+   {
+    "term": "die Umschulung",
+    "def": "retraining"
+   },
+   {
+    "term": "der Umtausch",
+    "def": "exchange"
+   },
+   {
+    "term": "die Umweltverschmutzung",
+    "def": "pollution"
+   },
+   {
+    "term": "die Unfallgefahr",
+    "def": "risk of accident"
+   },
+   {
+    "term": "das Unglück",
+    "def": "misfortune, accident"
+   },
+   {
+    "term": "das Unrecht",
+    "def": "injustice"
+   },
+   {
+    "term": "das Untergeschoss",
+    "def": "basement"
+   },
+   {
+    "term": "der Unternehmer",
+    "def": "entrepreneur"
+   },
+   {
+    "term": "die Unternehmerin",
+    "def": "entrepreneur (female)"
+   },
+   {
+    "term": "die Unterstützung",
+    "def": "support"
+   },
+   {
+    "term": "das Unwetter",
+    "def": "storm"
+   },
+   {
+    "term": "der Urlaubstag",
+    "def": "day of holiday"
+   },
+   {
+    "term": "das Urteil",
+    "def": "verdict, judgement"
+   },
+   {
+    "term": "der User",
+    "def": "user"
+   },
+   {
+    "term": "der Veganer",
+    "def": "vegan"
+   },
+   {
+    "term": "der Verbrauch",
+    "def": "consumption"
+   },
+   {
+    "term": "der Verbraucher",
+    "def": "consumer"
+   },
+   {
+    "term": "der Verbrecher",
+    "def": "criminal"
+   },
+   {
+    "term": "die Verbrecherin",
+    "def": "criminal (female)"
+   },
+   {
+    "term": "der Verdacht",
+    "def": "suspicion"
+   },
+   {
+    "term": "der Vergleich",
+    "def": "comparison"
+   },
+   {
+    "term": "die Vergütung",
+    "def": "payment, remuneration"
+   },
+   {
+    "term": "die Verkäuferin",
+    "def": "sales assistant (female)"
+   },
+   {
+    "term": "das Verkehrszeichen",
+    "def": "traffic sign"
+   },
+   {
+    "term": "der Verlag",
+    "def": "publishing house"
+   },
+   {
+    "term": "die Verletzung",
+    "def": "injury"
+   },
+   {
+    "term": "der Verlierer",
+    "def": "loser"
+   },
+   {
+    "term": "die Vermietung",
+    "def": "letting, rental"
+   },
+   {
+    "term": "die Vermittlung",
+    "def": "agency, mediation"
+   },
+   {
+    "term": "die Versammlung",
+    "def": "meeting, assembly"
+   },
+   {
+    "term": "der Versand",
+    "def": "dispatch, shipping"
+   },
+   {
+    "term": "die Versandkosten",
+    "def": "shipping costs"
+   },
+   {
+    "term": "die Versandkostenpauschale",
+    "def": "flat shipping rate"
+   },
+   {
+    "term": "die Verschmutzung",
+    "def": "pollution"
+   },
+   {
+    "term": "die Verschwendung",
+    "def": "waste"
+   },
+   {
+    "term": "die Versichertenkarte",
+    "def": "health insurance card"
+   },
+   {
+    "term": "der Versicherungsberater",
+    "def": "insurance adviser"
+   },
+   {
+    "term": "der Versicherungsschutz",
+    "def": "insurance cover"
+   },
+   {
+    "term": "die Verstärkung",
+    "def": "reinforcement"
+   },
+   {
+    "term": "der Verstoß",
+    "def": "violation"
+   },
+   {
+    "term": "das Vertragsende",
+    "def": "end of contract"
+   },
+   {
+    "term": "die Vertragsnummer",
+    "def": "contract number"
+   },
+   {
+    "term": "die Vertreterin",
+    "def": "representative (female)"
+   },
+   {
+    "term": "die Vertretung",
+    "def": "substitute, representation"
+   },
+   {
+    "term": "der Verzehr",
+    "def": "consumption"
+   },
+   {
+    "term": "das Video",
+    "def": "video"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 10 · Tu–Vi - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "twittern",
+    "def": "to tweet"
+   },
+   {
+    "term": "übereinstimmen",
+    "def": "to agree, to match"
+   },
+   {
+    "term": "überfahren",
+    "def": "to run over"
+   },
+   {
+    "term": "übergeben",
+    "def": "to hand over"
+   },
+   {
+    "term": "überholen",
+    "def": "to overtake"
+   },
+   {
+    "term": "überlegen",
+    "def": "to think about, to consider"
+   },
+   {
+    "term": "überprüfen",
+    "def": "to check"
+   },
+   {
+    "term": "überqueren",
+    "def": "to cross"
+   },
+   {
+    "term": "überraschen",
+    "def": "to surprise"
+   },
+   {
+    "term": "überreden",
+    "def": "to persuade"
+   },
+   {
+    "term": "übertragen",
+    "def": "to transmit, to transfer"
+   },
+   {
+    "term": "übertreiben",
+    "def": "to exaggerate"
+   },
+   {
+    "term": "überzeugen",
+    "def": "to convince"
+   },
+   {
+    "term": "umarmen",
+    "def": "to hug"
+   },
+   {
+    "term": "sich umdrehen",
+    "def": "to turn around"
+   },
+   {
+    "term": "umfallen",
+    "def": "to fall over"
+   },
+   {
+    "term": "umgehen",
+    "def": "to deal with, to handle"
+   },
+   {
+    "term": "unterbrechen",
+    "def": "to interrupt"
+   },
+   {
+    "term": "unterlassen",
+    "def": "to refrain from"
+   },
+   {
+    "term": "unterscheiden",
+    "def": "to distinguish"
+   },
+   {
+    "term": "sich verabreden",
+    "def": "to arrange to meet"
+   },
+   {
+    "term": "verbrauchen",
+    "def": "to consume"
+   },
+   {
+    "term": "sich verbrennen",
+    "def": "to burn oneself"
+   },
+   {
+    "term": "verdrängen",
+    "def": "to displace, to suppress"
+   },
+   {
+    "term": "vereinigen",
+    "def": "to unite"
+   },
+   {
+    "term": "verfolgen",
+    "def": "to follow, to pursue"
+   },
+   {
+    "term": "vergrößern",
+    "def": "to enlarge"
+   },
+   {
+    "term": "verhaften",
+    "def": "to arrest"
+   },
+   {
+    "term": "verhindern",
+    "def": "to prevent"
+   },
+   {
+    "term": "verlangen",
+    "def": "to demand"
+   },
+   {
+    "term": "verlängern",
+    "def": "to extend"
+   },
+   {
+    "term": "verlassen",
+    "def": "to leave"
+   },
+   {
+    "term": "sich verlaufen",
+    "def": "to get lost"
+   },
+   {
+    "term": "vermischen",
+    "def": "to mix"
+   },
+   {
+    "term": "veröffentlichen",
+    "def": "to publish"
+   },
+   {
+    "term": "verpacken",
+    "def": "to pack"
+   },
+   {
+    "term": "verpflegen",
+    "def": "to feed, to cater for"
+   },
+   {
+    "term": "verpflichten",
+    "def": "to oblige"
+   },
+   {
+    "term": "verraten",
+    "def": "to betray, to give away"
+   },
+   {
+    "term": "versäumen",
+    "def": "to miss"
+   },
+   {
+    "term": "verschmutzen",
+    "def": "to pollute"
+   },
+   {
+    "term": "verschwenden",
+    "def": "to waste"
+   },
+   {
+    "term": "verschwinden",
+    "def": "to disappear"
+   },
+   {
+    "term": "versenden",
+    "def": "to send"
+   },
+   {
+    "term": "versichern",
+    "def": "to insure, to assure"
+   },
+   {
+    "term": "versorgen",
+    "def": "to supply, to look after"
+   },
+   {
+    "term": "verstoßen",
+    "def": "to violate"
+   },
+   {
+    "term": "vertragen",
+    "def": "to tolerate"
+   },
+   {
+    "term": "vertrauen",
+    "def": "to trust"
+   },
+   {
+    "term": "vertreten",
+    "def": "to represent, to stand in for"
+   },
+   {
+    "term": "verursachen",
+    "def": "to cause"
+   },
+   {
+    "term": "verurteilen",
+    "def": "to sentence, to condemn"
+   },
+   {
+    "term": "verwechseln",
+    "def": "to confuse, to mix up"
+   },
+   {
+    "term": "verwerten",
+    "def": "to utilise, to recycle"
+   },
+   {
+    "term": "verzeihen",
+    "def": "to forgive"
+   },
+   {
+    "term": "verzichten",
+    "def": "to do without"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 10 · Tu–Vi - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "überglücklich",
+    "def": "overjoyed"
+   },
+   {
+    "term": "üblich",
+    "def": "usual"
+   },
+   {
+    "term": "übrig",
+    "def": "remaining"
+   },
+   {
+    "term": "ukrainisch",
+    "def": "Ukrainian"
+   },
+   {
+    "term": "unbefristet",
+    "def": "permanent, unlimited"
+   },
+   {
+    "term": "unentschieden",
+    "def": "undecided, drawn (game)"
+   },
+   {
+    "term": "ungeduldig",
+    "def": "impatient"
+   },
+   {
+    "term": "ungesund",
+    "def": "unhealthy"
+   },
+   {
+    "term": "ungewöhnlich",
+    "def": "unusual"
+   },
+   {
+    "term": "unglaublich",
+    "def": "incredible"
+   },
+   {
+    "term": "unnötig",
+    "def": "unnecessary"
+   },
+   {
+    "term": "untere",
+    "def": "lower"
+   },
+   {
+    "term": "untersagt",
+    "def": "prohibited"
+   },
+   {
+    "term": "unterschiedlich",
+    "def": "different"
+   },
+   {
+    "term": "unverbindlich",
+    "def": "non-binding"
+   },
+   {
+    "term": "ursprünglich",
+    "def": "original"
+   },
+   {
+    "term": "vegan",
+    "def": "vegan"
+   },
+   {
+    "term": "verantwortlich",
+    "def": "responsible"
+   },
+   {
+    "term": "verärgert",
+    "def": "annoyed"
+   },
+   {
+    "term": "verdächtig",
+    "def": "suspicious"
+   },
+   {
+    "term": "vereinbar",
+    "def": "compatible"
+   },
+   {
+    "term": "vergleichbar",
+    "def": "comparable"
+   },
+   {
+    "term": "vergnügt",
+    "def": "cheerful"
+   },
+   {
+    "term": "verliebt",
+    "def": "in love"
+   },
+   {
+    "term": "verpflichtet",
+    "def": "obliged"
+   },
+   {
+    "term": "versandkostenfrei",
+    "def": "free shipping"
+   },
+   {
+    "term": "verständlich",
+    "def": "understandable"
+   },
+   {
+    "term": "verwandt",
+    "def": "related"
+   },
+   {
+    "term": "violett",
+    "def": "violet"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 10 · Tu–Vi - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "um ... zu",
+    "def": "in order to"
+   },
+   {
+    "term": "umgehend",
+    "def": "immediately"
+   },
+   {
+    "term": "umgekehrt",
+    "def": "the other way round"
+   },
+   {
+    "term": "umso",
+    "def": "all the more"
+   },
+   {
+    "term": "umsonst",
+    "def": "free, in vain"
+   },
+   {
+    "term": "vermutlich",
+    "def": "presumably"
+   },
+   {
+    "term": "versehentlich",
+    "def": "by mistake"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1012 @@
+[
+ {
+  "title": "B1 Wordlist 5 · Ge–Ju - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Gegenvorschlag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Gegner",
+    "def": "der, -"
+   },
+   {
+    "term": "Gehaltsvorstellung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Geheimnis",
+    "def": "das, -se"
+   },
+   {
+    "term": "Gehsteig",
+    "def": "der, -e"
+   },
+   {
+    "term": "Gemeinde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Gemeinsamkeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Gemeinschaftsraum",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Gemüsehändler",
+    "def": "der, -"
+   },
+   {
+    "term": "Generation",
+    "def": "die, -en"
+   },
+   {
+    "term": "Gepäckausgabe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Gepäckband",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Geruch",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Geschäftsführer",
+    "def": "der, -"
+   },
+   {
+    "term": "Geschäftsführung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Geschwindigkeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Gesetz",
+    "def": "das, -e"
+   },
+   {
+    "term": "Gesundheitszeugnis",
+    "def": "das, -se"
+   },
+   {
+    "term": "Getreide",
+    "def": "das, -"
+   },
+   {
+    "term": "Gewalt",
+    "def": "die, -en"
+   },
+   {
+    "term": "Gewerkschaft",
+    "def": "die, -en"
+   },
+   {
+    "term": "Gewinn",
+    "def": "der, -e"
+   },
+   {
+    "term": "Gewissen",
+    "def": "das, -"
+   },
+   {
+    "term": "Gift",
+    "def": "das, -e"
+   },
+   {
+    "term": "Giraffe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Golf",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Gott",
+    "def": "der, ¨er"
+   },
+   {
+    "term": "Gratulation",
+    "def": "die, -en"
+   },
+   {
+    "term": "Grieche",
+    "def": "der, -n"
+   },
+   {
+    "term": "Griechenland",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Griechin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Grundstück",
+    "def": "das, -e"
+   },
+   {
+    "term": "Gutschein",
+    "def": "der, -e"
+   },
+   {
+    "term": "Hackfleisch",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Haftpflichtversicherung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Hagel",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Hallenbad",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Hammer",
+    "def": "der, ¨"
+   },
+   {
+    "term": "Handball",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Handel",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Handgepäck",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Händler",
+    "def": "der, -"
+   },
+   {
+    "term": "Händlerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Handlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Handwerkerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Hartweizen",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Haselnuss",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Hauptgrund",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Hausmeisterin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Heim",
+    "def": "das, -e"
+   },
+   {
+    "term": "Heizkosten",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Held",
+    "def": "der, -en"
+   },
+   {
+    "term": "Heldin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Herausforderung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Herkunftsland",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Hersteller",
+    "def": "der, -"
+   },
+   {
+    "term": "Herstellung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Herz",
+    "def": "das, -en"
+   },
+   {
+    "term": "Hilfsmittel",
+    "def": "das, -"
+   },
+   {
+    "term": "Hitze",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Hochwasser",
+    "def": "das, -"
+   },
+   {
+    "term": "Höhe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Hörer",
+    "def": "der, -"
+   },
+   {
+    "term": "Horrorfilm",
+    "def": "der, -e"
+   },
+   {
+    "term": "Hostel",
+    "def": "das, -s"
+   },
+   {
+    "term": "Hügel",
+    "def": "der, -"
+   },
+   {
+    "term": "Hühnchen",
+    "def": "das, -"
+   },
+   {
+    "term": "Hülsenfrucht",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Humor",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Hut",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Hütte",
+    "def": "die, -n"
+   },
+   {
+    "term": "ICE",
+    "def": "der, -s"
+   },
+   {
+    "term": "Imbiss",
+    "def": "der, -e"
+   },
+   {
+    "term": "Import",
+    "def": "der, -e"
+   },
+   {
+    "term": "Impressum",
+    "def": "das, Impressen"
+   },
+   {
+    "term": "Infektion",
+    "def": "die, -en"
+   },
+   {
+    "term": "Inlineskaten",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Insekt",
+    "def": "das, -en"
+   },
+   {
+    "term": "Instandhaltung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Institution",
+    "def": "die, -en"
+   },
+   {
+    "term": "Intelligenz",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Intensivkurs",
+    "def": "der, -e"
+   },
+   {
+    "term": "Jahrhundert",
+    "def": "das, -e"
+   },
+   {
+    "term": "Jahrtausend",
+    "def": "das, -e"
+   },
+   {
+    "term": "Jahrzehnt",
+    "def": "das, -e"
+   },
+   {
+    "term": "Jazz",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Jobbezeichnung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Jude",
+    "def": "der, -n"
+   },
+   {
+    "term": "Jüdin",
+    "def": "die, -nen"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 5 · Ge–Ju - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "der Gegenvorschlag",
+    "def": "counter-proposal"
+   },
+   {
+    "term": "der Gegner",
+    "def": "opponent"
+   },
+   {
+    "term": "die Gehaltsvorstellung",
+    "def": "salary expectation"
+   },
+   {
+    "term": "das Geheimnis",
+    "def": "secret"
+   },
+   {
+    "term": "der Gehsteig",
+    "def": "pavement"
+   },
+   {
+    "term": "die Gemeinde",
+    "def": "municipality, community"
+   },
+   {
+    "term": "die Gemeinsamkeit",
+    "def": "common ground"
+   },
+   {
+    "term": "der Gemeinschaftsraum",
+    "def": "common room"
+   },
+   {
+    "term": "der Gemüsehändler",
+    "def": "greengrocer"
+   },
+   {
+    "term": "die Generation",
+    "def": "generation"
+   },
+   {
+    "term": "die Gepäckausgabe",
+    "def": "baggage reclaim"
+   },
+   {
+    "term": "das Gepäckband",
+    "def": "baggage carousel"
+   },
+   {
+    "term": "der Geruch",
+    "def": "smell"
+   },
+   {
+    "term": "der Geschäftsführer",
+    "def": "managing director"
+   },
+   {
+    "term": "die Geschäftsführung",
+    "def": "management"
+   },
+   {
+    "term": "die Geschwindigkeit",
+    "def": "speed"
+   },
+   {
+    "term": "das Gesetz",
+    "def": "law"
+   },
+   {
+    "term": "das Gesundheitszeugnis",
+    "def": "health certificate"
+   },
+   {
+    "term": "das Getreide",
+    "def": "grain, cereals"
+   },
+   {
+    "term": "die Gewalt",
+    "def": "violence, force"
+   },
+   {
+    "term": "die Gewerkschaft",
+    "def": "trade union"
+   },
+   {
+    "term": "der Gewinn",
+    "def": "profit, prize"
+   },
+   {
+    "term": "das Gewissen",
+    "def": "conscience"
+   },
+   {
+    "term": "das Gift",
+    "def": "poison"
+   },
+   {
+    "term": "die Giraffe",
+    "def": "giraffe"
+   },
+   {
+    "term": "das Golf",
+    "def": "golf"
+   },
+   {
+    "term": "der Gott",
+    "def": "god"
+   },
+   {
+    "term": "die Gratulation",
+    "def": "congratulations"
+   },
+   {
+    "term": "der Grieche",
+    "def": "Greek (man)"
+   },
+   {
+    "term": "das Griechenland",
+    "def": "Greece"
+   },
+   {
+    "term": "die Griechin",
+    "def": "Greek (woman)"
+   },
+   {
+    "term": "das Grundstück",
+    "def": "plot of land"
+   },
+   {
+    "term": "der Gutschein",
+    "def": "voucher"
+   },
+   {
+    "term": "das Hackfleisch",
+    "def": "minced meat"
+   },
+   {
+    "term": "die Haftpflichtversicherung",
+    "def": "liability insurance"
+   },
+   {
+    "term": "der Hagel",
+    "def": "hail"
+   },
+   {
+    "term": "das Hallenbad",
+    "def": "indoor swimming pool"
+   },
+   {
+    "term": "der Hammer",
+    "def": "hammer"
+   },
+   {
+    "term": "der Handball",
+    "def": "handball"
+   },
+   {
+    "term": "der Handel",
+    "def": "trade"
+   },
+   {
+    "term": "das Handgepäck",
+    "def": "hand luggage"
+   },
+   {
+    "term": "der Händler",
+    "def": "dealer, trader"
+   },
+   {
+    "term": "die Händlerin",
+    "def": "dealer (female)"
+   },
+   {
+    "term": "die Handlung",
+    "def": "plot, action"
+   },
+   {
+    "term": "die Handwerkerin",
+    "def": "tradeswoman"
+   },
+   {
+    "term": "der Hartweizen",
+    "def": "durum wheat"
+   },
+   {
+    "term": "die Haselnuss",
+    "def": "hazelnut"
+   },
+   {
+    "term": "der Hauptgrund",
+    "def": "main reason"
+   },
+   {
+    "term": "die Hausmeisterin",
+    "def": "caretaker (female)"
+   },
+   {
+    "term": "das Heim",
+    "def": "home"
+   },
+   {
+    "term": "die Heizkosten",
+    "def": "heating costs"
+   },
+   {
+    "term": "der Held",
+    "def": "hero"
+   },
+   {
+    "term": "die Heldin",
+    "def": "heroine"
+   },
+   {
+    "term": "die Herausforderung",
+    "def": "challenge"
+   },
+   {
+    "term": "das Herkunftsland",
+    "def": "country of origin"
+   },
+   {
+    "term": "der Hersteller",
+    "def": "manufacturer"
+   },
+   {
+    "term": "die Herstellung",
+    "def": "production"
+   },
+   {
+    "term": "das Herz",
+    "def": "heart"
+   },
+   {
+    "term": "das Hilfsmittel",
+    "def": "aid"
+   },
+   {
+    "term": "die Hitze",
+    "def": "heat"
+   },
+   {
+    "term": "das Hochwasser",
+    "def": "flood"
+   },
+   {
+    "term": "die Höhe",
+    "def": "height"
+   },
+   {
+    "term": "der Hörer",
+    "def": "listener, receiver"
+   },
+   {
+    "term": "der Horrorfilm",
+    "def": "horror film"
+   },
+   {
+    "term": "das Hostel",
+    "def": "hostel"
+   },
+   {
+    "term": "der Hügel",
+    "def": "hill"
+   },
+   {
+    "term": "das Hühnchen",
+    "def": "chicken"
+   },
+   {
+    "term": "die Hülsenfrucht",
+    "def": "legume"
+   },
+   {
+    "term": "der Humor",
+    "def": "humour"
+   },
+   {
+    "term": "der Hut",
+    "def": "hat"
+   },
+   {
+    "term": "die Hütte",
+    "def": "hut"
+   },
+   {
+    "term": "der ICE",
+    "def": "high-speed train"
+   },
+   {
+    "term": "der Imbiss",
+    "def": "snack bar"
+   },
+   {
+    "term": "der Import",
+    "def": "import"
+   },
+   {
+    "term": "das Impressum",
+    "def": "legal notice, imprint"
+   },
+   {
+    "term": "die Infektion",
+    "def": "infection"
+   },
+   {
+    "term": "das Inlineskaten",
+    "def": "inline skating"
+   },
+   {
+    "term": "das Insekt",
+    "def": "insect"
+   },
+   {
+    "term": "die Instandhaltung",
+    "def": "maintenance"
+   },
+   {
+    "term": "die Institution",
+    "def": "institution"
+   },
+   {
+    "term": "die Intelligenz",
+    "def": "intelligence"
+   },
+   {
+    "term": "der Intensivkurs",
+    "def": "intensive course"
+   },
+   {
+    "term": "das Jahrhundert",
+    "def": "century"
+   },
+   {
+    "term": "das Jahrtausend",
+    "def": "millennium"
+   },
+   {
+    "term": "das Jahrzehnt",
+    "def": "decade"
+   },
+   {
+    "term": "der Jazz",
+    "def": "jazz"
+   },
+   {
+    "term": "die Jobbezeichnung",
+    "def": "job title"
+   },
+   {
+    "term": "der Jude",
+    "def": "Jew"
+   },
+   {
+    "term": "die Jüdin",
+    "def": "Jewish woman"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 5 · Ge–Ju - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "gelingen",
+    "def": "to succeed"
+   },
+   {
+    "term": "gelten",
+    "def": "to be valid"
+   },
+   {
+    "term": "genügen",
+    "def": "to be enough"
+   },
+   {
+    "term": "getrennt leben",
+    "def": "to live apart"
+   },
+   {
+    "term": "gewährleisten",
+    "def": "to guarantee"
+   },
+   {
+    "term": "sich gewöhnen",
+    "def": "to get used to"
+   },
+   {
+    "term": "gießen",
+    "def": "to water, to pour"
+   },
+   {
+    "term": "greifen",
+    "def": "to grab"
+   },
+   {
+    "term": "grüßen",
+    "def": "to greet"
+   },
+   {
+    "term": "gründen",
+    "def": "to found"
+   },
+   {
+    "term": "hämmern",
+    "def": "to hammer"
+   },
+   {
+    "term": "heben",
+    "def": "to lift"
+   },
+   {
+    "term": "heizen",
+    "def": "to heat"
+   },
+   {
+    "term": "herkommen",
+    "def": "to come here"
+   },
+   {
+    "term": "herunterfahren",
+    "def": "to shut down"
+   },
+   {
+    "term": "hinterlassen",
+    "def": "to leave (behind)"
+   },
+   {
+    "term": "hinweisen",
+    "def": "to point out"
+   },
+   {
+    "term": "hupen",
+    "def": "to honk"
+   },
+   {
+    "term": "in Rente gehen",
+    "def": "to retire"
+   },
+   {
+    "term": "integrieren",
+    "def": "to integrate"
+   },
+   {
+    "term": "sich irren",
+    "def": "to be mistaken"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 5 · Ge–Ju - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "geheim",
+    "def": "secret"
+   },
+   {
+    "term": "geprüft",
+    "def": "tested, certified"
+   },
+   {
+    "term": "gerecht",
+    "def": "fair, just"
+   },
+   {
+    "term": "gesetzlich",
+    "def": "legal, statutory"
+   },
+   {
+    "term": "gespannt",
+    "def": "curious, eager"
+   },
+   {
+    "term": "gestattet",
+    "def": "permitted"
+   },
+   {
+    "term": "gewohnt",
+    "def": "usual, accustomed"
+   },
+   {
+    "term": "giftig",
+    "def": "poisonous"
+   },
+   {
+    "term": "gleichberechtigt",
+    "def": "equal (in rights)"
+   },
+   {
+    "term": "global",
+    "def": "global"
+   },
+   {
+    "term": "glutenfrei",
+    "def": "gluten-free"
+   },
+   {
+    "term": "gründlich",
+    "def": "thorough"
+   },
+   {
+    "term": "haltbar",
+    "def": "durable, non-perishable"
+   },
+   {
+    "term": "häufig",
+    "def": "frequent"
+   },
+   {
+    "term": "heimlich",
+    "def": "secret"
+   },
+   {
+    "term": "heutig",
+    "def": "today's"
+   },
+   {
+    "term": "hilfsbereit",
+    "def": "helpful"
+   },
+   {
+    "term": "historisch",
+    "def": "historical"
+   },
+   {
+    "term": "hungrig",
+    "def": "hungry"
+   },
+   {
+    "term": "hygienisch",
+    "def": "hygienic"
+   },
+   {
+    "term": "ideal",
+    "def": "ideal"
+   },
+   {
+    "term": "illegal",
+    "def": "illegal"
+   },
+   {
+    "term": "individuell",
+    "def": "individual"
+   },
+   {
+    "term": "industriell",
+    "def": "industrial"
+   },
+   {
+    "term": "intensiv",
+    "def": "intensive"
+   },
+   {
+    "term": "interkulturell",
+    "def": "intercultural"
+   },
+   {
+    "term": "intern",
+    "def": "internal"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 5 · Ge–Ju - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "gratis",
+    "def": "free"
+   },
+   {
+    "term": "grundsätzlich",
+    "def": "basically, in principle"
+   },
+   {
+    "term": "her",
+    "def": "here (towards the speaker)"
+   },
+   {
+    "term": "hierher",
+    "def": "here (to this place)"
+   },
+   {
+    "term": "hinterher",
+    "def": "afterwards"
+   },
+   {
+    "term": "im Freien",
+    "def": "outdoors"
+   },
+   {
+    "term": "indem",
+    "def": "by (doing)"
+   },
+   {
+    "term": "innerhalb",
+    "def": "within"
+   },
+   {
+    "term": "insofern",
+    "def": "in this respect"
+   },
+   {
+    "term": "irgendein",
+    "def": "some, any"
+   },
+   {
+    "term": "irgendwann",
+    "def": "sometime"
+   },
+   {
+    "term": "irgendwelche",
+    "def": "some, any"
+   },
+   {
+    "term": "irgendwer",
+    "def": "someone"
+   },
+   {
+    "term": "irgendwie",
+    "def": "somehow"
+   },
+   {
+    "term": "jahrelang",
+    "def": "for years"
+   },
+   {
+    "term": "je",
+    "def": "ever, each"
+   },
+   {
+    "term": "je ... desto",
+    "def": "the ... the"
+   },
+   {
+    "term": "jedes Mal",
+    "def": "every time"
+   },
+   {
+    "term": "jemals",
+    "def": "ever"
+   }
+  ]
+ }
+]

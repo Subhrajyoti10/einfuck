@@ -1,0 +1,1004 @@
+[
+ {
+  "title": "A1 Wordlist 3 · La–Se - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Lektüre",
+    "def": "die, -n"
+   },
+   {
+    "term": "Limonade (Limo)",
+    "def": "die, -n"
+   },
+   {
+    "term": "Linie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Liste",
+    "def": "die, -n"
+   },
+   {
+    "term": "Lkw",
+    "def": "der, -s"
+   },
+   {
+    "term": "Lösung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Luftballon",
+    "def": "der, -s"
+   },
+   {
+    "term": "Mahlzeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Mama",
+    "def": "die, -s"
+   },
+   {
+    "term": "Mandarine",
+    "def": "die, -n"
+   },
+   {
+    "term": "Mango",
+    "def": "die, -s"
+   },
+   {
+    "term": "Markt",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Marmelade",
+    "def": "die, -n"
+   },
+   {
+    "term": "Maschine",
+    "def": "die, -n"
+   },
+   {
+    "term": "Mathematik",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Mehrfamilienhaus",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Melone",
+    "def": "die, -n"
+   },
+   {
+    "term": "Mengenangabe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Metzger",
+    "def": "der, -"
+   },
+   {
+    "term": "Milchprodukt",
+    "def": "das, -e"
+   },
+   {
+    "term": "Milliarde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Mittagessen",
+    "def": "das, -"
+   },
+   {
+    "term": "Mittagspause",
+    "def": "die, -n"
+   },
+   {
+    "term": "Mitte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Möbel",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Mobilität",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Modell",
+    "def": "das, -e"
+   },
+   {
+    "term": "Möhre",
+    "def": "die, -n"
+   },
+   {
+    "term": "Monatsmiete",
+    "def": "die, -n"
+   },
+   {
+    "term": "Mund",
+    "def": "der, ¨er"
+   },
+   {
+    "term": "Musik",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Musiklehrer",
+    "def": "der, -"
+   },
+   {
+    "term": "Mütze",
+    "def": "die, -n"
+   },
+   {
+    "term": "Nachtdienst",
+    "def": "der, -e"
+   },
+   {
+    "term": "Nacken",
+    "def": "der, -"
+   },
+   {
+    "term": "Nahrungsmittel",
+    "def": "das, -"
+   },
+   {
+    "term": "Norden",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Notfallsprechstunde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Notizzettel",
+    "def": "der, -"
+   },
+   {
+    "term": "Nudel",
+    "def": "die, -n"
+   },
+   {
+    "term": "Obergeschoss",
+    "def": "das, -e"
+   },
+   {
+    "term": "Obstsalat",
+    "def": "der, -e"
+   },
+   {
+    "term": "Oktoberfest",
+    "def": "das, -e"
+   },
+   {
+    "term": "Olivenöl",
+    "def": "das, -e"
+   },
+   {
+    "term": "Oma",
+    "def": "die, -s"
+   },
+   {
+    "term": "Opa",
+    "def": "der, -s"
+   },
+   {
+    "term": "Ordnung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Orientierung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Orthopäde",
+    "def": "der, -n"
+   },
+   {
+    "term": "Osten",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Osterei",
+    "def": "das, -er"
+   },
+   {
+    "term": "Osterhase",
+    "def": "der, -n"
+   },
+   {
+    "term": "Ostern",
+    "def": "das, -"
+   },
+   {
+    "term": "Papa",
+    "def": "der, -s"
+   },
+   {
+    "term": "Papier",
+    "def": "das, -e"
+   },
+   {
+    "term": "Papiere",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Papierkorb",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Paprika",
+    "def": "die, -s"
+   },
+   {
+    "term": "Parkgebühr",
+    "def": "die, -en"
+   },
+   {
+    "term": "Parkplatz",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Pause",
+    "def": "die, -n"
+   },
+   {
+    "term": "Pflaster",
+    "def": "das, -"
+   },
+   {
+    "term": "Pilz",
+    "def": "der, -e"
+   },
+   {
+    "term": "Pizza",
+    "def": "die, -s"
+   },
+   {
+    "term": "Pizzafahrer",
+    "def": "der, -"
+   },
+   {
+    "term": "Pizzeria",
+    "def": "die, -s"
+   },
+   {
+    "term": "Position",
+    "def": "die, -en"
+   },
+   {
+    "term": "Postleitzahl",
+    "def": "die, -en"
+   },
+   {
+    "term": "Praktikumsbetreuerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Praxisgemeinschaft",
+    "def": "die, -en"
+   },
+   {
+    "term": "Projektor",
+    "def": "der, -en"
+   },
+   {
+    "term": "Pudding",
+    "def": "der, -s"
+   },
+   {
+    "term": "Radiergummi",
+    "def": "der, -s"
+   },
+   {
+    "term": "Regionalbahn",
+    "def": "die, -en"
+   },
+   {
+    "term": "Reihenhaus",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Reiseführer",
+    "def": "der, -"
+   },
+   {
+    "term": "Rentner",
+    "def": "der, -"
+   },
+   {
+    "term": "Rentnerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Reporter",
+    "def": "der, -"
+   },
+   {
+    "term": "Rezeption",
+    "def": "die, -en"
+   },
+   {
+    "term": "Rindfleisch",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Roman",
+    "def": "der, -e"
+   },
+   {
+    "term": "Rucksack",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Ruhe",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Saft",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Salbe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Satz",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Schal",
+    "def": "der, -s"
+   },
+   {
+    "term": "Schalter",
+    "def": "der, -"
+   },
+   {
+    "term": "Schatz",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Schienenersatzverkehr",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Schild",
+    "def": "das, -er"
+   },
+   {
+    "term": "Schlafzimmer",
+    "def": "das, -"
+   },
+   {
+    "term": "Schluss",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Schneemann",
+    "def": "der, ¨er"
+   },
+   {
+    "term": "Schokoladenkuchen",
+    "def": "der, -"
+   },
+   {
+    "term": "Schulter",
+    "def": "die, -n"
+   },
+   {
+    "term": "Schweinefleisch",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Schwiegertochter",
+    "def": "die, ¨"
+   },
+   {
+    "term": "Seehund",
+    "def": "der, -e"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 3 · La–Se - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "die Lektüre",
+    "def": "reading material"
+   },
+   {
+    "term": "die Limonade (Limo)",
+    "def": "lemonade"
+   },
+   {
+    "term": "die Linie",
+    "def": "line"
+   },
+   {
+    "term": "die Liste",
+    "def": "list"
+   },
+   {
+    "term": "der Lkw",
+    "def": "lorry, truck"
+   },
+   {
+    "term": "die Lösung",
+    "def": "solution"
+   },
+   {
+    "term": "der Luftballon",
+    "def": "balloon"
+   },
+   {
+    "term": "die Mahlzeit",
+    "def": "meal"
+   },
+   {
+    "term": "die Mama",
+    "def": "mum"
+   },
+   {
+    "term": "die Mandarine",
+    "def": "mandarin"
+   },
+   {
+    "term": "die Mango",
+    "def": "mango"
+   },
+   {
+    "term": "der Markt",
+    "def": "market"
+   },
+   {
+    "term": "die Marmelade",
+    "def": "jam"
+   },
+   {
+    "term": "die Maschine",
+    "def": "machine"
+   },
+   {
+    "term": "die Mathematik",
+    "def": "mathematics"
+   },
+   {
+    "term": "das Mehrfamilienhaus",
+    "def": "apartment building"
+   },
+   {
+    "term": "die Melone",
+    "def": "melon"
+   },
+   {
+    "term": "die Mengenangabe",
+    "def": "quantity"
+   },
+   {
+    "term": "der Metzger",
+    "def": "butcher"
+   },
+   {
+    "term": "das Milchprodukt",
+    "def": "dairy product"
+   },
+   {
+    "term": "die Milliarde",
+    "def": "billion"
+   },
+   {
+    "term": "das Mittagessen",
+    "def": "lunch"
+   },
+   {
+    "term": "die Mittagspause",
+    "def": "lunch break"
+   },
+   {
+    "term": "die Mitte",
+    "def": "middle"
+   },
+   {
+    "term": "die Möbel",
+    "def": "furniture"
+   },
+   {
+    "term": "die Mobilität",
+    "def": "mobility"
+   },
+   {
+    "term": "das Modell",
+    "def": "model"
+   },
+   {
+    "term": "die Möhre",
+    "def": "carrot"
+   },
+   {
+    "term": "die Monatsmiete",
+    "def": "monthly rent"
+   },
+   {
+    "term": "der Mund",
+    "def": "mouth"
+   },
+   {
+    "term": "die Musik",
+    "def": "music"
+   },
+   {
+    "term": "der Musiklehrer",
+    "def": "music teacher"
+   },
+   {
+    "term": "die Mütze",
+    "def": "cap, hat"
+   },
+   {
+    "term": "der Nachtdienst",
+    "def": "night shift"
+   },
+   {
+    "term": "der Nacken",
+    "def": "neck (back of)"
+   },
+   {
+    "term": "das Nahrungsmittel",
+    "def": "food"
+   },
+   {
+    "term": "der Norden",
+    "def": "north"
+   },
+   {
+    "term": "die Notfallsprechstunde",
+    "def": "emergency consultation"
+   },
+   {
+    "term": "der Notizzettel",
+    "def": "note (piece of paper)"
+   },
+   {
+    "term": "die Nudel",
+    "def": "noodle"
+   },
+   {
+    "term": "das Obergeschoss",
+    "def": "upper floor"
+   },
+   {
+    "term": "der Obstsalat",
+    "def": "fruit salad"
+   },
+   {
+    "term": "das Oktoberfest",
+    "def": "Oktoberfest"
+   },
+   {
+    "term": "das Olivenöl",
+    "def": "olive oil"
+   },
+   {
+    "term": "die Oma",
+    "def": "grandma"
+   },
+   {
+    "term": "der Opa",
+    "def": "grandpa"
+   },
+   {
+    "term": "die Ordnung",
+    "def": "order, tidiness"
+   },
+   {
+    "term": "die Orientierung",
+    "def": "orientation"
+   },
+   {
+    "term": "der Orthopäde",
+    "def": "orthopaedist"
+   },
+   {
+    "term": "der Osten",
+    "def": "east"
+   },
+   {
+    "term": "das Osterei",
+    "def": "Easter egg"
+   },
+   {
+    "term": "der Osterhase",
+    "def": "Easter bunny"
+   },
+   {
+    "term": "das Ostern",
+    "def": "Easter"
+   },
+   {
+    "term": "der Papa",
+    "def": "dad"
+   },
+   {
+    "term": "das Papier",
+    "def": "paper"
+   },
+   {
+    "term": "die Papiere",
+    "def": "documents"
+   },
+   {
+    "term": "der Papierkorb",
+    "def": "wastepaper basket"
+   },
+   {
+    "term": "die Paprika",
+    "def": "pepper (vegetable)"
+   },
+   {
+    "term": "die Parkgebühr",
+    "def": "parking fee"
+   },
+   {
+    "term": "der Parkplatz",
+    "def": "car park, parking space"
+   },
+   {
+    "term": "die Pause",
+    "def": "break"
+   },
+   {
+    "term": "das Pflaster",
+    "def": "plaster"
+   },
+   {
+    "term": "der Pilz",
+    "def": "mushroom"
+   },
+   {
+    "term": "die Pizza",
+    "def": "pizza"
+   },
+   {
+    "term": "der Pizzafahrer",
+    "def": "pizza delivery driver"
+   },
+   {
+    "term": "die Pizzeria",
+    "def": "pizzeria"
+   },
+   {
+    "term": "die Position",
+    "def": "position"
+   },
+   {
+    "term": "die Postleitzahl",
+    "def": "postcode"
+   },
+   {
+    "term": "die Praktikumsbetreuerin",
+    "def": "internship supervisor (female)"
+   },
+   {
+    "term": "die Praxisgemeinschaft",
+    "def": "joint medical practice"
+   },
+   {
+    "term": "der Projektor",
+    "def": "projector"
+   },
+   {
+    "term": "der Pudding",
+    "def": "pudding"
+   },
+   {
+    "term": "der Radiergummi",
+    "def": "eraser"
+   },
+   {
+    "term": "die Regionalbahn",
+    "def": "regional train"
+   },
+   {
+    "term": "das Reihenhaus",
+    "def": "terraced house"
+   },
+   {
+    "term": "der Reiseführer",
+    "def": "guidebook, tour guide"
+   },
+   {
+    "term": "der Rentner",
+    "def": "pensioner"
+   },
+   {
+    "term": "die Rentnerin",
+    "def": "pensioner (female)"
+   },
+   {
+    "term": "der Reporter",
+    "def": "reporter"
+   },
+   {
+    "term": "die Rezeption",
+    "def": "reception"
+   },
+   {
+    "term": "das Rindfleisch",
+    "def": "beef"
+   },
+   {
+    "term": "der Roman",
+    "def": "novel"
+   },
+   {
+    "term": "der Rucksack",
+    "def": "backpack"
+   },
+   {
+    "term": "die Ruhe",
+    "def": "quiet, peace"
+   },
+   {
+    "term": "der Saft",
+    "def": "juice"
+   },
+   {
+    "term": "die Salbe",
+    "def": "ointment"
+   },
+   {
+    "term": "der Satz",
+    "def": "sentence"
+   },
+   {
+    "term": "der Schal",
+    "def": "scarf"
+   },
+   {
+    "term": "der Schalter",
+    "def": "counter, switch"
+   },
+   {
+    "term": "der Schatz",
+    "def": "treasure, darling"
+   },
+   {
+    "term": "der Schienenersatzverkehr",
+    "def": "rail replacement service"
+   },
+   {
+    "term": "das Schild",
+    "def": "sign"
+   },
+   {
+    "term": "das Schlafzimmer",
+    "def": "bedroom"
+   },
+   {
+    "term": "der Schluss",
+    "def": "end"
+   },
+   {
+    "term": "der Schneemann",
+    "def": "snowman"
+   },
+   {
+    "term": "der Schokoladenkuchen",
+    "def": "chocolate cake"
+   },
+   {
+    "term": "die Schulter",
+    "def": "shoulder"
+   },
+   {
+    "term": "das Schweinefleisch",
+    "def": "pork"
+   },
+   {
+    "term": "die Schwiegertochter",
+    "def": "daughter-in-law"
+   },
+   {
+    "term": "der Seehund",
+    "def": "seal"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 3 · La–Se - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "lassen",
+    "def": "to let, to leave"
+   },
+   {
+    "term": "mieten",
+    "def": "to rent"
+   },
+   {
+    "term": "nachfragen",
+    "def": "to ask, to enquire"
+   },
+   {
+    "term": "ordnen",
+    "def": "to arrange, to put in order"
+   },
+   {
+    "term": "organisieren",
+    "def": "to organise"
+   },
+   {
+    "term": "passen",
+    "def": "to fit, to suit"
+   },
+   {
+    "term": "prüfen",
+    "def": "to check, to test"
+   },
+   {
+    "term": "Rad fahren",
+    "def": "to cycle"
+   },
+   {
+    "term": "räumen",
+    "def": "to clear, to tidy"
+   },
+   {
+    "term": "rechnen",
+    "def": "to calculate"
+   },
+   {
+    "term": "reden",
+    "def": "to talk"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 3 · La–Se - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "lecker",
+    "def": "tasty"
+   },
+   {
+    "term": "lila",
+    "def": "purple"
+   },
+   {
+    "term": "möbliert",
+    "def": "furnished"
+   },
+   {
+    "term": "neblig",
+    "def": "foggy"
+   },
+   {
+    "term": "online",
+    "def": "online"
+   },
+   {
+    "term": "schmal",
+    "def": "narrow"
+   },
+   {
+    "term": "schnell",
+    "def": "fast"
+   },
+   {
+    "term": "schwer",
+    "def": "heavy, difficult"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 3 · La–Se - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "letzte",
+    "def": "last"
+   },
+   {
+    "term": "lieb- (Lieber / Liebe ...)",
+    "def": "dear (in letters)"
+   },
+   {
+    "term": "lieber",
+    "def": "rather"
+   },
+   {
+    "term": "man",
+    "def": "one, you (people in general)"
+   },
+   {
+    "term": "maximal",
+    "def": "at most"
+   },
+   {
+    "term": "mehr",
+    "def": "more"
+   },
+   {
+    "term": "mein / meine",
+    "def": "my"
+   },
+   {
+    "term": "meistens",
+    "def": "mostly"
+   },
+   {
+    "term": "mindestens",
+    "def": "at least"
+   },
+   {
+    "term": "mir",
+    "def": "to me"
+   },
+   {
+    "term": "nachmittags",
+    "def": "in the afternoon"
+   },
+   {
+    "term": "nächster / nächste / nächstes",
+    "def": "next"
+   },
+   {
+    "term": "neben",
+    "def": "next to"
+   },
+   {
+    "term": "neun",
+    "def": "nine"
+   },
+   {
+    "term": "neunzehn",
+    "def": "nineteen"
+   },
+   {
+    "term": "neunzig",
+    "def": "ninety"
+   },
+   {
+    "term": "noch",
+    "def": "still, yet"
+   },
+   {
+    "term": "nochmal",
+    "def": "again"
+   },
+   {
+    "term": "per",
+    "def": "by, per"
+   },
+   {
+    "term": "samstags",
+    "def": "on Saturdays"
+   },
+   {
+    "term": "sechs",
+    "def": "six"
+   },
+   {
+    "term": "sechzehn",
+    "def": "sixteen"
+   },
+   {
+    "term": "sechzig",
+    "def": "sixty"
+   },
+   {
+    "term": "sein / seine",
+    "def": "his"
+   }
+  ]
+ }
+]

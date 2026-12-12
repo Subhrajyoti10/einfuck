@@ -1,0 +1,1000 @@
+[
+ {
+  "title": "A2 Wordlist 1 · Ab–Bi - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Abendkasse",
+    "def": "die, -n"
+   },
+   {
+    "term": "Abkürzung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Ablesung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Abmeldung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Abschluss",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Accessoires",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Aktivität",
+    "def": "die, -en"
+   },
+   {
+    "term": "Akupunktur",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Alternative",
+    "def": "die, -n"
+   },
+   {
+    "term": "Altglas",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Amt",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Amtsdeutsch",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Anfänger",
+    "def": "der, -"
+   },
+   {
+    "term": "Anfängerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Angehörige",
+    "def": "der/die, -n"
+   },
+   {
+    "term": "Anrufer",
+    "def": "der, -"
+   },
+   {
+    "term": "Anschlusszug",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Anschrift",
+    "def": "die, -en"
+   },
+   {
+    "term": "Ansprechpartner",
+    "def": "der, -"
+   },
+   {
+    "term": "Antragsteller",
+    "def": "der, -"
+   },
+   {
+    "term": "Antwortbogen",
+    "def": "der, ¨"
+   },
+   {
+    "term": "Anweisung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Apfelschorle",
+    "def": "die, -n"
+   },
+   {
+    "term": "App",
+    "def": "die, -s"
+   },
+   {
+    "term": "Apparat",
+    "def": "der, -e"
+   },
+   {
+    "term": "Arbeitsagentur",
+    "def": "die, -en"
+   },
+   {
+    "term": "Arbeitsauftrag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Arbeitsbeginn",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Arbeitserlaubnis",
+    "def": "die, -se"
+   },
+   {
+    "term": "Arbeitslosengeld",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Arbeitsschutz",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Arbeitsvermittlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Arbeitsvertrag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Architektur",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Armut",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Artikel",
+    "def": "der, -"
+   },
+   {
+    "term": "Aubergine",
+    "def": "die, -n"
+   },
+   {
+    "term": "Außendienst",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Aufenthaltserlaubnis",
+    "def": "die, -se"
+   },
+   {
+    "term": "Auflistung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Ausbildungsplatz",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Aushilfsjob",
+    "def": "der, -s"
+   },
+   {
+    "term": "Ausländeramt",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Ausländerbehörde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Ausrüstung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Aussicht",
+    "def": "die, -en"
+   },
+   {
+    "term": "Auszubildende (Azubi)",
+    "def": "der/die, -n"
+   },
+   {
+    "term": "Autofahren",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Autounfall",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Babyartikel",
+    "def": "der, -"
+   },
+   {
+    "term": "Babysitter",
+    "def": "der, -"
+   },
+   {
+    "term": "Bäckereifachverkäufer",
+    "def": "der, -"
+   },
+   {
+    "term": "Badesachen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Bahnfahren",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Band",
+    "def": "die, -s"
+   },
+   {
+    "term": "Bankkarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Bankkaufmann",
+    "def": "der, Bankkaufleute"
+   },
+   {
+    "term": "Bankleitzahl",
+    "def": "die, -en"
+   },
+   {
+    "term": "Bankschalter",
+    "def": "der, -"
+   },
+   {
+    "term": "Bargeld",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Bart",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Basis",
+    "def": "die, Basen"
+   },
+   {
+    "term": "Basketball",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Baustelle",
+    "def": "die, -n"
+   },
+   {
+    "term": "Beauftragte",
+    "def": "der/die, -n"
+   },
+   {
+    "term": "Begrüßung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Behandlung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Behörde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Beinbruch",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Bekleidung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Benutzername",
+    "def": "der, -n"
+   },
+   {
+    "term": "Beratung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Beratungsgespräch",
+    "def": "das, -e"
+   },
+   {
+    "term": "Bereich",
+    "def": "der, -e"
+   },
+   {
+    "term": "Berufsausbildung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Berufsberatung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Berufsfeld",
+    "def": "das, -er"
+   },
+   {
+    "term": "Berufsinformationszentrum",
+    "def": "das, Berufsinformationszentren"
+   },
+   {
+    "term": "Berufskolleg",
+    "def": "das, -s"
+   },
+   {
+    "term": "Berufsschule",
+    "def": "die, -n"
+   },
+   {
+    "term": "Berufswunsch",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Bescheinigung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Beschwerde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Besprechung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Besteck",
+    "def": "das, -e"
+   },
+   {
+    "term": "Bestellnummer",
+    "def": "die, -n"
+   },
+   {
+    "term": "Bestellung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Bewerber",
+    "def": "der, -"
+   },
+   {
+    "term": "Bewerbung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Bezirk",
+    "def": "der, -e"
+   },
+   {
+    "term": "Bildungsweg",
+    "def": "der, -e"
+   },
+   {
+    "term": "Biologie",
+    "def": "die (singular only)"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 1 · Ab–Bi - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "die Abendkasse",
+    "def": "box office (on the night)"
+   },
+   {
+    "term": "die Abkürzung",
+    "def": "abbreviation"
+   },
+   {
+    "term": "die Ablesung",
+    "def": "meter reading"
+   },
+   {
+    "term": "die Abmeldung",
+    "def": "deregistration"
+   },
+   {
+    "term": "der Abschluss",
+    "def": "qualification, conclusion"
+   },
+   {
+    "term": "die Accessoires",
+    "def": "accessories"
+   },
+   {
+    "term": "die Aktivität",
+    "def": "activity"
+   },
+   {
+    "term": "die Akupunktur",
+    "def": "acupuncture"
+   },
+   {
+    "term": "die Alternative",
+    "def": "alternative"
+   },
+   {
+    "term": "das Altglas",
+    "def": "waste glass"
+   },
+   {
+    "term": "das Amt",
+    "def": "office, authority"
+   },
+   {
+    "term": "das Amtsdeutsch",
+    "def": "officialese"
+   },
+   {
+    "term": "der Anfänger",
+    "def": "beginner"
+   },
+   {
+    "term": "die Anfängerin",
+    "def": "beginner (female)"
+   },
+   {
+    "term": "der/die Angehörige",
+    "def": "relative"
+   },
+   {
+    "term": "der Anrufer",
+    "def": "caller"
+   },
+   {
+    "term": "der Anschlusszug",
+    "def": "connecting train"
+   },
+   {
+    "term": "die Anschrift",
+    "def": "address"
+   },
+   {
+    "term": "der Ansprechpartner",
+    "def": "contact person"
+   },
+   {
+    "term": "der Antragsteller",
+    "def": "applicant"
+   },
+   {
+    "term": "der Antwortbogen",
+    "def": "answer sheet"
+   },
+   {
+    "term": "die Anweisung",
+    "def": "instruction"
+   },
+   {
+    "term": "die Apfelschorle",
+    "def": "apple juice spritzer"
+   },
+   {
+    "term": "die App",
+    "def": "app"
+   },
+   {
+    "term": "der Apparat",
+    "def": "device, telephone"
+   },
+   {
+    "term": "die Arbeitsagentur",
+    "def": "employment agency"
+   },
+   {
+    "term": "der Arbeitsauftrag",
+    "def": "work assignment"
+   },
+   {
+    "term": "der Arbeitsbeginn",
+    "def": "start of work"
+   },
+   {
+    "term": "die Arbeitserlaubnis",
+    "def": "work permit"
+   },
+   {
+    "term": "das Arbeitslosengeld",
+    "def": "unemployment benefit"
+   },
+   {
+    "term": "der Arbeitsschutz",
+    "def": "occupational safety"
+   },
+   {
+    "term": "die Arbeitsvermittlung",
+    "def": "job placement"
+   },
+   {
+    "term": "der Arbeitsvertrag",
+    "def": "employment contract"
+   },
+   {
+    "term": "die Architektur",
+    "def": "architecture"
+   },
+   {
+    "term": "die Armut",
+    "def": "poverty"
+   },
+   {
+    "term": "der Artikel",
+    "def": "article"
+   },
+   {
+    "term": "die Aubergine",
+    "def": "aubergine"
+   },
+   {
+    "term": "der Außendienst",
+    "def": "field service"
+   },
+   {
+    "term": "die Aufenthaltserlaubnis",
+    "def": "residence permit"
+   },
+   {
+    "term": "die Auflistung",
+    "def": "list, listing"
+   },
+   {
+    "term": "der Ausbildungsplatz",
+    "def": "apprenticeship position"
+   },
+   {
+    "term": "der Aushilfsjob",
+    "def": "temporary job"
+   },
+   {
+    "term": "das Ausländeramt",
+    "def": "foreigners' registration office"
+   },
+   {
+    "term": "die Ausländerbehörde",
+    "def": "immigration office"
+   },
+   {
+    "term": "die Ausrüstung",
+    "def": "equipment"
+   },
+   {
+    "term": "die Aussicht",
+    "def": "view, prospect"
+   },
+   {
+    "term": "der/die Auszubildende (Azubi)",
+    "def": "trainee, apprentice"
+   },
+   {
+    "term": "das Autofahren",
+    "def": "driving"
+   },
+   {
+    "term": "der Autounfall",
+    "def": "car accident"
+   },
+   {
+    "term": "der Babyartikel",
+    "def": "baby product"
+   },
+   {
+    "term": "der Babysitter",
+    "def": "babysitter"
+   },
+   {
+    "term": "der Bäckereifachverkäufer",
+    "def": "bakery sales assistant"
+   },
+   {
+    "term": "die Badesachen",
+    "def": "swimming things"
+   },
+   {
+    "term": "das Bahnfahren",
+    "def": "travelling by train"
+   },
+   {
+    "term": "die Band",
+    "def": "band (music)"
+   },
+   {
+    "term": "die Bankkarte",
+    "def": "bank card"
+   },
+   {
+    "term": "der Bankkaufmann",
+    "def": "bank clerk"
+   },
+   {
+    "term": "die Bankleitzahl",
+    "def": "bank sort code"
+   },
+   {
+    "term": "der Bankschalter",
+    "def": "bank counter"
+   },
+   {
+    "term": "das Bargeld",
+    "def": "cash"
+   },
+   {
+    "term": "der Bart",
+    "def": "beard"
+   },
+   {
+    "term": "die Basis",
+    "def": "basis"
+   },
+   {
+    "term": "der Basketball",
+    "def": "basketball"
+   },
+   {
+    "term": "die Baustelle",
+    "def": "building site, roadworks"
+   },
+   {
+    "term": "der/die Beauftragte",
+    "def": "representative, commissioner"
+   },
+   {
+    "term": "die Begrüßung",
+    "def": "greeting"
+   },
+   {
+    "term": "die Behandlung",
+    "def": "treatment"
+   },
+   {
+    "term": "die Behörde",
+    "def": "authority"
+   },
+   {
+    "term": "der Beinbruch",
+    "def": "broken leg"
+   },
+   {
+    "term": "die Bekleidung",
+    "def": "clothing"
+   },
+   {
+    "term": "der Benutzername",
+    "def": "username"
+   },
+   {
+    "term": "die Beratung",
+    "def": "advice, counselling"
+   },
+   {
+    "term": "das Beratungsgespräch",
+    "def": "consultation"
+   },
+   {
+    "term": "der Bereich",
+    "def": "area, field"
+   },
+   {
+    "term": "die Berufsausbildung",
+    "def": "vocational training"
+   },
+   {
+    "term": "die Berufsberatung",
+    "def": "careers advice"
+   },
+   {
+    "term": "das Berufsfeld",
+    "def": "occupational field"
+   },
+   {
+    "term": "das Berufsinformationszentrum",
+    "def": "careers information centre"
+   },
+   {
+    "term": "das Berufskolleg",
+    "def": "vocational college"
+   },
+   {
+    "term": "die Berufsschule",
+    "def": "vocational school"
+   },
+   {
+    "term": "der Berufswunsch",
+    "def": "career aspiration"
+   },
+   {
+    "term": "die Bescheinigung",
+    "def": "certificate"
+   },
+   {
+    "term": "die Beschwerde",
+    "def": "complaint"
+   },
+   {
+    "term": "die Besprechung",
+    "def": "meeting"
+   },
+   {
+    "term": "das Besteck",
+    "def": "cutlery"
+   },
+   {
+    "term": "die Bestellnummer",
+    "def": "order number"
+   },
+   {
+    "term": "die Bestellung",
+    "def": "order"
+   },
+   {
+    "term": "der Bewerber",
+    "def": "applicant"
+   },
+   {
+    "term": "die Bewerbung",
+    "def": "application"
+   },
+   {
+    "term": "der Bezirk",
+    "def": "district"
+   },
+   {
+    "term": "der Bildungsweg",
+    "def": "educational path"
+   },
+   {
+    "term": "die Biologie",
+    "def": "biology"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 1 · Ab–Bi - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "abheben",
+    "def": "to withdraw (money)"
+   },
+   {
+    "term": "ablegen",
+    "def": "to put down, to take (an exam)"
+   },
+   {
+    "term": "ablehnen",
+    "def": "to reject"
+   },
+   {
+    "term": "ablesen",
+    "def": "to read (a meter)"
+   },
+   {
+    "term": "abmelden",
+    "def": "to deregister"
+   },
+   {
+    "term": "abschalten",
+    "def": "to switch off"
+   },
+   {
+    "term": "abschließen",
+    "def": "to lock, to complete"
+   },
+   {
+    "term": "absetzen",
+    "def": "to drop off, to take off"
+   },
+   {
+    "term": "abstellen",
+    "def": "to put down, to park"
+   },
+   {
+    "term": "anfordern",
+    "def": "to request"
+   },
+   {
+    "term": "angeben",
+    "def": "to state, to give (details)"
+   },
+   {
+    "term": "anhaben",
+    "def": "to wear"
+   },
+   {
+    "term": "aufheben",
+    "def": "to keep, to pick up"
+   },
+   {
+    "term": "aufrufen",
+    "def": "to call up, to open"
+   },
+   {
+    "term": "aufschließen",
+    "def": "to unlock"
+   },
+   {
+    "term": "ausblenden",
+    "def": "to hide (on screen)"
+   },
+   {
+    "term": "ausdrucken",
+    "def": "to print out"
+   },
+   {
+    "term": "ausfallen",
+    "def": "to be cancelled"
+   },
+   {
+    "term": "ausführen",
+    "def": "to carry out"
+   },
+   {
+    "term": "aussprechen",
+    "def": "to pronounce"
+   },
+   {
+    "term": "aussuchen",
+    "def": "to choose"
+   },
+   {
+    "term": "austauschen",
+    "def": "to exchange"
+   },
+   {
+    "term": "austragen",
+    "def": "to deliver"
+   },
+   {
+    "term": "basteln",
+    "def": "to do handicrafts"
+   },
+   {
+    "term": "beachten",
+    "def": "to observe, to note"
+   },
+   {
+    "term": "beantragen",
+    "def": "to apply for"
+   },
+   {
+    "term": "bearbeiten",
+    "def": "to process, to edit"
+   },
+   {
+    "term": "sich bedanken",
+    "def": "to say thank you"
+   },
+   {
+    "term": "bedienen",
+    "def": "to serve, to operate"
+   },
+   {
+    "term": "beenden",
+    "def": "to finish"
+   },
+   {
+    "term": "begleichen",
+    "def": "to settle (a bill)"
+   },
+   {
+    "term": "begründen",
+    "def": "to give reasons for"
+   },
+   {
+    "term": "belegen",
+    "def": "to take (a course), to prove"
+   },
+   {
+    "term": "beraten",
+    "def": "to advise"
+   },
+   {
+    "term": "berechnen",
+    "def": "to calculate"
+   },
+   {
+    "term": "bereitstellen",
+    "def": "to provide"
+   },
+   {
+    "term": "beschreiben",
+    "def": "to describe"
+   },
+   {
+    "term": "besprechen",
+    "def": "to discuss"
+   },
+   {
+    "term": "bestätigen",
+    "def": "to confirm"
+   },
+   {
+    "term": "bestehen",
+    "def": "to pass (an exam)"
+   },
+   {
+    "term": "betätigen",
+    "def": "to operate, to press"
+   },
+   {
+    "term": "betreffen",
+    "def": "to concern"
+   },
+   {
+    "term": "bewahren",
+    "def": "to keep, to preserve"
+   },
+   {
+    "term": "sich bewerben",
+    "def": "to apply"
+   },
+   {
+    "term": "bieten",
+    "def": "to offer"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 1 · Ab–Bi - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "afrikanisch",
+    "def": "African"
+   },
+   {
+    "term": "aggressiv",
+    "def": "aggressive"
+   },
+   {
+    "term": "ähnlich",
+    "def": "similar"
+   },
+   {
+    "term": "aktuell",
+    "def": "current"
+   },
+   {
+    "term": "anerkannt",
+    "def": "recognised"
+   },
+   {
+    "term": "asiatisch",
+    "def": "Asian"
+   },
+   {
+    "term": "aufregend",
+    "def": "exciting"
+   },
+   {
+    "term": "ausreichend",
+    "def": "sufficient"
+   },
+   {
+    "term": "bargeldlos",
+    "def": "cashless"
+   },
+   {
+    "term": "befriedigend",
+    "def": "satisfactory"
+   }
+  ]
+ },
+ {
+  "title": "A2 Wordlist 1 · Ab–Bi - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "außer",
+    "def": "except"
+   },
+   {
+    "term": "auf Deutsch",
+    "def": "in German"
+   },
+   {
+    "term": "auf keinen Fall",
+    "def": "on no account"
+   }
+  ]
+ }
+]

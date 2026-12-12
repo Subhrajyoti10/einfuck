@@ -349,15 +349,16 @@ const deckTile = (d, label = d.title) => `
     <div class="bar"><span style="width:${pct(d)}%"></span></div>
     <p class="muted small" style="margin:4px 0 0">${pct(d)}% mastered</p></a>`;
 function homeView(app) {
-  // Decks titled "A1 Lesson 3 - Verbs" are grouped by level, then lesson
+  // Decks titled "A1 Lesson 3 - Verbs" or "A1 Wordlist 2 · Er–La - Verbs" are grouped by level, then lesson / word-list part
   const loose = [], byLevel = new Map();
   for (const d of db.decks) {
-    const m = d.title.match(/^(([ABC][12]) Lesson (\d+))\s*-/);
+    const m = d.title.match(/^(([ABC][12]) (?:Lesson|Wordlist) (\d+)(?: · [^-]+?)?)\s+-\s/);
     if (!m) { loose.push(d); continue; }
     if (!byLevel.has(m[2])) byLevel.set(m[2], new Map());
     const lv = byLevel.get(m[2]); if (!lv.has(m[1])) lv.set(m[1], []); lv.get(m[1]).push(d);
   }
-  const lessonNo = n => +n.match(/(\d+)$/)[1];
+  // lessons first (by number), then the word-list parts (by number)
+  const lessonNo = n => { const m = n.match(/(Lesson|Wordlist) (\d+)/); return (m[1] === "Wordlist" ? 1000 : 0) + +m[2]; };
   const levels = [...byLevel].sort((a, b) => a[0].localeCompare(b[0])).map(([lv, ls]) => [lv, [...ls].sort((a, b) => lessonNo(a[0]) - lessonNo(b[0]))]);
   const missing = missingLibraryDecks();
   const s = db.streak;

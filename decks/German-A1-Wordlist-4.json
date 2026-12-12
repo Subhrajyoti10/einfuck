@@ -1,0 +1,840 @@
+[
+ {
+  "title": "A1 Wordlist 4 · Se–Zw - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Sekt",
+    "def": "der, -e"
+   },
+   {
+    "term": "Shirt",
+    "def": "das, -s"
+   },
+   {
+    "term": "Ski",
+    "def": "der, -er"
+   },
+   {
+    "term": "Socke",
+    "def": "die, -n"
+   },
+   {
+    "term": "Speise",
+    "def": "die, -n"
+   },
+   {
+    "term": "Spezialität",
+    "def": "die, -en"
+   },
+   {
+    "term": "Spiel",
+    "def": "das, -e"
+   },
+   {
+    "term": "Spitzer",
+    "def": "der, -"
+   },
+   {
+    "term": "Sportschuh",
+    "def": "der, -e"
+   },
+   {
+    "term": "Sprachschule",
+    "def": "die, -n"
+   },
+   {
+    "term": "Sprechstunde",
+    "def": "die, -n"
+   },
+   {
+    "term": "Sprechstundenhilfe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Sprechzimmer",
+    "def": "das, -"
+   },
+   {
+    "term": "Spülmaschine",
+    "def": "die, -n"
+   },
+   {
+    "term": "Stadtwald",
+    "def": "der, ¨er"
+   },
+   {
+    "term": "Standesamt",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Stirn",
+    "def": "die, -en"
+   },
+   {
+    "term": "Strickjacke",
+    "def": "die, -n"
+   },
+   {
+    "term": "Strumpf",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Stundenplan",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Süden",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Tabelle",
+    "def": "die, -n"
+   },
+   {
+    "term": "Tafel",
+    "def": "die, -n"
+   },
+   {
+    "term": "Tageskarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Techniker",
+    "def": "der, -"
+   },
+   {
+    "term": "Technikerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Telekommunikation",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Thema",
+    "def": "das, Themen"
+   },
+   {
+    "term": "Toilette",
+    "def": "die, -n"
+   },
+   {
+    "term": "Torte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Traube",
+    "def": "die, -n"
+   },
+   {
+    "term": "Traumberuf",
+    "def": "der, -e"
+   },
+   {
+    "term": "Traumwohnung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Übung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Übungsbuch",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Unglückstag",
+    "def": "der, -e"
+   },
+   {
+    "term": "Verband",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Verfügung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Verwandte",
+    "def": "der/die, -n"
+   },
+   {
+    "term": "Vorsicht",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Vorsorge",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Vorwahl",
+    "def": "die, -en"
+   },
+   {
+    "term": "Wartezimmer",
+    "def": "das, -"
+   },
+   {
+    "term": "Wechsel",
+    "def": "der, -"
+   },
+   {
+    "term": "Weihnachtsbaum",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Weihnachtsfeier",
+    "def": "die, -n"
+   },
+   {
+    "term": "Weihnachtsgeschenk",
+    "def": "das, -e"
+   },
+   {
+    "term": "Weihnachtsmann",
+    "def": "der, ¨er"
+   },
+   {
+    "term": "Weltfrauentag",
+    "def": "der, -e"
+   },
+   {
+    "term": "Westen",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Wetterbericht",
+    "def": "der, -e"
+   },
+   {
+    "term": "Wintermantel",
+    "def": "der, ¨"
+   },
+   {
+    "term": "Wochenmarkt",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Wochentag",
+    "def": "der, -e"
+   },
+   {
+    "term": "Wohnort",
+    "def": "der, -e"
+   },
+   {
+    "term": "Wohnungsanzeige",
+    "def": "die, -n"
+   },
+   {
+    "term": "Wohnungssuche",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Wohnungswechsel",
+    "def": "der, -"
+   },
+   {
+    "term": "Wohnzimmer",
+    "def": "das, -"
+   },
+   {
+    "term": "Wörterbuch",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Zeh",
+    "def": "der, -en"
+   },
+   {
+    "term": "Zoll",
+    "def": "der, ¨e"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 4 · Se–Zw - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "der Sekt",
+    "def": "sparkling wine"
+   },
+   {
+    "term": "das Shirt",
+    "def": "shirt, T-shirt"
+   },
+   {
+    "term": "der Ski",
+    "def": "ski"
+   },
+   {
+    "term": "die Socke",
+    "def": "sock"
+   },
+   {
+    "term": "die Speise",
+    "def": "dish, food"
+   },
+   {
+    "term": "die Spezialität",
+    "def": "speciality"
+   },
+   {
+    "term": "das Spiel",
+    "def": "game"
+   },
+   {
+    "term": "der Spitzer",
+    "def": "pencil sharpener"
+   },
+   {
+    "term": "der Sportschuh",
+    "def": "trainer, sports shoe"
+   },
+   {
+    "term": "die Sprachschule",
+    "def": "language school"
+   },
+   {
+    "term": "die Sprechstunde",
+    "def": "consultation hours"
+   },
+   {
+    "term": "die Sprechstundenhilfe",
+    "def": "doctor's receptionist"
+   },
+   {
+    "term": "das Sprechzimmer",
+    "def": "consulting room"
+   },
+   {
+    "term": "die Spülmaschine",
+    "def": "dishwasher"
+   },
+   {
+    "term": "der Stadtwald",
+    "def": "city forest"
+   },
+   {
+    "term": "das Standesamt",
+    "def": "registry office"
+   },
+   {
+    "term": "die Stirn",
+    "def": "forehead"
+   },
+   {
+    "term": "die Strickjacke",
+    "def": "cardigan"
+   },
+   {
+    "term": "der Strumpf",
+    "def": "stocking"
+   },
+   {
+    "term": "der Stundenplan",
+    "def": "timetable"
+   },
+   {
+    "term": "der Süden",
+    "def": "south"
+   },
+   {
+    "term": "die Tabelle",
+    "def": "table, chart"
+   },
+   {
+    "term": "die Tafel",
+    "def": "board, blackboard"
+   },
+   {
+    "term": "die Tageskarte",
+    "def": "day ticket, menu of the day"
+   },
+   {
+    "term": "der Techniker",
+    "def": "technician"
+   },
+   {
+    "term": "die Technikerin",
+    "def": "technician (female)"
+   },
+   {
+    "term": "die Telekommunikation",
+    "def": "telecommunications"
+   },
+   {
+    "term": "das Thema",
+    "def": "topic"
+   },
+   {
+    "term": "die Toilette",
+    "def": "toilet"
+   },
+   {
+    "term": "die Torte",
+    "def": "cake, gateau"
+   },
+   {
+    "term": "die Traube",
+    "def": "grape"
+   },
+   {
+    "term": "der Traumberuf",
+    "def": "dream job"
+   },
+   {
+    "term": "die Traumwohnung",
+    "def": "dream flat"
+   },
+   {
+    "term": "die Übung",
+    "def": "exercise"
+   },
+   {
+    "term": "das Übungsbuch",
+    "def": "workbook"
+   },
+   {
+    "term": "der Unglückstag",
+    "def": "unlucky day"
+   },
+   {
+    "term": "der Verband",
+    "def": "bandage, association"
+   },
+   {
+    "term": "die Verfügung",
+    "def": "disposal (zur Verfügung: available)"
+   },
+   {
+    "term": "der/die Verwandte",
+    "def": "relative"
+   },
+   {
+    "term": "die Vorsicht",
+    "def": "caution"
+   },
+   {
+    "term": "die Vorsorge",
+    "def": "prevention, check-up"
+   },
+   {
+    "term": "die Vorwahl",
+    "def": "dialling code"
+   },
+   {
+    "term": "das Wartezimmer",
+    "def": "waiting room"
+   },
+   {
+    "term": "der Wechsel",
+    "def": "change"
+   },
+   {
+    "term": "der Weihnachtsbaum",
+    "def": "Christmas tree"
+   },
+   {
+    "term": "die Weihnachtsfeier",
+    "def": "Christmas party"
+   },
+   {
+    "term": "das Weihnachtsgeschenk",
+    "def": "Christmas present"
+   },
+   {
+    "term": "der Weihnachtsmann",
+    "def": "Father Christmas"
+   },
+   {
+    "term": "der Weltfrauentag",
+    "def": "International Women's Day"
+   },
+   {
+    "term": "der Westen",
+    "def": "west"
+   },
+   {
+    "term": "der Wetterbericht",
+    "def": "weather report"
+   },
+   {
+    "term": "der Wintermantel",
+    "def": "winter coat"
+   },
+   {
+    "term": "der Wochenmarkt",
+    "def": "weekly market"
+   },
+   {
+    "term": "der Wochentag",
+    "def": "weekday"
+   },
+   {
+    "term": "der Wohnort",
+    "def": "place of residence"
+   },
+   {
+    "term": "die Wohnungsanzeige",
+    "def": "flat advert"
+   },
+   {
+    "term": "die Wohnungssuche",
+    "def": "flat hunting"
+   },
+   {
+    "term": "der Wohnungswechsel",
+    "def": "move (to another flat)"
+   },
+   {
+    "term": "das Wohnzimmer",
+    "def": "living room"
+   },
+   {
+    "term": "das Wörterbuch",
+    "def": "dictionary"
+   },
+   {
+    "term": "der Zeh",
+    "def": "toe"
+   },
+   {
+    "term": "der Zoll",
+    "def": "customs"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 4 · Se–Zw - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "singen",
+    "def": "to sing"
+   },
+   {
+    "term": "steigen",
+    "def": "to climb, to rise"
+   },
+   {
+    "term": "streichen",
+    "def": "to paint, to spread, to cancel"
+   },
+   {
+    "term": "telefonieren",
+    "def": "to phone"
+   },
+   {
+    "term": "tun",
+    "def": "to do"
+   },
+   {
+    "term": "überweisen",
+    "def": "to transfer (money)"
+   },
+   {
+    "term": "umsteigen",
+    "def": "to change (trains)"
+   },
+   {
+    "term": "umtauschen",
+    "def": "to exchange"
+   },
+   {
+    "term": "unterrichten",
+    "def": "to teach"
+   },
+   {
+    "term": "unterstreichen",
+    "def": "to underline"
+   },
+   {
+    "term": "verbinden",
+    "def": "to connect"
+   },
+   {
+    "term": "vergleichen",
+    "def": "to compare"
+   },
+   {
+    "term": "vermieten",
+    "def": "to rent out"
+   },
+   {
+    "term": "sich verzögern",
+    "def": "to be delayed"
+   },
+   {
+    "term": "sich vorstellen",
+    "def": "to introduce oneself"
+   },
+   {
+    "term": "wählen",
+    "def": "to choose, to dial, to vote"
+   },
+   {
+    "term": "weg sein",
+    "def": "to be away, to be gone"
+   },
+   {
+    "term": "wegziehen",
+    "def": "to move away"
+   },
+   {
+    "term": "wehtun",
+    "def": "to hurt"
+   },
+   {
+    "term": "wiederkommen",
+    "def": "to come back"
+   },
+   {
+    "term": "zahlen",
+    "def": "to pay"
+   },
+   {
+    "term": "zeichnen",
+    "def": "to draw"
+   },
+   {
+    "term": "zeigen",
+    "def": "to show"
+   },
+   {
+    "term": "zu sein",
+    "def": "to be closed"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 4 · Se–Zw - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "sicher",
+    "def": "safe, sure"
+   },
+   {
+    "term": "sonnig",
+    "def": "sunny"
+   },
+   {
+    "term": "stark",
+    "def": "strong"
+   },
+   {
+    "term": "stressig",
+    "def": "stressful"
+   },
+   {
+    "term": "supergut",
+    "def": "really good"
+   },
+   {
+    "term": "tot",
+    "def": "dead"
+   },
+   {
+    "term": "ungemütlich",
+    "def": "uncomfortable"
+   },
+   {
+    "term": "unglücklich",
+    "def": "unhappy"
+   },
+   {
+    "term": "verboten",
+    "def": "forbidden"
+   },
+   {
+    "term": "verstanden",
+    "def": "understood"
+   },
+   {
+    "term": "verwitwet",
+    "def": "widowed"
+   },
+   {
+    "term": "voll",
+    "def": "full"
+   },
+   {
+    "term": "windig",
+    "def": "windy"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 4 · Se–Zw - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "selten",
+    "def": "rarely"
+   },
+   {
+    "term": "sich",
+    "def": "oneself"
+   },
+   {
+    "term": "sie",
+    "def": "she, they"
+   },
+   {
+    "term": "sieben",
+    "def": "seven"
+   },
+   {
+    "term": "siebzehn",
+    "def": "seventeen"
+   },
+   {
+    "term": "siebzig",
+    "def": "seventy"
+   },
+   {
+    "term": "so",
+    "def": "so, like this"
+   },
+   {
+    "term": "sonst",
+    "def": "otherwise, else"
+   },
+   {
+    "term": "sowieso",
+    "def": "anyway"
+   },
+   {
+    "term": "stundenlang",
+    "def": "for hours"
+   },
+   {
+    "term": "tausend",
+    "def": "thousand"
+   },
+   {
+    "term": "über",
+    "def": "over, about"
+   },
+   {
+    "term": "überall",
+    "def": "everywhere"
+   },
+   {
+    "term": "überhaupt",
+    "def": "at all"
+   },
+   {
+    "term": "übermorgen",
+    "def": "the day after tomorrow"
+   },
+   {
+    "term": "uns",
+    "def": "us"
+   },
+   {
+    "term": "unser / unsere",
+    "def": "our"
+   },
+   {
+    "term": "usw. (und so weiter)",
+    "def": "etc. (and so on)"
+   },
+   {
+    "term": "vier",
+    "def": "four"
+   },
+   {
+    "term": "vierte",
+    "def": "fourth"
+   },
+   {
+    "term": "vierzehn",
+    "def": "fourteen"
+   },
+   {
+    "term": "vierzig",
+    "def": "forty"
+   },
+   {
+    "term": "vorbei",
+    "def": "over, past"
+   },
+   {
+    "term": "vorgestern",
+    "def": "the day before yesterday"
+   },
+   {
+    "term": "vormittags",
+    "def": "in the morning"
+   },
+   {
+    "term": "vorne",
+    "def": "at the front"
+   },
+   {
+    "term": "was für ein",
+    "def": "what kind of"
+   },
+   {
+    "term": "weiter",
+    "def": "further"
+   },
+   {
+    "term": "welcher / welche / welches",
+    "def": "which"
+   },
+   {
+    "term": "wenn",
+    "def": "if, when"
+   },
+   {
+    "term": "wir",
+    "def": "we"
+   },
+   {
+    "term": "zehn",
+    "def": "ten"
+   },
+   {
+    "term": "zu Hause",
+    "def": "at home"
+   },
+   {
+    "term": "zuerst",
+    "def": "first, at first"
+   },
+   {
+    "term": "zusammen",
+    "def": "together"
+   },
+   {
+    "term": "zwanzig",
+    "def": "twenty"
+   },
+   {
+    "term": "zwei",
+    "def": "two"
+   },
+   {
+    "term": "zweihundert",
+    "def": "two hundred"
+   },
+   {
+    "term": "zweite",
+    "def": "second"
+   },
+   {
+    "term": "zwischen",
+    "def": "between"
+   },
+   {
+    "term": "zwölf",
+    "def": "twelve"
+   }
+  ]
+ }
+]

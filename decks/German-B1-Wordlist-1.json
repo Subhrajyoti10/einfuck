@@ -1,0 +1,956 @@
+[
+ {
+  "title": "B1 Wordlist 1 · Ab–Au - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Abbildung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Abenteuer",
+    "def": "das, -"
+   },
+   {
+    "term": "Abfalleimer",
+    "def": "der, -"
+   },
+   {
+    "term": "Abgase",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Abo",
+    "def": "das, -s"
+   },
+   {
+    "term": "Abonnement",
+    "def": "das, -s"
+   },
+   {
+    "term": "Absage",
+    "def": "die, -n"
+   },
+   {
+    "term": "Absenderin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Abstellplatz",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Abteilungsleiter",
+    "def": "der, -"
+   },
+   {
+    "term": "Abwasser",
+    "def": "das, ¨"
+   },
+   {
+    "term": "Abwicklung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Affe",
+    "def": "der, -n"
+   },
+   {
+    "term": "AGB (Allgemeine Geschäftsbedingungen)",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Akku",
+    "def": "der, -s"
+   },
+   {
+    "term": "Aktion",
+    "def": "die, -en"
+   },
+   {
+    "term": "Alarm",
+    "def": "der, -e"
+   },
+   {
+    "term": "Allergie",
+    "def": "die, -n"
+   },
+   {
+    "term": "Alphabet",
+    "def": "das, -e"
+   },
+   {
+    "term": "Altenheim",
+    "def": "das, -e"
+   },
+   {
+    "term": "Altenpfleger",
+    "def": "der, -"
+   },
+   {
+    "term": "Altersheim",
+    "def": "das, -e"
+   },
+   {
+    "term": "Altöl",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Altpapier",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Aluminium",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Amtssprache",
+    "def": "die, -n"
+   },
+   {
+    "term": "Anbau",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Anbieter",
+    "def": "der, -"
+   },
+   {
+    "term": "Änderung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Anerkennung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Anglizismus",
+    "def": "der, Anglizismen"
+   },
+   {
+    "term": "Anlage",
+    "def": "die, -n"
+   },
+   {
+    "term": "Anleitung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Annahme",
+    "def": "die, -n"
+   },
+   {
+    "term": "Annonce",
+    "def": "die, -n"
+   },
+   {
+    "term": "Anprobe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Anspruch",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Anstellung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Anstoß",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Anwalt",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Anwältin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Anzahl",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Anzeigetafel",
+    "def": "die, -n"
+   },
+   {
+    "term": "Aprikose",
+    "def": "die, -n"
+   },
+   {
+    "term": "Arbeiter",
+    "def": "der, -"
+   },
+   {
+    "term": "Arbeiterin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Arbeitskraft",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Arbeitslosigkeit",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Arbeitsstelle",
+    "def": "die, -n"
+   },
+   {
+    "term": "Arbeitsweise",
+    "def": "die, -n"
+   },
+   {
+    "term": "Architekt",
+    "def": "der, -en"
+   },
+   {
+    "term": "Architektin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Ärger",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Artikelnummer",
+    "def": "die, -n"
+   },
+   {
+    "term": "Assistenz",
+    "def": "die, -en"
+   },
+   {
+    "term": "Astronaut",
+    "def": "der, -en"
+   },
+   {
+    "term": "Asyl",
+    "def": "das (singular only)"
+   },
+   {
+    "term": "Atem",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Atmung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Außenspiegel",
+    "def": "der, -"
+   },
+   {
+    "term": "Aufforderung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Aufnahme",
+    "def": "die, -n"
+   },
+   {
+    "term": "Aufregung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Aufruf",
+    "def": "der, -e"
+   },
+   {
+    "term": "Aufteilung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Auftrag",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Auftragsnummer",
+    "def": "die, -n"
+   },
+   {
+    "term": "Auftritt",
+    "def": "der, -e"
+   },
+   {
+    "term": "Augenblick",
+    "def": "der, -e"
+   },
+   {
+    "term": "Ausdruck",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Ausgabe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Ausländerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Ausnahme",
+    "def": "die, -n"
+   },
+   {
+    "term": "Aussprache",
+    "def": "die, -n"
+   },
+   {
+    "term": "Ausstattung",
+    "def": "die, -en"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 1 · Ab–Au - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "die Abbildung",
+    "def": "illustration"
+   },
+   {
+    "term": "das Abenteuer",
+    "def": "adventure"
+   },
+   {
+    "term": "der Abfalleimer",
+    "def": "rubbish bin"
+   },
+   {
+    "term": "die Abgase",
+    "def": "exhaust fumes"
+   },
+   {
+    "term": "das Abo",
+    "def": "subscription"
+   },
+   {
+    "term": "das Abonnement",
+    "def": "subscription"
+   },
+   {
+    "term": "die Absage",
+    "def": "cancellation, rejection"
+   },
+   {
+    "term": "die Absenderin",
+    "def": "sender (female)"
+   },
+   {
+    "term": "der Abstellplatz",
+    "def": "storage space, parking space"
+   },
+   {
+    "term": "der Abteilungsleiter",
+    "def": "head of department"
+   },
+   {
+    "term": "das Abwasser",
+    "def": "sewage"
+   },
+   {
+    "term": "die Abwicklung",
+    "def": "handling, processing"
+   },
+   {
+    "term": "der Affe",
+    "def": "monkey"
+   },
+   {
+    "term": "die AGB (Allgemeine Geschäftsbedingungen)",
+    "def": "terms and conditions"
+   },
+   {
+    "term": "der Akku",
+    "def": "rechargeable battery"
+   },
+   {
+    "term": "die Aktion",
+    "def": "action, campaign"
+   },
+   {
+    "term": "der Alarm",
+    "def": "alarm"
+   },
+   {
+    "term": "die Allergie",
+    "def": "allergy"
+   },
+   {
+    "term": "das Alphabet",
+    "def": "alphabet"
+   },
+   {
+    "term": "das Altenheim",
+    "def": "old people's home"
+   },
+   {
+    "term": "der Altenpfleger",
+    "def": "geriatric nurse"
+   },
+   {
+    "term": "das Altersheim",
+    "def": "old people's home"
+   },
+   {
+    "term": "das Altöl",
+    "def": "used oil"
+   },
+   {
+    "term": "das Altpapier",
+    "def": "waste paper"
+   },
+   {
+    "term": "das Aluminium",
+    "def": "aluminium"
+   },
+   {
+    "term": "die Amtssprache",
+    "def": "official language"
+   },
+   {
+    "term": "der Anbau",
+    "def": "extension, cultivation"
+   },
+   {
+    "term": "der Anbieter",
+    "def": "provider"
+   },
+   {
+    "term": "die Änderung",
+    "def": "change"
+   },
+   {
+    "term": "die Anerkennung",
+    "def": "recognition"
+   },
+   {
+    "term": "der Anglizismus",
+    "def": "anglicism"
+   },
+   {
+    "term": "die Anlage",
+    "def": "facility, enclosure"
+   },
+   {
+    "term": "die Anleitung",
+    "def": "instructions"
+   },
+   {
+    "term": "die Annahme",
+    "def": "acceptance, assumption"
+   },
+   {
+    "term": "die Annonce",
+    "def": "advertisement"
+   },
+   {
+    "term": "die Anprobe",
+    "def": "fitting"
+   },
+   {
+    "term": "der Anspruch",
+    "def": "claim, entitlement"
+   },
+   {
+    "term": "die Anstellung",
+    "def": "employment"
+   },
+   {
+    "term": "der Anstoß",
+    "def": "kick-off, impetus"
+   },
+   {
+    "term": "der Anwalt",
+    "def": "lawyer"
+   },
+   {
+    "term": "die Anwältin",
+    "def": "lawyer (female)"
+   },
+   {
+    "term": "die Anzahl",
+    "def": "number, quantity"
+   },
+   {
+    "term": "die Anzeigetafel",
+    "def": "display board"
+   },
+   {
+    "term": "die Aprikose",
+    "def": "apricot"
+   },
+   {
+    "term": "der Arbeiter",
+    "def": "worker"
+   },
+   {
+    "term": "die Arbeiterin",
+    "def": "worker (female)"
+   },
+   {
+    "term": "die Arbeitskraft",
+    "def": "worker, workforce"
+   },
+   {
+    "term": "die Arbeitslosigkeit",
+    "def": "unemployment"
+   },
+   {
+    "term": "die Arbeitsstelle",
+    "def": "job, workplace"
+   },
+   {
+    "term": "die Arbeitsweise",
+    "def": "way of working"
+   },
+   {
+    "term": "der Architekt",
+    "def": "architect"
+   },
+   {
+    "term": "die Architektin",
+    "def": "architect (female)"
+   },
+   {
+    "term": "der Ärger",
+    "def": "trouble, anger"
+   },
+   {
+    "term": "die Artikelnummer",
+    "def": "item number"
+   },
+   {
+    "term": "die Assistenz",
+    "def": "assistance"
+   },
+   {
+    "term": "der Astronaut",
+    "def": "astronaut"
+   },
+   {
+    "term": "das Asyl",
+    "def": "asylum"
+   },
+   {
+    "term": "der Atem",
+    "def": "breath"
+   },
+   {
+    "term": "die Atmung",
+    "def": "breathing"
+   },
+   {
+    "term": "der Außenspiegel",
+    "def": "wing mirror"
+   },
+   {
+    "term": "die Aufforderung",
+    "def": "request"
+   },
+   {
+    "term": "die Aufnahme",
+    "def": "recording, admission"
+   },
+   {
+    "term": "die Aufregung",
+    "def": "excitement"
+   },
+   {
+    "term": "der Aufruf",
+    "def": "call, appeal"
+   },
+   {
+    "term": "die Aufteilung",
+    "def": "division"
+   },
+   {
+    "term": "der Auftrag",
+    "def": "order, task"
+   },
+   {
+    "term": "die Auftragsnummer",
+    "def": "order number"
+   },
+   {
+    "term": "der Auftritt",
+    "def": "performance"
+   },
+   {
+    "term": "der Augenblick",
+    "def": "moment"
+   },
+   {
+    "term": "der Ausdruck",
+    "def": "expression"
+   },
+   {
+    "term": "die Ausgabe",
+    "def": "edition, expenditure"
+   },
+   {
+    "term": "die Ausländerin",
+    "def": "foreigner (female)"
+   },
+   {
+    "term": "die Ausnahme",
+    "def": "exception"
+   },
+   {
+    "term": "die Aussprache",
+    "def": "pronunciation"
+   },
+   {
+    "term": "die Ausstattung",
+    "def": "equipment, furnishings"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 1 · Ab–Au - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "abbiegen",
+    "def": "to turn (off)"
+   },
+   {
+    "term": "abdecken",
+    "def": "to cover"
+   },
+   {
+    "term": "abdrehen",
+    "def": "to turn off"
+   },
+   {
+    "term": "abhängen",
+    "def": "to depend"
+   },
+   {
+    "term": "abheften",
+    "def": "to file"
+   },
+   {
+    "term": "abmachen",
+    "def": "to agree, to remove"
+   },
+   {
+    "term": "abonnieren",
+    "def": "to subscribe"
+   },
+   {
+    "term": "abschicken",
+    "def": "to send off"
+   },
+   {
+    "term": "abschreiben",
+    "def": "to copy"
+   },
+   {
+    "term": "absolvieren",
+    "def": "to complete"
+   },
+   {
+    "term": "absprechen",
+    "def": "to arrange, to agree"
+   },
+   {
+    "term": "abstimmen",
+    "def": "to vote"
+   },
+   {
+    "term": "achten auf",
+    "def": "to pay attention to"
+   },
+   {
+    "term": "akzeptieren",
+    "def": "to accept"
+   },
+   {
+    "term": "sich amüsieren",
+    "def": "to have fun"
+   },
+   {
+    "term": "analysieren",
+    "def": "to analyse"
+   },
+   {
+    "term": "anerkennen",
+    "def": "to recognise"
+   },
+   {
+    "term": "anfahren",
+    "def": "to start, to hit (with a car)"
+   },
+   {
+    "term": "anfassen",
+    "def": "to touch"
+   },
+   {
+    "term": "sich angewöhnen",
+    "def": "to get into the habit of"
+   },
+   {
+    "term": "anheben",
+    "def": "to raise"
+   },
+   {
+    "term": "ankündigen",
+    "def": "to announce"
+   },
+   {
+    "term": "anprobieren",
+    "def": "to try on"
+   },
+   {
+    "term": "anrechnen",
+    "def": "to credit, to count"
+   },
+   {
+    "term": "anschaffen",
+    "def": "to buy, to acquire"
+   },
+   {
+    "term": "anschauen",
+    "def": "to look at"
+   },
+   {
+    "term": "anschließen",
+    "def": "to connect"
+   },
+   {
+    "term": "sich anschnallen",
+    "def": "to fasten one's seat belt"
+   },
+   {
+    "term": "ansprechen",
+    "def": "to speak to, to address"
+   },
+   {
+    "term": "anstellen",
+    "def": "to employ, to switch on"
+   },
+   {
+    "term": "anstreichen",
+    "def": "to paint, to mark"
+   },
+   {
+    "term": "anwenden",
+    "def": "to apply, to use"
+   },
+   {
+    "term": "anzeigen",
+    "def": "to report (to the police), to display"
+   },
+   {
+    "term": "aufdrehen",
+    "def": "to turn on"
+   },
+   {
+    "term": "auffallen",
+    "def": "to be noticeable"
+   },
+   {
+    "term": "auffordern",
+    "def": "to ask, to request"
+   },
+   {
+    "term": "aufführen",
+    "def": "to perform"
+   },
+   {
+    "term": "aufgeben",
+    "def": "to give up, to post"
+   },
+   {
+    "term": "aufhalten",
+    "def": "to hold up, to stop"
+   },
+   {
+    "term": "aufkommen",
+    "def": "to arise, to pay for"
+   },
+   {
+    "term": "aufladen",
+    "def": "to charge, to load"
+   },
+   {
+    "term": "auflösen",
+    "def": "to dissolve"
+   },
+   {
+    "term": "aufnehmen",
+    "def": "to record, to admit"
+   },
+   {
+    "term": "aufschreiben",
+    "def": "to write down"
+   },
+   {
+    "term": "aufteilen",
+    "def": "to divide up"
+   },
+   {
+    "term": "auftreten",
+    "def": "to perform, to occur"
+   },
+   {
+    "term": "aufwachen",
+    "def": "to wake up"
+   },
+   {
+    "term": "sich auseinandersetzen",
+    "def": "to deal with"
+   },
+   {
+    "term": "ausliefern",
+    "def": "to deliver"
+   },
+   {
+    "term": "ausparken",
+    "def": "to pull out of a parking space"
+   },
+   {
+    "term": "ausprobieren",
+    "def": "to try out"
+   },
+   {
+    "term": "ausreichen",
+    "def": "to be enough"
+   },
+   {
+    "term": "ausrichten",
+    "def": "to pass on (a message)"
+   },
+   {
+    "term": "ausschalten",
+    "def": "to switch off"
+   },
+   {
+    "term": "ausschlafen",
+    "def": "to sleep in"
+   },
+   {
+    "term": "ausschließen",
+    "def": "to exclude"
+   },
+   {
+    "term": "ausstellen",
+    "def": "to exhibit, to issue"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 1 · Ab–Au - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "abhängig",
+    "def": "dependent"
+   },
+   {
+    "term": "absolut",
+    "def": "absolute"
+   },
+   {
+    "term": "abwechslungsreich",
+    "def": "varied"
+   },
+   {
+    "term": "allergisch",
+    "def": "allergic"
+   },
+   {
+    "term": "alltäglich",
+    "def": "everyday"
+   },
+   {
+    "term": "amtlich",
+    "def": "official"
+   },
+   {
+    "term": "andauernd",
+    "def": "constant"
+   },
+   {
+    "term": "ängstlich",
+    "def": "anxious"
+   },
+   {
+    "term": "annulliert",
+    "def": "cancelled"
+   },
+   {
+    "term": "ansteckend",
+    "def": "contagious"
+   },
+   {
+    "term": "ärztlich",
+    "def": "medical"
+   },
+   {
+    "term": "atmungsaktiv",
+    "def": "breathable"
+   },
+   {
+    "term": "äußerlich",
+    "def": "external"
+   },
+   {
+    "term": "ausgebildet",
+    "def": "trained"
+   },
+   {
+    "term": "ausgewogen",
+    "def": "balanced"
+   }
+  ]
+ },
+ {
+  "title": "B1 Wordlist 1 · Ab–Au - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "absichtlich",
+    "def": "on purpose"
+   },
+   {
+    "term": "abwärts",
+    "def": "downwards"
+   },
+   {
+    "term": "andererseits",
+    "def": "on the other hand"
+   },
+   {
+    "term": "anfangs",
+    "def": "at first"
+   },
+   {
+    "term": "anstatt",
+    "def": "instead of"
+   },
+   {
+    "term": "außen",
+    "def": "outside"
+   },
+   {
+    "term": "aufwärts",
+    "def": "upwards"
+   },
+   {
+    "term": "auseinander",
+    "def": "apart"
+   },
+   {
+    "term": "ausschließlich",
+    "def": "exclusively"
+   }
+  ]
+ }
+]

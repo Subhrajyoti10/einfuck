@@ -1,0 +1,892 @@
+[
+ {
+  "title": "A1 Wordlist 1 · Ab–Er - Articles & plurals",
+  "desc": "Which article does each noun take, and what is its plural?",
+  "cards": [
+   {
+    "term": "Abflug",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Ahnung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Altbau",
+    "def": "der, -ten"
+   },
+   {
+    "term": "Altenpflegeheim",
+    "def": "das, -e"
+   },
+   {
+    "term": "Ampel",
+    "def": "die, -n"
+   },
+   {
+    "term": "Angabe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Ankunftszeit",
+    "def": "die, -en"
+   },
+   {
+    "term": "Anorak",
+    "def": "der, -s"
+   },
+   {
+    "term": "Anrede",
+    "def": "die, -n"
+   },
+   {
+    "term": "Anruf",
+    "def": "der, -e"
+   },
+   {
+    "term": "Anrufbeantworter",
+    "def": "der, -"
+   },
+   {
+    "term": "Ansage",
+    "def": "die, -n"
+   },
+   {
+    "term": "Apartment",
+    "def": "das, -s"
+   },
+   {
+    "term": "Apfel",
+    "def": "der, ¨"
+   },
+   {
+    "term": "Apotheke",
+    "def": "die, -n"
+   },
+   {
+    "term": "Arbeitstag",
+    "def": "der, -e"
+   },
+   {
+    "term": "Arbeitszimmer",
+    "def": "das, -"
+   },
+   {
+    "term": "Aufgabe",
+    "def": "die, -n"
+   },
+   {
+    "term": "Aufzug",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Ausgang",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Automat",
+    "def": "der, -en"
+   },
+   {
+    "term": "Automechaniker",
+    "def": "der, -"
+   },
+   {
+    "term": "Automechanikerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Babynahrung",
+    "def": "die (singular only)"
+   },
+   {
+    "term": "Bäcker",
+    "def": "der, -"
+   },
+   {
+    "term": "Bäckerei",
+    "def": "die, -en"
+   },
+   {
+    "term": "Bäckerin",
+    "def": "die, -nen"
+   },
+   {
+    "term": "Badewanne",
+    "def": "die, -n"
+   },
+   {
+    "term": "Badezimmer",
+    "def": "das, -"
+   },
+   {
+    "term": "Bahnsteig",
+    "def": "der, -e"
+   },
+   {
+    "term": "Bank",
+    "def": "die, -en"
+   },
+   {
+    "term": "Bauchschmerzen",
+    "def": "die (plural only)"
+   },
+   {
+    "term": "Bauernhof",
+    "def": "der, ¨e"
+   },
+   {
+    "term": "Becher",
+    "def": "der, -"
+   },
+   {
+    "term": "Betreff",
+    "def": "der, -e"
+   },
+   {
+    "term": "Bibliothek",
+    "def": "die, -en"
+   },
+   {
+    "term": "Birne",
+    "def": "die, -n"
+   },
+   {
+    "term": "Bistro",
+    "def": "das, -s"
+   },
+   {
+    "term": "Blaubeere",
+    "def": "die, -n"
+   },
+   {
+    "term": "Bleistift",
+    "def": "der, -e"
+   },
+   {
+    "term": "Bogen",
+    "def": "der, ¨"
+   },
+   {
+    "term": "Braut",
+    "def": "die, ¨e"
+   },
+   {
+    "term": "Briefteil",
+    "def": "der, -e"
+   },
+   {
+    "term": "Bürgerbüro",
+    "def": "das, -s"
+   },
+   {
+    "term": "Bürokauffrau",
+    "def": "die, -en"
+   },
+   {
+    "term": "Bürokaufmann",
+    "def": "der, Bürokaufleute"
+   },
+   {
+    "term": "Bushaltestelle",
+    "def": "die, -n"
+   },
+   {
+    "term": "Café",
+    "def": "das, -s"
+   },
+   {
+    "term": "Cent",
+    "def": "der, -s"
+   },
+   {
+    "term": "Cola",
+    "def": "die, -s"
+   },
+   {
+    "term": "Computerprogramm",
+    "def": "das, -e"
+   },
+   {
+    "term": "Computerspiel",
+    "def": "das, -e"
+   },
+   {
+    "term": "Computersystem",
+    "def": "das, -e"
+   },
+   {
+    "term": "Couscous",
+    "def": "der (singular only)"
+   },
+   {
+    "term": "Dame",
+    "def": "die, -n"
+   },
+   {
+    "term": "Deutsche",
+    "def": "der/die, -n"
+   },
+   {
+    "term": "Deutschkurs",
+    "def": "der, -e"
+   },
+   {
+    "term": "Deutschlandkarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Dialog",
+    "def": "der, -e"
+   },
+   {
+    "term": "Diele",
+    "def": "die, -n"
+   },
+   {
+    "term": "Dienstleistung",
+    "def": "die, -en"
+   },
+   {
+    "term": "E-Mail",
+    "def": "die, -s"
+   },
+   {
+    "term": "Einfamilienhaus",
+    "def": "das, ¨er"
+   },
+   {
+    "term": "Einkaufsbummel",
+    "def": "der, -"
+   },
+   {
+    "term": "Einkaufszettel",
+    "def": "der, -"
+   },
+   {
+    "term": "Einrichtung",
+    "def": "die, -en"
+   },
+   {
+    "term": "Einzelfahrkarte",
+    "def": "die, -n"
+   },
+   {
+    "term": "Elektrogerät",
+    "def": "das, -e"
+   },
+   {
+    "term": "Ellenbogen",
+    "def": "der, -"
+   },
+   {
+    "term": "Ende",
+    "def": "das, -n"
+   },
+   {
+    "term": "Entschuldigungsschreiben",
+    "def": "das, -"
+   },
+   {
+    "term": "Erbse",
+    "def": "die, -n"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 1 · Ab–Er - Nouns",
+  "desc": "Nouns with their article",
+  "cards": [
+   {
+    "term": "der Abflug",
+    "def": "departure (flight)"
+   },
+   {
+    "term": "die Ahnung",
+    "def": "idea, notion"
+   },
+   {
+    "term": "der Altbau",
+    "def": "old building"
+   },
+   {
+    "term": "das Altenpflegeheim",
+    "def": "nursing home"
+   },
+   {
+    "term": "die Ampel",
+    "def": "traffic light"
+   },
+   {
+    "term": "die Angabe",
+    "def": "information, detail"
+   },
+   {
+    "term": "die Ankunftszeit",
+    "def": "arrival time"
+   },
+   {
+    "term": "der Anorak",
+    "def": "anorak"
+   },
+   {
+    "term": "die Anrede",
+    "def": "form of address"
+   },
+   {
+    "term": "der Anruf",
+    "def": "phone call"
+   },
+   {
+    "term": "der Anrufbeantworter",
+    "def": "answering machine"
+   },
+   {
+    "term": "die Ansage",
+    "def": "announcement"
+   },
+   {
+    "term": "das Apartment",
+    "def": "apartment"
+   },
+   {
+    "term": "der Apfel",
+    "def": "apple"
+   },
+   {
+    "term": "die Apotheke",
+    "def": "pharmacy"
+   },
+   {
+    "term": "der Arbeitstag",
+    "def": "working day"
+   },
+   {
+    "term": "das Arbeitszimmer",
+    "def": "study (room)"
+   },
+   {
+    "term": "die Aufgabe",
+    "def": "task, exercise"
+   },
+   {
+    "term": "der Aufzug",
+    "def": "lift, elevator"
+   },
+   {
+    "term": "der Ausgang",
+    "def": "exit"
+   },
+   {
+    "term": "der Automat",
+    "def": "machine, vending machine"
+   },
+   {
+    "term": "der Automechaniker",
+    "def": "car mechanic"
+   },
+   {
+    "term": "die Automechanikerin",
+    "def": "car mechanic (female)"
+   },
+   {
+    "term": "die Babynahrung",
+    "def": "baby food"
+   },
+   {
+    "term": "der Bäcker",
+    "def": "baker"
+   },
+   {
+    "term": "die Bäckerei",
+    "def": "bakery"
+   },
+   {
+    "term": "die Bäckerin",
+    "def": "baker (female)"
+   },
+   {
+    "term": "die Badewanne",
+    "def": "bathtub"
+   },
+   {
+    "term": "das Badezimmer",
+    "def": "bathroom"
+   },
+   {
+    "term": "der Bahnsteig",
+    "def": "platform"
+   },
+   {
+    "term": "die Bank",
+    "def": "bank"
+   },
+   {
+    "term": "die Bauchschmerzen",
+    "def": "stomach ache"
+   },
+   {
+    "term": "der Bauernhof",
+    "def": "farm"
+   },
+   {
+    "term": "der Becher",
+    "def": "cup, mug"
+   },
+   {
+    "term": "der Betreff",
+    "def": "subject (of a letter)"
+   },
+   {
+    "term": "die Bibliothek",
+    "def": "library"
+   },
+   {
+    "term": "die Birne",
+    "def": "pear"
+   },
+   {
+    "term": "das Bistro",
+    "def": "bistro"
+   },
+   {
+    "term": "die Blaubeere",
+    "def": "blueberry"
+   },
+   {
+    "term": "der Bleistift",
+    "def": "pencil"
+   },
+   {
+    "term": "der Bogen",
+    "def": "sheet (of paper), arch"
+   },
+   {
+    "term": "die Braut",
+    "def": "bride"
+   },
+   {
+    "term": "der Briefteil",
+    "def": "part of a letter"
+   },
+   {
+    "term": "das Bürgerbüro",
+    "def": "citizens' office"
+   },
+   {
+    "term": "die Bürokauffrau",
+    "def": "office clerk (female)"
+   },
+   {
+    "term": "der Bürokaufmann",
+    "def": "office clerk"
+   },
+   {
+    "term": "die Bushaltestelle",
+    "def": "bus stop"
+   },
+   {
+    "term": "das Café",
+    "def": "café"
+   },
+   {
+    "term": "der Cent",
+    "def": "cent"
+   },
+   {
+    "term": "die Cola",
+    "def": "cola"
+   },
+   {
+    "term": "das Computerprogramm",
+    "def": "computer program"
+   },
+   {
+    "term": "das Computerspiel",
+    "def": "computer game"
+   },
+   {
+    "term": "das Computersystem",
+    "def": "computer system"
+   },
+   {
+    "term": "der Couscous",
+    "def": "couscous"
+   },
+   {
+    "term": "die Dame",
+    "def": "lady"
+   },
+   {
+    "term": "der/die Deutsche",
+    "def": "German (person)"
+   },
+   {
+    "term": "der Deutschkurs",
+    "def": "German course"
+   },
+   {
+    "term": "die Deutschlandkarte",
+    "def": "map of Germany"
+   },
+   {
+    "term": "der Dialog",
+    "def": "dialogue"
+   },
+   {
+    "term": "die Diele",
+    "def": "hallway"
+   },
+   {
+    "term": "die Dienstleistung",
+    "def": "service"
+   },
+   {
+    "term": "die E-Mail",
+    "def": "e-mail"
+   },
+   {
+    "term": "das Einfamilienhaus",
+    "def": "detached house"
+   },
+   {
+    "term": "der Einkaufsbummel",
+    "def": "shopping trip"
+   },
+   {
+    "term": "der Einkaufszettel",
+    "def": "shopping list"
+   },
+   {
+    "term": "die Einrichtung",
+    "def": "furnishings, facility"
+   },
+   {
+    "term": "die Einzelfahrkarte",
+    "def": "single ticket"
+   },
+   {
+    "term": "das Elektrogerät",
+    "def": "electrical appliance"
+   },
+   {
+    "term": "der Ellenbogen",
+    "def": "elbow"
+   },
+   {
+    "term": "das Ende",
+    "def": "end"
+   },
+   {
+    "term": "das Entschuldigungsschreiben",
+    "def": "letter of excuse"
+   },
+   {
+    "term": "die Erbse",
+    "def": "pea"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 1 · Ab–Er - Verbs",
+  "desc": "Verbs",
+  "cards": [
+   {
+    "term": "abgeben",
+    "def": "to hand in"
+   },
+   {
+    "term": "absagen",
+    "def": "to cancel"
+   },
+   {
+    "term": "an sein",
+    "def": "to be on (switched on)"
+   },
+   {
+    "term": "anbieten",
+    "def": "to offer"
+   },
+   {
+    "term": "anklicken",
+    "def": "to click on"
+   },
+   {
+    "term": "ankreuzen",
+    "def": "to tick, to mark with a cross"
+   },
+   {
+    "term": "anmachen",
+    "def": "to switch on"
+   },
+   {
+    "term": "sich anmelden",
+    "def": "to register"
+   },
+   {
+    "term": "atmen",
+    "def": "to breathe"
+   },
+   {
+    "term": "auf sein",
+    "def": "to be open, to be up"
+   },
+   {
+    "term": "sich aufregen",
+    "def": "to get upset"
+   },
+   {
+    "term": "aufwachsen",
+    "def": "to grow up"
+   },
+   {
+    "term": "aus sein",
+    "def": "to be over, to be off"
+   },
+   {
+    "term": "ausfüllen",
+    "def": "to fill in"
+   },
+   {
+    "term": "aussteigen",
+    "def": "to get off"
+   },
+   {
+    "term": "sich ausziehen",
+    "def": "to get undressed"
+   },
+   {
+    "term": "bauen",
+    "def": "to build"
+   },
+   {
+    "term": "beantworten",
+    "def": "to answer"
+   },
+   {
+    "term": "bedeuten",
+    "def": "to mean"
+   },
+   {
+    "term": "berichten",
+    "def": "to report"
+   },
+   {
+    "term": "besichtigen",
+    "def": "to visit, to view"
+   },
+   {
+    "term": "bezahlen",
+    "def": "to pay"
+   },
+   {
+    "term": "bilden",
+    "def": "to form"
+   },
+   {
+    "term": "bitten",
+    "def": "to ask, to request"
+   },
+   {
+    "term": "bringen",
+    "def": "to bring"
+   },
+   {
+    "term": "danken",
+    "def": "to thank"
+   },
+   {
+    "term": "drucken",
+    "def": "to print"
+   },
+   {
+    "term": "drücken",
+    "def": "to press, to push"
+   },
+   {
+    "term": "einladen",
+    "def": "to invite"
+   },
+   {
+    "term": "einsteigen",
+    "def": "to get on"
+   },
+   {
+    "term": "enden",
+    "def": "to end"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 1 · Ab–Er - Adjectives",
+  "desc": "Adjectives and adverbs of manner",
+  "cards": [
+   {
+    "term": "arbeitslos",
+    "def": "unemployed"
+   },
+   {
+    "term": "außerplanmäßig",
+    "def": "unscheduled"
+   },
+   {
+    "term": "beige",
+    "def": "beige"
+   },
+   {
+    "term": "beruflich",
+    "def": "professional, for work"
+   },
+   {
+    "term": "besetzt",
+    "def": "occupied, engaged"
+   },
+   {
+    "term": "bewölkt",
+    "def": "cloudy"
+   },
+   {
+    "term": "blöd",
+    "def": "stupid"
+   },
+   {
+    "term": "eilig",
+    "def": "urgent, in a hurry"
+   },
+   {
+    "term": "einverstanden",
+    "def": "agreed"
+   }
+  ]
+ },
+ {
+  "title": "A1 Wordlist 1 · Ab–Er - Other words",
+  "desc": "Pronouns, numbers, adverbs, conjunctions and more",
+  "cards": [
+   {
+    "term": "acht",
+    "def": "eight"
+   },
+   {
+    "term": "achtzehn",
+    "def": "eighteen"
+   },
+   {
+    "term": "achtzig",
+    "def": "eighty"
+   },
+   {
+    "term": "allein",
+    "def": "alone"
+   },
+   {
+    "term": "am besten",
+    "def": "best"
+   },
+   {
+    "term": "am liebsten",
+    "def": "most of all"
+   },
+   {
+    "term": "am meisten",
+    "def": "most"
+   },
+   {
+    "term": "am Wochenende",
+    "def": "at the weekend"
+   },
+   {
+    "term": "anbei",
+    "def": "enclosed"
+   },
+   {
+    "term": "dafür",
+    "def": "for it, for that"
+   },
+   {
+    "term": "danach",
+    "def": "afterwards"
+   },
+   {
+    "term": "daneben",
+    "def": "next to it"
+   },
+   {
+    "term": "darüber",
+    "def": "about it, above it"
+   },
+   {
+    "term": "dazu",
+    "def": "in addition, with it"
+   },
+   {
+    "term": "dein / deine",
+    "def": "your (informal)"
+   },
+   {
+    "term": "denn",
+    "def": "because, then (in questions)"
+   },
+   {
+    "term": "dich",
+    "def": "you (accusative, informal)"
+   },
+   {
+    "term": "dieser / diese / dieses",
+    "def": "this"
+   },
+   {
+    "term": "dir",
+    "def": "to you (dative, informal)"
+   },
+   {
+    "term": "doch",
+    "def": "yes (contradicting), after all"
+   },
+   {
+    "term": "drei",
+    "def": "three"
+   },
+   {
+    "term": "dreißig",
+    "def": "thirty"
+   },
+   {
+    "term": "dreimal",
+    "def": "three times"
+   },
+   {
+    "term": "dreizehn",
+    "def": "thirteen"
+   },
+   {
+    "term": "dritte",
+    "def": "third"
+   },
+   {
+    "term": "du",
+    "def": "you (informal)"
+   },
+   {
+    "term": "ein / eine",
+    "def": "a, an, one"
+   },
+   {
+    "term": "einmal",
+    "def": "once"
+   },
+   {
+    "term": "eins",
+    "def": "one"
+   },
+   {
+    "term": "einundzwanzig",
+    "def": "twenty-one"
+   },
+   {
+    "term": "elf",
+    "def": "eleven"
+   }
+  ]
+ }
+]
