@@ -14,6 +14,7 @@ Free and open source · works offline · Android and iPhone</p>
 ## What's inside
 
 - **About 9,300 cards** for levels A1 to B2: 7 lessons each for A1, A2 and B1, plus Goethe/telc word lists for A1–B2 (about 3,800 extra words), split into nouns, verbs, adjectives, other words, phrases, and article/plural drills (der/die/das).
+- **Bonus words:** 88 extra words with a short explanation on each card: words missed from the lessons, Austrian and Swiss German words with their standard German equivalents, and alternative spellings.
 - **Study modes:** Flashcards, Learn (adaptive multiple choice and typing), Test (scored quiz).
 - **Games:** Match, Word Rain and Memory.
 - **Meanings in 12 languages:** English, Spanish, French, Italian, Portuguese, Dutch, Turkish, Arabic, Hindi, Bengali, Japanese and Chinese, each read aloud in its own voice.
