@@ -36,7 +36,7 @@ Free and open source · works offline · Android and iPhone</p>
 
 Missing voices can be downloaded in *Settings › Accessibility › Spoken Content › Voices*.
 
-### Computer
+### Windows
 Open **https://subhrajyoti10.github.io/einfuck/** in any modern browser. Chrome and Edge can also install it as an app.
 
 ## Project layout
